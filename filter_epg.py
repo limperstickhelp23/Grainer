@@ -17,6 +17,17 @@ def playlist_ids(path):
     return {i for i in re.findall(r'tvg-id="([^"]*)"', text) if i.strip()}
 
 
+def load_aliases(path):
+    aliases = {}
+    if os.path.exists(path):
+        for line in open(path, encoding="utf-8"):
+            if "=" in line and not line.lstrip().startswith("# "):
+                src, dst = (x.strip() for x in line.rsplit("=", 1))
+                if src and dst:
+                    aliases[src] = dst
+    return aliases
+
+
 def open_source(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 epg-filter"})
     resp = urllib.request.urlopen(req, timeout=300)
@@ -27,6 +38,8 @@ def open_source(url):
 def main(m3u, sources, out):
     wanted = playlist_ids(m3u)
     urls = [l.strip() for l in open(sources) if l.strip() and not l.startswith("#")]
+    aliases = load_aliases(os.path.join(os.path.dirname(os.path.abspath(sources)), "aliases.txt"))
+    catalog = gzip.open("all_ids.txt.gz", "wt", encoding="utf-8")
     found = set()            # ids that got programmes from some source
     channel_xml = {}         # id -> <channel> xml (from the winning source)
     fallback_channel = {}    # id -> <channel> xml seen with no programmes anywhere yet
@@ -41,15 +54,21 @@ def main(m3u, sources, out):
         try:
             for _, el in ET.iterparse(open_source(url), events=("end",)):
                 if el.tag == "channel":
-                    cid = el.get("id")
+                    raw_id = el.get("id")
                     dn = el.find("display-name")
-                    names[cid] = dn.text if dn is not None else ""
+                    names[raw_id] = dn.text if dn is not None else ""
+                    cid = aliases.get(raw_id, raw_id)
+                    if cid != raw_id:
+                        el.set("id", cid)
                     if cid in wanted and cid not in found:
                         here_chan[cid] = ET.tostring(el, encoding="unicode")
                     el.clear()
                 elif el.tag == "programme":
-                    cid = el.get("channel")
-                    with_progs.add(cid)
+                    raw_id = el.get("channel")
+                    with_progs.add(raw_id)
+                    cid = aliases.get(raw_id, raw_id)
+                    if cid != raw_id:
+                        el.set("channel", cid)
                     if cid in wanted and cid not in found:
                         key = (cid, el.get("start"))
                         if key not in seen_prog:
@@ -59,8 +78,10 @@ def main(m3u, sources, out):
         except Exception as e:
             err = f"{type(e).__name__}: {e}"
             print(f"WARN {url}: {err}", file=sys.stderr)
+        src_name = url.rsplit("/", 1)[-1] if "mjh.nz" not in url else url.split("mjh.nz/")[1]
         for cid in with_progs:
-            all_ids.setdefault(cid, (url.rsplit("/", 1)[-1], names.get(cid, "")))
+            all_ids.setdefault(cid, (src_name, names.get(cid, "")))
+            catalog.write(f"{cid}\t{src_name}\t{names.get(cid, '')}\n")
 
         won = 0
         for cid, progs in here_progs.items():
@@ -77,6 +98,7 @@ def main(m3u, sources, out):
                 + (f"  ERROR {err}" if err else ""))
         print(line); report.append(line)
 
+    catalog.close()
     prog_file.flush(); prog_file.seek(0)
     with gzip.open(out, "wt", encoding="utf-8", compresslevel=9) as w:
         w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Grainer">\n')

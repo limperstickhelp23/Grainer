@@ -1,0 +1,13 @@
+# Map a guide's channel id to the tvg-id your playlist uses.
+# Format:  guide_id = playlist_tvg_id     (one per line; several guide ids may map to one playlist id)
+CANAL+.fr = Canal+.fr
+CANAL+SPORT.fr = Canal+.Sport.fr
+CANAL+SPORT360.fr = Canal+.Sport.360.fr
+CANAL+FOOT.fr = Canal+.Foot.fr
+CANAL+GRAND.ECRAN.fr = Canal+.Grand.Ecran.fr
+Ciné+.Classic.ch = Ciné+.Classic.fr
+Ciné+.family.ch = Ciné+.Family.fr
+Ciné+.festival.ch = Ciné+.Festival.fr
+S4C.HD.uk = S4C.uk
+CGTN-Documentary.sg = CGTN.Documentary.distro
+#Vamos.es = M+.Vamos.es
