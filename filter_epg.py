@@ -32,18 +32,24 @@ def main(m3u, sources, out):
     fallback_channel = {}    # id -> <channel> xml seen with no programmes anywhere yet
     prog_file = tempfile.NamedTemporaryFile("w+", encoding="utf-8", delete=False)
     seen_prog = set()
+    report = []                # per-source lines for report.txt
+    all_ids = {}               # every channel id that has programmes -> (source, display name)
 
     for url in urls:
         here_chan, here_progs = {}, {}
+        names, with_progs, err = {}, set(), ""
         try:
             for _, el in ET.iterparse(open_source(url), events=("end",)):
                 if el.tag == "channel":
                     cid = el.get("id")
+                    dn = el.find("display-name")
+                    names[cid] = dn.text if dn is not None else ""
                     if cid in wanted and cid not in found:
                         here_chan[cid] = ET.tostring(el, encoding="unicode")
                     el.clear()
                 elif el.tag == "programme":
                     cid = el.get("channel")
+                    with_progs.add(cid)
                     if cid in wanted and cid not in found:
                         key = (cid, el.get("start"))
                         if key not in seen_prog:
@@ -51,7 +57,10 @@ def main(m3u, sources, out):
                             here_progs.setdefault(cid, []).append(ET.tostring(el, encoding="unicode"))
                     el.clear()
         except Exception as e:
-            print(f"WARN {url}: {e}", file=sys.stderr)
+            err = f"{type(e).__name__}: {e}"
+            print(f"WARN {url}: {err}", file=sys.stderr)
+        for cid in with_progs:
+            all_ids.setdefault(cid, (url.rsplit("/", 1)[-1], names.get(cid, "")))
 
         won = 0
         for cid, progs in here_progs.items():
@@ -63,8 +72,10 @@ def main(m3u, sources, out):
         for cid, xml in here_chan.items():
             if cid not in found:
                 fallback_channel.setdefault(cid, xml)
-        print(f"{url}: {won} channels with programmes, "
-              f"{sum(len(here_progs[c]) for c in here_progs)} programmes")
+        line = (f"{url.rsplit('/', 1)[-1]}: channels={len(names)} with_programmes={len(with_progs)} "
+                f"won={won} programmes_kept={sum(len(here_progs[c]) for c in here_progs)}"
+                + (f"  ERROR {err}" if err else ""))
+        print(line); report.append(line)
 
     prog_file.flush(); prog_file.seek(0)
     with gzip.open(out, "wt", encoding="utf-8", compresslevel=9) as w:
@@ -83,6 +94,30 @@ def main(m3u, sources, out):
     print(f"\nMatched {len(found)}/{len(wanted)} ids with programmes. Missing {len(missing)}.")
     with open("missing_ids.txt", "w") as f:
         f.write("\n".join(missing) + "\n")
+    write_report(report, missing, all_ids)
+
+
+def _norm(s):
+    s = (s or "").lower().replace("+", "plus").replace("&", "and")
+    s = re.sub(r"\.(us2|ca2|uk|fr|de|it|es|pl|jp|hk|sg|ca|au|nz|distro)$", "", s)
+    s = re.sub(r"\b(hd|uhd|4k|sd|channel|tv)\b", " ", s.replace(".", " "))
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def write_report(report, missing, all_ids):
+    by_norm = {}
+    for cid, (src, name) in all_ids.items():
+        for key in {_norm(cid), _norm(name)}:
+            if len(key) >= 3:
+                by_norm.setdefault(key, []).append(f"{cid}  [{src}] {name}")
+    with open("report.txt", "w", encoding="utf-8") as f:
+        f.write("== Sources ==\n" + "\n".join(report) + "\n\n== Missing ids: close matches ==\n")
+        for mid in missing:
+            k = _norm(mid)
+            hits = by_norm.get(k, []) if len(k) >= 3 else []
+            if not hits and len(k) >= 5:
+                hits = [h for key, v in by_norm.items() if k in key or key in k and len(key) >= 5 for h in v]
+            f.write(f"{mid}\n" + "".join(f"    {h}\n" for h in sorted(set(hits))[:8]))
 
 
 if __name__ == "__main__":
