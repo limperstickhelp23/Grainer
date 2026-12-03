@@ -1,0 +1,26 @@
+name: Build filtered EPG
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch:          # "Run workflow" button
+  push:
+    paths: [playlist.m3u, sources.txt, filter_epg.py]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python filter_epg.py playlist.m3u sources.txt epg.xml.gz
+      - name: Publish to the "epg" branch (keeps main history clean)
+        run: |
+          mkdir out && mv epg.xml.gz missing_ids.txt out/
+          cd out
+          git init -q -b epg
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add . && git commit -qm "EPG $(date -u +%F_%H%M)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" epg
