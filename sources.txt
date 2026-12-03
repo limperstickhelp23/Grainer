@@ -1,18 +1,29 @@
-# One XMLTV URL per line (.xml or .xml.gz). Order = priority: first source wins for a channel id.
+# One XMLTV URL per line (.xml or .xml.gz). Order = priority: the first source
+# that has programmes for a channel wins. Unreachable sources are skipped.
 https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz
-https://epgshare01.online/epgshare01/epg_ripper_SAMSUNG1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_AMCCHANNELS1.xml.gz
 https://i.mjh.nz/SamsungTVPlus/all.xml.gz
 https://i.mjh.nz/Plex/all.xml.gz
 https://i.mjh.nz/Roku/all.xml.gz
 https://i.mjh.nz/PlutoTV/all.xml.gz
+https://i.mjh.nz/au/all/epg.xml.gz
+# Catch-all last: everything epgshare has, fills gaps the files above miss
+https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz
