@@ -1,0 +1,76 @@
+== Sources ==
+epg_ripper_US2.xml.gz: channels=792 with_programmes=777 won=234 programmes_kept=23703
+epg_ripper_US_LOCALS1.xml.gz: channels=4471 with_programmes=4471 won=18 programmes_kept=2031
+epg_ripper_US_SPORTS1.xml.gz: channels=297 with_programmes=297 won=0 programmes_kept=0
+epg_ripper_CA2.xml.gz: channels=696 with_programmes=695 won=62 programmes_kept=7378
+epg_ripper_UK1.xml.gz: channels=487 with_programmes=383 won=70 programmes_kept=7146
+epg_ripper_DE1.xml.gz: channels=266 with_programmes=251 won=17 programmes_kept=1104
+epg_ripper_FR1.xml.gz: channels=574 with_programmes=410 won=11 programmes_kept=630
+epg_ripper_IT1.xml.gz: channels=195 with_programmes=151 won=21 programmes_kept=1457
+epg_ripper_ES1.xml.gz: channels=256 with_programmes=240 won=6 programmes_kept=354
+epg_ripper_PL1.xml.gz: channels=636 with_programmes=590 won=2 programmes_kept=309
+epg_ripper_AU1.xml.gz: channels=345 with_programmes=279 won=12 programmes_kept=1569
+epg_ripper_NZ1.xml.gz: channels=100 with_programmes=74 won=10 programmes_kept=742
+epg_ripper_IN1.xml.gz: channels=946 with_programmes=703 won=1 programmes_kept=32
+epg_ripper_JP1.xml.gz: channels=133 with_programmes=120 won=4 programmes_kept=216
+epg_ripper_JP2.xml.gz: channels=123 with_programmes=122 won=0 programmes_kept=0
+epg_ripper_HK1.xml.gz: channels=143 with_programmes=132 won=1 programmes_kept=78
+epg_ripper_SG1.xml.gz: channels=165 with_programmes=132 won=2 programmes_kept=401
+epg_ripper_DISTROTV1.xml.gz: channels=90 with_programmes=5 won=2 programmes_kept=90
+epg_ripper_PLEX1.xml.gz: channels=703 with_programmes=703 won=10 programmes_kept=873
+epg_ripper_AMCCHANNELS1.xml.gz: channels=27 with_programmes=16 won=0 programmes_kept=0
+all.xml.gz: channels=2690 with_programmes=2685 won=145 programmes_kept=1013
+all.xml.gz: channels=2876 with_programmes=2876 won=17 programmes_kept=346
+all.xml.gz: channels=736 with_programmes=735 won=10 programmes_kept=890
+all.xml.gz: channels=2665 with_programmes=2665 won=1 programmes_kept=17
+epg.xml.gz: channels=246 with_programmes=205 won=1 programmes_kept=223
+epg_ripper_ALL_SOURCES1.xml.gz: channels=28016 with_programmes=24507 won=5 programmes_kept=300
+
+== Missing ids: close matches ==
+10
+11
+14
+17
+6
+7
+99951411
+99991399
+CityNews24/7Toronto.ca
+    IN3900001YE  [SamsungTVPlus/all.xml.gz] News24
+    NEWS.24.in  [epg_ripper_ALL_SOURCES1.xml.gz] NEWS 24
+    News.24.in  [epg_ripper_IN1.xml.gz] News 24
+    News24.au  [epg_ripper_AU1.xml.gz] News24
+    News24.cz  [epg_ripper_ALL_SOURCES1.xml.gz] News24
+    News24.pl  [epg_ripper_PL1.xml.gz] News24
+    日テレNEWS24.HD.jp  [epg_ripper_JP2.xml.gz] 日テレNEWS24 HD
+    日テレNEWS24.jp  [epg_ripper_JP1.xml.gz] 日テレNEWS24
+CityNews24/7Vancouver.ca
+    IN3900001YE  [SamsungTVPlus/all.xml.gz] News24
+    NEWS.24.in  [epg_ripper_ALL_SOURCES1.xml.gz] NEWS 24
+    News.24.in  [epg_ripper_IN1.xml.gz] News 24
+    News24.au  [epg_ripper_AU1.xml.gz] News24
+    News24.cz  [epg_ripper_ALL_SOURCES1.xml.gz] News24
+    News24.pl  [epg_ripper_PL1.xml.gz] News24
+    日テレNEWS24.HD.jp  [epg_ripper_JP2.xml.gz] 日テレNEWS24 HD
+    日テレNEWS24.jp  [epg_ripper_JP1.xml.gz] 日テレNEWS24
+Eurosport.1.fr
+    EUROSPORT.1.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 1 HD
+    EUROSPORT.1.at  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 1
+    EUROSPORT.1.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 1
+    Eurosport.1.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 (HD)
+    Eurosport.1.HD.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 HD
+    Eurosport.1.HD.lv  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 HD
+    Eurosport.1.HD.pl  [epg_ripper_PL1.xml.gz] Eurosport 1 HD
+    Eurosport.1.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 HD
+Eurosport.2.fr
+    EUROSPORT.2.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 2 HD
+    EUROSPORT.2.at  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 2
+    EUROSPORT.2.be  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 2
+    EUROSPORT.2.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 2
+    Eurosport.2.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 2 (HD)
+    Eurosport.2.HD.cy  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 2 HD
+    Eurosport.2.HD.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 2 HD
+    Eurosport.2.HD.hu  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 2 HD
+StingrayNow4k.ca
+nhk-bs8k.jp
+nhk-bsp4k.jp
