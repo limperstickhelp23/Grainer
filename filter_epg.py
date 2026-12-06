@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Filter XMLTV guides down to the tvg-ids used in an M3U playlist.
+"""Filter XMLTV guides down to the tvg-ids used in your playlists.
 
-Usage: python filter_epg.py playlist.m3u sources.txt epg.xml.gz
+Usage: python filter_epg.py channels/ sources.txt epg.xml.gz
+The first argument is a folder: every .m3u/.m3u8 file in it (and its
+subfolders) is scanned for tvg-ids. A single playlist file also works.
 Streams each source (never loads a whole guide into memory) and keeps only
 <channel>/<programme> elements whose id is in the playlist.
 
@@ -11,10 +13,7 @@ source that lists a channel with an empty schedule can't block a later one.
 import gzip, io, os, re, sys, tempfile, urllib.request
 import xml.etree.ElementTree as ET
 
-
-def playlist_ids(path):
-    text = open(path, encoding="utf-8", errors="replace").read()
-    return {i for i in re.findall(r'tvg-id="([^"]*)"', text) if i.strip()}
+import logos, playlists
 
 
 def load_aliases(path):
@@ -35,8 +34,13 @@ def open_source(url):
     return gzip.GzipFile(fileobj=raw) if raw.peek(2)[:2] == b"\x1f\x8b" else raw
 
 
-def main(m3u, sources, out):
-    wanted = playlist_ids(m3u)
+def main(channels, sources, out):
+    entries = playlists.read_entries(channels)
+    files = playlists.find_files(channels)
+    wanted = {e["id"] for e in entries if e["id"]}
+    print(f"Scanned {len(files)} playlist file(s): {len(entries)} entries, {len(wanted)} unique tvg-ids")
+    for f in files:
+        print("   ", os.path.relpath(f, channels) if os.path.isdir(channels) else f)
     urls = [l.strip() for l in open(sources) if l.strip() and not l.startswith("#")]
     aliases = load_aliases(os.path.join(os.path.dirname(os.path.abspath(sources)), "aliases.txt"))
     catalog = gzip.open("all_ids.txt.gz", "wt", encoding="utf-8")
@@ -99,14 +103,17 @@ def main(m3u, sources, out):
         print(line); report.append(line)
 
     catalog.close()
+    # channels listed somewhere but with no schedule anywhere: keep the name/logo
+    for cid in set(fallback_channel) - found:
+        channel_xml[cid] = fallback_channel[cid]
+    chosen_by_key = apply_logos(channel_xml, entries)
+    write_fixed_playlists(channels, files, entries, chosen_by_key)
+
     prog_file.flush(); prog_file.seek(0)
     with gzip.open(out, "wt", encoding="utf-8", compresslevel=9) as w:
         w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Grainer">\n')
         for cid in sorted(channel_xml):
             w.write(channel_xml[cid])
-        # channels listed somewhere but with no schedule anywhere: keep the name/logo
-        for cid in sorted(set(fallback_channel) - found):
-            w.write(fallback_channel[cid])
         for chunk in iter(lambda: prog_file.read(1 << 20), ""):
             w.write(chunk)
         w.write("</tv>\n")
@@ -117,6 +124,54 @@ def main(m3u, sources, out):
     with open("missing_ids.txt", "w") as f:
         f.write("\n".join(missing) + "\n")
     write_report(report, missing, all_ids)
+
+
+def apply_logos(channel_xml, entries):
+    """Give every guide channel a working <icon>; write logos_report.txt."""
+    if os.environ.get("SKIP_LOGOS"):
+        return {}
+    parsed = {cid: ET.fromstring(x) for cid, x in channel_xml.items()}
+    guide_icons = {cid: [i.get("src") for i in el.findall("icon") if i.get("src")] for cid, el in parsed.items()}
+    per_channel, chosen_by_key, report, status = logos.assign(list(parsed), guide_icons, entries)
+    chosen_by_key["__working__"] = {u for u, ok in status.items() if ok}
+    for cid, el in parsed.items():
+        url = per_channel.get(cid)
+        if url:
+            for old in el.findall("icon"):
+                el.remove(old)
+            icon = ET.Element("icon", src=url)
+            names = el.findall("display-name")
+            el.insert(len(names), icon)
+            channel_xml[cid] = ET.tostring(el, encoding="unicode")
+    with open("logos_report.txt", "w", encoding="utf-8") as f:
+        f.write(report)
+    print(report.splitlines()[0])
+    return chosen_by_key
+
+
+def write_fixed_playlists(channels, files, entries, chosen_by_key):
+    """Copy each playlist into fixed_playlists/ with broken logos swapped for working ones."""
+    if not chosen_by_key:
+        return
+    base = channels if os.path.isdir(channels) else os.path.dirname(channels)
+    attr = re.compile(r'([\w-]+)="([^"]*)"')
+    for f in files:
+        rel = os.path.relpath(f, base)
+        dest = os.path.join("fixed_playlists", rel)
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        with open(f, encoding="utf-8-sig", errors="replace") as src, open(dest, "w", encoding="utf-8") as out:
+            for line in src:
+                if line.startswith("#EXTINF"):
+                    a = dict(attr.findall(line))
+                    cid, name = a.get("tvg-id", "").strip(), a.get("tvg-name", "").strip()
+                    new = chosen_by_key.get(cid) if cid else chosen_by_key.get(("noid", name))
+                    old = a.get("tvg-logo", "")
+                    if new and new != old and old not in chosen_by_key["__working__"]:
+                        if 'tvg-logo="' in line:
+                            line = line.replace(f'tvg-logo="{old}"', f'tvg-logo="{new}"', 1)
+                        else:
+                            line = line.replace("#EXTINF:-1 ", f'#EXTINF:-1 tvg-logo="{new}" ', 1)
+                out.write(line)
 
 
 def _norm(s):
