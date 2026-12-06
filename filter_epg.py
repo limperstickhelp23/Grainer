@@ -132,8 +132,8 @@ def apply_logos(channel_xml, entries):
         return {}
     parsed = {cid: ET.fromstring(x) for cid, x in channel_xml.items()}
     guide_icons = {cid: [i.get("src") for i in el.findall("icon") if i.get("src")] for cid, el in parsed.items()}
-    per_channel, chosen_by_key, report, status = logos.assign(list(parsed), guide_icons, entries)
-    chosen_by_key["__working__"] = {u for u, ok in status.items() if ok}
+    per_channel, chosen_by_key, report, working = logos.assign(list(parsed), guide_icons, entries)
+    chosen_by_key["__working__"] = working
     for cid, el in parsed.items():
         url = per_channel.get(cid)
         if url:

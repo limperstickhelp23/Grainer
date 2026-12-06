@@ -7,10 +7,10 @@ Logo candidates, in order:
 Every URL is checked; the first one that actually returns an image is used.
 Nothing is downloaded into the repo - the guide just links to the working URL.
 """
-import json, os, re, urllib.request
+import json, os, re, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"
+UA = "Grainer-EPG/1.0 (+https://github.com/limperstickhelp23/Grainer; logo availability check)"
 TV_LOGOS_TREE = "https://api.github.com/repos/tv-logo/tv-logos/git/trees/main?recursive=1"
 TV_LOGOS_RAW = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/"
 
@@ -23,28 +23,45 @@ COUNTRY_DIRS = {
 NOISE = {"hd", "uhd", "4k", "8k", "sd", "hdr", "tv", "channel", "network", "the"}
 
 
-def _ok_image(url, timeout=12):
-    """True if url returns something that looks like an image."""
+def _direct(url):
+    """github.com/<o>/<r>/blob/<ref>/<path>?raw=true -> raw.githubusercontent.com/<o>/<r>/<ref>/<path>"""
+    m = re.match(r"https://github\.com/([^/]+)/([^/]+)/(?:blob|raw)/(.+?)(\?raw=true)?$", url)
+    return f"https://raw.githubusercontent.com/{m.group(1)}/{m.group(2)}/{m.group(3)}" if m else url
+
+
+def _check(url, timeout=15):
+    """'ok' = loads as an image, 'broken' = definitely gone, 'unknown' = site refused or timed out."""
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Range": "bytes=0-2047"})
+        req = urllib.request.Request(_direct(url), headers={"User-Agent": UA, "Accept": "image/*,*/*;q=0.8"})
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            if r.status >= 400:
-                return False
             ctype = (r.headers.get("Content-Type") or "").lower()
             head = r.read(2048)
+    except urllib.error.HTTPError as e:
+        return "broken" if e.code in (404, 410) else "unknown"
+    except urllib.error.URLError as e:
+        reason = str(getattr(e, "reason", e)).lower()
+        return "broken" if ("name or service not known" in reason or "nodename" in reason
+                            or "no address" in reason or "certificate" in reason) else "unknown"
     except Exception:
-        return False
-    if ctype.startswith("image/"):
-        return True
+        return "unknown"
     sniff = head.lstrip()[:512].lower()
-    return (head[:8] == b"\x89PNG\r\n\x1a\n" or head[:3] == b"\xff\xd8\xff" or head[:4] in (b"GIF8", b"RIFF")
-            or sniff.startswith(b"<svg") or (sniff.startswith(b"<?xml") and b"<svg" in sniff))
+    if (ctype.startswith("image/") or head[:8] == b"\x89PNG\r\n\x1a\n" or head[:3] == b"\xff\xd8\xff"
+            or head[:4] in (b"GIF8", b"RIFF") or sniff.startswith(b"<svg")
+            or (sniff.startswith(b"<?xml") and b"<svg" in sniff)):
+        return "ok"
+    return "broken"  # loads, but it's a web page or error text, not an image
 
 
 def check_urls(urls):
     urls = sorted({u for u in urls if u and u.startswith(("http://", "https://"))})
-    with ThreadPoolExecutor(max_workers=32) as ex:
-        return dict(zip(urls, ex.map(_ok_image, urls)))
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        status = dict(zip(urls, ex.map(_check, urls)))
+    retry = [u for u, st in status.items() if st == "unknown"]
+    if retry:  # second, gentler pass for sites that rate-limited or refused the first burst
+        time.sleep(20)
+        with ThreadPoolExecutor(max_workers=3) as ex:
+            status.update(zip(retry, ex.map(lambda u: (time.sleep(0.5), _check(u, 30))[1], retry)))
+    return status
 
 
 def _key(text):
@@ -115,10 +132,8 @@ def assign(channel_ids, guide_icons, entries):
     for cid in channel_ids:
         plist = by_id.get(cid, [])
         name = plist[0]["name"] if plist else cid
-        c = [e["logo"] for e in plist] + list(guide_icons.get(cid, []))
         m = tv_logos_match(index, name)
-        if m:
-            c.append(m)
+        c = [e["logo"] for e in plist] + ([m] if m else []) + list(guide_icons.get(cid, []))
         candidates[cid] = list(dict.fromkeys(u for u in c if u))
     # also find replacements for broken logos on entries with no tvg-id
     for e in entries:
@@ -127,12 +142,20 @@ def assign(channel_ids, guide_icons, entries):
             candidates[("noid", e["name"])] = list(dict.fromkeys(u for u in [e["logo"], m] if u))
 
     status = check_urls(u for c in candidates.values() for u in c)
-    chosen = {k: next((u for u in c if status.get(u)), None) for k, c in candidates.items()}
+    playlist_logos = {e["logo"] for e in entries if e["logo"]}
 
-    lines, fixed, none = [], 0, []
+    def usable(u):  # your own logo is kept unless it is definitely broken
+        return status.get(u) == "ok" or (u in playlist_logos and status.get(u) == "unknown")
+    chosen = {k: next((u for u in c if usable(u)), None) for k, c in candidates.items()}
+
+    lines, fixed, none, unverified = [], 0, [], []
     for e in entries:
         key = e["id"] or ("noid", e["name"])
-        if e["logo"] and status.get(e["logo"]):
+        st = status.get(e["logo"])
+        if st == "ok":
+            continue
+        if st == "unknown":
+            unverified.append(f"KEPT    {e['name']}  [{e['id'] or 'no id'}]  site refused the check: {e['logo']}")
             continue
         new = chosen.get(key)
         if new:
@@ -142,9 +165,10 @@ def assign(channel_ids, guide_icons, entries):
         else:
             none.append(f"NONE    {e['name']}  [{e['id'] or 'no id'}]  ({e['file']})  was: {e['logo'] or '(none)'}")
     total = len(entries)
-    ok = total - fixed - len(none)
+    ok = total - fixed - len(none) - len(unverified)
     report = (f"Playlist logos: {ok} working, {fixed} broken/missing with a replacement found, "
-              f"{len(none)} with no working logo anywhere.\n"
+              f"{len(none)} with no working logo anywhere, {len(unverified)} kept unverified (site blocked the check).\n"
               f"Guide channels with a logo: {sum(1 for c in channel_ids if chosen.get(c))}/{len(channel_ids)}\n\n"
-              + "\n".join(lines + none) + "\n")
-    return {cid: chosen.get(cid) for cid in channel_ids}, chosen, report, status
+              + "\n".join(lines + none + unverified) + "\n")
+    working = {u for u in status if usable(u)}
+    return {cid: chosen.get(cid) for cid in channel_ids}, chosen, report, working
