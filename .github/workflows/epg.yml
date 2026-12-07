@@ -7,6 +7,9 @@ on:
     paths: ["channels/**", "*.txt", "*.py"]
 permissions:
   contents: write
+concurrency:                  # a newer build replaces one still running
+  group: epg
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -16,10 +19,11 @@ jobs:
         with: { python-version: "3.12" }
       - env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROVIDER_EPG_URL: ${{ secrets.PROVIDER_EPG_URL }}
         run: python filter_epg.py channels sources.txt epg.xml.gz
       - name: Publish to the "epg" branch (keeps main history clean)
         run: |
-          mkdir out && mv epg.xml.gz missing_ids.txt report.txt all_ids.txt.gz logos_report.txt adult_removed.txt fixed_playlists out/
+          mkdir out && mv epg.xml.gz missing_ids.txt report.txt all_ids.txt.gz logos_report.txt adult_removed.txt name_matches.txt fixed_playlists out/
           cd out
           git init -q -b epg
           git config user.name "github-actions"

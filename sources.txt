@@ -1,5 +1,6 @@
 # One XMLTV URL per line (.xml or .xml.gz). Order = priority: the first source
 # that has programmes for a channel wins. Unreachable sources are skipped.
+# Exact id matches beat name matches; "secret:" sources (your provider) only fill gaps.
 https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz
@@ -27,3 +28,6 @@ https://i.mjh.nz/PlutoTV/all.xml.gz
 https://i.mjh.nz/au/all/epg.xml.gz
 # Catch-all last: everything epgshare has, fills gaps the files above miss
 https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz
+# Your IPTV provider's own guide, read from the PROVIDER_EPG_URL repository secret
+# (Settings > Secrets and variables > Actions) so the login in the link is never public.
+secret:PROVIDER_EPG_URL

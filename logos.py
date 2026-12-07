@@ -29,7 +29,7 @@ def _direct(url):
     return f"https://raw.githubusercontent.com/{m.group(1)}/{m.group(2)}/{m.group(3)}" if m else url
 
 
-def _check(url, timeout=15):
+def _check(url, timeout=10):
     """'ok' = loads as an image, 'broken' = definitely gone, 'unknown' = site refused or timed out."""
     try:
         req = urllib.request.Request(_direct(url), headers={"User-Agent": UA, "Accept": "image/*,*/*;q=0.8"})
@@ -56,11 +56,11 @@ def check_urls(urls):
     urls = sorted({u for u in urls if u and u.startswith(("http://", "https://"))})
     with ThreadPoolExecutor(max_workers=16) as ex:
         status = dict(zip(urls, ex.map(_check, urls)))
-    retry = [u for u, st in status.items() if st == "unknown"]
-    if retry:  # second, gentler pass for sites that rate-limited or refused the first burst
-        time.sleep(20)
-        with ThreadPoolExecutor(max_workers=3) as ex:
-            status.update(zip(retry, ex.map(lambda u: (time.sleep(0.5), _check(u, 30))[1], retry)))
+    retry = [u for u, st in status.items() if st == "unknown"][:300]
+    if retry:  # second, gentler pass for sites that rate-limited or refused the first burst (capped)
+        time.sleep(10)
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            status.update(zip(retry, ex.map(lambda u: _check(u, 10), retry)))
     return status
 
 

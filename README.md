@@ -15,6 +15,16 @@ Filtered XMLTV guide built from the `tvg-id`s in every playlist in the `channels
 2. That commit starts a build automatically (watch it under the **Actions** tab, ~2–3 min).
 3. To rebuild without changing anything: **Actions** → **Build filtered EPG** → **Run workflow**.
 
+## Name matching and your provider's guide
+Playlists from an IPTV provider use the provider's own tvg-ids, which public guides don't have. For those,
+the build matches channels by call sign (e.g. `(WTSP)`) or cleaned-up name (e.g. `CA (FR) Canal D SD (P)` -> `Canal D`).
+Exact id matches always win; name matches are listed in `name_matches.txt` (fix a wrong one with `aliases.txt`).
+Your provider's own guide fills whatever is still missing. Its link contains your login, so it is read from the
+`PROVIDER_EPG_URL` repository secret, never from a file.
+
+> Never upload a provider playlist with its stream links. Keep only the `#EXTINF` lines (stream lines can be
+> `http://localhost`): the links contain your username and password and this repo is public.
+
 ## Adult filter
 `adult_filter.txt` removes adult channels from the guide and from `fixed_playlists/`. Your files in `channels/`
 are never edited. Add `block:` words to remove more, or `allow:` words to keep a channel that was caught by
@@ -32,6 +42,7 @@ Logos are linked, not copied into this repo. To pick a logo yourself, add `tvg-i
 | `epg.xml.gz` | The filtered guide |
 | `logos_report.txt` | Playlist logos that are broken or missing, and the working replacement found |
 | `fixed_playlists/` | Copies of your playlists with adult channels removed and broken/missing logos swapped for working ones |
+| `name_matches.txt` | Channels matched by name or call sign, and ambiguous ones that were skipped |
 | `adult_removed.txt` | Entries the adult filter removed, and the word that matched |
 | `missing_ids.txt` | tvg-ids no source has listings for |
 | `report.txt` | Per-source stats and close-match ids for missing channels |

@@ -10,10 +10,10 @@ Streams each source (never loads a whole guide into memory) and keeps only
 A source only "wins" a channel if it actually has programmes for it, so a
 source that lists a channel with an empty schedule can't block a later one.
 """
-import gzip, io, os, re, sys, tempfile, urllib.request
+import collections, gzip, io, os, re, sys, tempfile, urllib.request
 import xml.etree.ElementTree as ET
 
-import logos, playlists
+import logos, matching, playlists
 
 
 def load_aliases(path):
@@ -34,6 +34,23 @@ def open_source(url):
     return gzip.GzipFile(fileobj=raw) if raw.peek(2)[:2] == b"\x1f\x8b" else raw
 
 
+def read_sources(path):
+    """sources.txt lines -> [(label, url, is_provider)]. 'secret:NAME' reads the URL from env var NAME."""
+    out = []
+    for line in open(path, encoding="utf-8"):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("secret:"):
+            name = line.split(":", 1)[1].strip()
+            url = os.environ.get(name, "").strip()
+            out.append((f"secret:{name}", url, True))
+        else:
+            label = line.rsplit("/", 1)[-1] if "mjh.nz" not in line else line.split("mjh.nz/")[1]
+            out.append((label, line, False))
+    return out
+
+
 def main(channels, sources, out):
     here = os.path.dirname(os.path.abspath(sources))
     all_entries = playlists.read_entries(channels)
@@ -41,7 +58,6 @@ def main(channels, sources, out):
     removed = [(e, is_adult(e)) for e in all_entries]
     removed = [(e, w) for e, w in removed if w]
     entries = [e for e in all_entries if not is_adult(e)]
-
     with open("adult_removed.txt", "w", encoding="utf-8") as f:
         f.write(f"{len(removed)} adult entries removed (matched word in brackets):\n")
         f.writelines(f"  {e['name']}  [{e['id'] or 'no id'}]  group={e['group']!r}  ({e['file']})  [{w}]\n"
@@ -52,89 +68,162 @@ def main(channels, sources, out):
     print(f"Scanned {len(files)} playlist file(s): {len(entries)} entries, {len(wanted)} unique tvg-ids")
     for f in files:
         print("   ", os.path.relpath(f, channels) if os.path.isdir(channels) else f)
-    urls = [l.strip() for l in open(sources) if l.strip() and not l.startswith("#")]
+
+    srcs = read_sources(sources)
     aliases = load_aliases(os.path.join(here, "aliases.txt"))
     overrides = logos.load_overrides(os.path.join(here, "logo_overrides.txt"))
+    index = matching.Index(entries)
     catalog = gzip.open("all_ids.txt.gz", "wt", encoding="utf-8")
-    found = set()            # ids that got programmes from some source
-    channel_xml = {}         # id -> <channel> xml (from the winning source)
-    fallback_channel = {}    # id -> <channel> xml seen with no programmes anywhere yet
-    prog_file = tempfile.NamedTemporaryFile("w+", encoding="utf-8", delete=False)
-    seen_prog = set()
-    report = []                # per-source lines for report.txt
-    all_ids = {}               # every channel id that has programmes -> (source, display name)
+    tmpdir = tempfile.mkdtemp(prefix="grainer-")
+    per_source = []   # dicts: exact {wid: raw}, named {wid: (raw, kind)}, chan {raw: xml}, names {raw: name}
+    report, all_ids, ambiguous = [], {}, []
 
-    for url in urls:
-        here_chan, here_progs = {}, {}
-        names, with_progs, err = {}, set(), ""
-        try:
-            for _, el in ET.iterparse(open_source(url), events=("end",)):
-                if el.tag == "channel":
-                    raw_id = el.get("id")
-                    dn = el.find("display-name")
-                    names[raw_id] = dn.text if dn is not None else ""
-                    cid = aliases.get(raw_id, raw_id)
-                    if cid != raw_id:
-                        el.set("id", cid)
-                    if cid in wanted and cid not in found:
-                        here_chan[cid] = ET.tostring(el, encoding="unicode")
-                    el.clear()
-                elif el.tag == "programme":
-                    raw_id = el.get("channel")
-                    with_progs.add(raw_id)
-                    cid = aliases.get(raw_id, raw_id)
-                    if cid != raw_id:
-                        el.set("channel", cid)
-                    if cid in wanted and cid not in found:
-                        key = (cid, el.get("start"))
-                        if key not in seen_prog:
-                            seen_prog.add(key)
-                            here_progs.setdefault(cid, []).append(ET.tostring(el, encoding="unicode"))
-                    el.clear()
-        except Exception as e:
-            err = f"{type(e).__name__}: {e}"
-            print(f"WARN {url}: {err}", file=sys.stderr)
-        src_name = url.rsplit("/", 1)[-1] if "mjh.nz" not in url else url.split("mjh.nz/")[1]
-        for cid in with_progs:
-            all_ids.setdefault(cid, (src_name, names.get(cid, "")))
-            catalog.write(f"{cid}\t{src_name}\t{names.get(cid, '')}\n")
-
-        won = 0
-        for cid, progs in here_progs.items():
-            found.add(cid)
-            won += 1
-            channel_xml[cid] = here_chan.get(cid) or fallback_channel.get(cid) or \
-                f'<channel id="{cid}"><display-name>{cid}</display-name></channel>'
-            prog_file.writelines(progs)
-        for cid, xml in here_chan.items():
-            if cid not in found:
-                fallback_channel.setdefault(cid, xml)
-        line = (f"{url.rsplit('/', 1)[-1]}: channels={len(names)} with_programmes={len(with_progs)} "
-                f"won={won} programmes_kept={sum(len(here_progs[c]) for c in here_progs)}"
-                + (f"  ERROR {err}" if err else ""))
+    # ---- pass 1: stream every source, keep candidate channels/programmes on disk ----
+    for i, (label, url, provider) in enumerate(srcs):
+        chan, names, dnames, hits = {}, {}, {}, {}
+        with_progs, n_prog, err = collections.Counter(), 0, ""
+        tmp = open(os.path.join(tmpdir, f"{i}.tsv"), "w", encoding="utf-8")
+        if not url:
+            err = "not configured (add it under Settings > Secrets and variables > Actions)"
+        else:
+            try:
+                for _, el in ET.iterparse(open_source(url), events=("end",)):
+                    if el.tag == "channel":
+                        raw = el.get("id") or ""
+                        dns = [d.text or "" for d in el.findall("display-name")]
+                        names[raw] = dns[0] if dns else ""
+                        cid = aliases.get(raw, raw)
+                        h = {} if cid in wanted else index.lookup(raw, dns)
+                        if cid in wanted or h:
+                            chan[raw] = ET.tostring(el, encoding="unicode")
+                            if h:
+                                hits[raw] = h
+                        el.clear()
+                    elif el.tag == "programme":
+                        raw = el.get("channel") or ""
+                        with_progs[raw] += 1
+                        if aliases.get(raw, raw) in wanted or raw in hits:
+                            tmp.write(raw.replace("\t", " ") + "\t" +
+                                      ET.tostring(el, encoding="unicode").replace("\n", " ") + "\n")
+                            n_prog += 1
+                        el.clear()
+            except Exception as e:
+                err = f"{type(e).__name__}: {e}"
+                print(f"WARN {label}: {err}", file=sys.stderr)
+        tmp.close()
+        for raw in with_progs:
+            all_ids.setdefault(raw, (label, names.get(raw, "")))
+            catalog.write(f"{raw}\t{label}\t{names.get(raw, '')}\n")
+        exact = {}
+        for raw in with_progs:
+            cid = aliases.get(raw, raw)
+            if cid in wanted:
+                exact.setdefault(cid, raw)
+        # name candidates: per tvg-id keep the strongest kind; skip if two guide channels tie
+        best = {}
+        for raw, h in hits.items():
+            if not with_progs.get(raw):
+                continue
+            for wid, kind in h.items():
+                cur = best.get(wid)
+                if cur is None or matching.RANK[kind] < matching.RANK[cur[1]]:
+                    best[wid] = (raw, kind, False)
+                elif matching.RANK[kind] == matching.RANK[cur[1]] and cur[0] != raw:
+                    # call signs: prefer the plain one (WTSP-DT over WTSP-DT2); names: ambiguous
+                    if kind == "cs" and len(raw) != len(cur[0]):
+                        best[wid] = (min(raw, cur[0], key=len), kind, False)
+                    else:
+                        best[wid] = (cur[0], kind, True)
+        named = {}
+        for wid, (raw, kind, amb) in best.items():
+            if amb:
+                ambiguous.append(f"{wid}  ({index.names.get(wid, '')})  [{label}] several '{kind}' matches")
+            else:
+                named[wid] = (raw, kind)
+        per_source.append({"label": label, "provider": provider, "exact": exact, "named": named,
+                           "chan": chan, "names": names})
+        line = (f"{label}: channels={len(names)} with_programmes={len(with_progs)} exact={len(exact)} "
+                f"name_matches={len(named)} candidate_programmes={n_prog}" + (f"  ERROR {err}" if err else ""))
         print(line); report.append(line)
-
     catalog.close()
-    # channels listed somewhere but with no schedule anywhere: keep the name/logo
-    for cid in set(fallback_channel) - found:
-        channel_xml[cid] = fallback_channel[cid]
+
+    # ---- choose a winner per tvg-id: exact (public) > name (public) > provider ----
+    TIER = {("exact", False): 0, ("cs", False): 1, ("s", False): 1, ("w", False): 2,
+            ("exact", True): 3, ("cs", True): 4, ("s", True): 4, ("w", True): 5}
+    winner = {}   # wid -> (tier, source index, raw, kind)
+    for i, src in enumerate(per_source):
+        cands = [(wid, raw, "exact") for wid, raw in src["exact"].items()] + \
+                [(wid, raw, kind) for wid, (raw, kind) in src["named"].items()]
+        for wid, raw, kind in cands:
+            t = (TIER[(kind, src["provider"])], i)
+            if wid not in winner or t < winner[wid][:2]:
+                winner[wid] = (t[0], i, raw, kind)
+    serve = collections.defaultdict(list)   # (source index, raw) -> [wid]
+    for wid, (_, i, raw, _) in winner.items():
+        serve[(i, raw)].append(wid)
+
+    channel_xml = {}
+    for wid, (_, i, raw, kind) in winner.items():
+        x = per_source[i]["chan"].get(raw)
+        el = ET.fromstring(x) if x else ET.Element("channel")
+        el.set("id", wid)
+        if not el.findall("display-name"):
+            ET.SubElement(el, "display-name").text = index.names.get(wid, wid)
+        channel_xml[wid] = ET.tostring(el, encoding="unicode")
+    # channels a source lists without any schedule: keep their name/logo entry
+    for src in per_source:
+        for raw, x in src["chan"].items():
+            cid = aliases.get(raw, raw)
+            if cid in wanted and cid not in channel_xml:
+                el = ET.fromstring(x); el.set("id", cid)
+                channel_xml[cid] = ET.tostring(el, encoding="unicode")
+
+    with open("name_matches.txt", "w", encoding="utf-8") as f:
+        rows = sorted((wid, w) for wid, w in winner.items() if w[3] != "exact")
+        f.write(f"{len(rows)} channels matched by name or call sign (fix a wrong one with aliases.txt):\n")
+        for wid, (_, i, raw, kind) in rows:
+            src = per_source[i]
+            f.write(f"  {wid}  ({index.names.get(wid, '')})  ->  {raw}  ({src['names'].get(raw, '')})"
+                    f"  [{src['label']}, {'call sign' if kind == 'cs' else 'name'}]\n")
+        if ambiguous:
+            f.write(f"\nSkipped as ambiguous ({len(ambiguous)}):\n" + "".join(f"  {a}\n" for a in ambiguous))
+
     chosen_by_key = apply_logos(channel_xml, entries, overrides)
     write_fixed_playlists(channels, files, entries, chosen_by_key, is_adult, overrides)
 
-    prog_file.flush(); prog_file.seek(0)
+    # ---- pass 2: write the guide ----
+    seen, n_written = set(), 0
     with gzip.open(out, "wt", encoding="utf-8", compresslevel=9) as w:
         w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Grainer">\n')
         for cid in sorted(channel_xml):
             w.write(channel_xml[cid])
-        for chunk in iter(lambda: prog_file.read(1 << 20), ""):
-            w.write(chunk)
+        for i in range(len(per_source)):
+            with open(os.path.join(tmpdir, f"{i}.tsv"), encoding="utf-8") as tmp:
+                for line in tmp:
+                    raw, _, x = line.rstrip("\n").partition("\t")
+                    targets = serve.get((i, raw))
+                    if not targets:
+                        continue
+                    el = ET.fromstring(x)
+                    for wid in targets:
+                        key = (wid, el.get("start"))
+                        if key in seen:
+                            continue
+                        seen.add(key)
+                        el.set("channel", wid)
+                        w.write(ET.tostring(el, encoding="unicode"))
+                        n_written += 1
+            os.unlink(os.path.join(tmpdir, f"{i}.tsv"))
         w.write("</tv>\n")
-    prog_file.close(); os.unlink(prog_file.name)
+    os.rmdir(tmpdir)
 
+    found = set(winner)
     missing = sorted(wanted - found)
-    print(f"\nMatched {len(found)}/{len(wanted)} ids with programmes. Missing {len(missing)}.")
-    with open("missing_ids.txt", "w") as f:
-        f.write("\n".join(missing) + "\n")
+    by_kind = collections.Counter(w[3] if w[3] == "exact" else "name" for w in winner.values())
+    print(f"\nMatched {len(found)}/{len(wanted)} ids ({by_kind['exact']} exact, {by_kind['name']} by name/call sign),"
+          f" {n_written} programmes. Missing {len(missing)}.")
+    with open("missing_ids.txt", "w", encoding="utf-8") as f:
+        f.write("\n".join(f"{m}\t{index.names.get(m, '')}" for m in missing) + "\n")
     write_report(report, missing, all_ids)
 
 
