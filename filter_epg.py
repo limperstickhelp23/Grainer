@@ -35,14 +35,26 @@ def open_source(url):
 
 
 def main(channels, sources, out):
-    entries = playlists.read_entries(channels)
+    here = os.path.dirname(os.path.abspath(sources))
+    all_entries = playlists.read_entries(channels)
+    is_adult = playlists.load_adult_filter(os.path.join(here, "adult_filter.txt"))
+    removed = [(e, is_adult(e)) for e in all_entries]
+    removed = [(e, w) for e, w in removed if w]
+    entries = [e for e in all_entries if not is_adult(e)]
+
+    with open("adult_removed.txt", "w", encoding="utf-8") as f:
+        f.write(f"{len(removed)} adult entries removed (matched word in brackets):\n")
+        f.writelines(f"  {e['name']}  [{e['id'] or 'no id'}]  group={e['group']!r}  ({e['file']})  [{w}]\n"
+                     for e, w in removed)
+    print(f"Adult filter removed {len(removed)} entries")
     files = playlists.find_files(channels)
     wanted = {e["id"] for e in entries if e["id"]}
     print(f"Scanned {len(files)} playlist file(s): {len(entries)} entries, {len(wanted)} unique tvg-ids")
     for f in files:
         print("   ", os.path.relpath(f, channels) if os.path.isdir(channels) else f)
     urls = [l.strip() for l in open(sources) if l.strip() and not l.startswith("#")]
-    aliases = load_aliases(os.path.join(os.path.dirname(os.path.abspath(sources)), "aliases.txt"))
+    aliases = load_aliases(os.path.join(here, "aliases.txt"))
+    overrides = logos.load_overrides(os.path.join(here, "logo_overrides.txt"))
     catalog = gzip.open("all_ids.txt.gz", "wt", encoding="utf-8")
     found = set()            # ids that got programmes from some source
     channel_xml = {}         # id -> <channel> xml (from the winning source)
@@ -106,8 +118,8 @@ def main(channels, sources, out):
     # channels listed somewhere but with no schedule anywhere: keep the name/logo
     for cid in set(fallback_channel) - found:
         channel_xml[cid] = fallback_channel[cid]
-    chosen_by_key = apply_logos(channel_xml, entries)
-    write_fixed_playlists(channels, files, entries, chosen_by_key)
+    chosen_by_key = apply_logos(channel_xml, entries, overrides)
+    write_fixed_playlists(channels, files, entries, chosen_by_key, is_adult, overrides)
 
     prog_file.flush(); prog_file.seek(0)
     with gzip.open(out, "wt", encoding="utf-8", compresslevel=9) as w:
@@ -126,13 +138,13 @@ def main(channels, sources, out):
     write_report(report, missing, all_ids)
 
 
-def apply_logos(channel_xml, entries):
+def apply_logos(channel_xml, entries, overrides):
     """Give every guide channel a working <icon>; write logos_report.txt."""
     if os.environ.get("SKIP_LOGOS"):
-        return {}
+        return {"__working__": set()}
     parsed = {cid: ET.fromstring(x) for cid, x in channel_xml.items()}
     guide_icons = {cid: [i.get("src") for i in el.findall("icon") if i.get("src")] for cid, el in parsed.items()}
-    per_channel, chosen_by_key, report, working = logos.assign(list(parsed), guide_icons, entries)
+    per_channel, chosen_by_key, report, working = logos.assign(list(parsed), guide_icons, entries, overrides)
     chosen_by_key["__working__"] = working
     for cid, el in parsed.items():
         url = per_channel.get(cid)
@@ -149,10 +161,8 @@ def apply_logos(channel_xml, entries):
     return chosen_by_key
 
 
-def write_fixed_playlists(channels, files, entries, chosen_by_key):
-    """Copy each playlist into fixed_playlists/ with broken logos swapped for working ones."""
-    if not chosen_by_key:
-        return
+def write_fixed_playlists(channels, files, entries, chosen_by_key, is_adult, overrides):
+    """Copy each playlist into fixed_playlists/: adult entries removed, broken logos swapped."""
     base = channels if os.path.isdir(channels) else os.path.dirname(channels)
     attr = re.compile(r'([\w-]+)="([^"]*)"')
     for f in files:
@@ -160,13 +170,28 @@ def write_fixed_playlists(channels, files, entries, chosen_by_key):
         dest = os.path.join("fixed_playlists", rel)
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(f, encoding="utf-8-sig", errors="replace") as src, open(dest, "w", encoding="utf-8") as out:
+            skipping = False
             for line in src:
+                if skipping:  # drop the adult entry's option lines and its stream URL
+                    if line.strip() and not line.startswith("#"):
+                        skipping = False
+                    continue
                 if line.startswith("#EXTINF"):
                     a = dict(attr.findall(line))
                     cid, name = a.get("tvg-id", "").strip(), a.get("tvg-name", "").strip()
+                    title = line.rstrip("\n").rsplit('",', 1)[-1].strip() if '",' in line else ""
+                    if is_adult({"id": cid, "name": name or title, "title": title,
+                                 "group": a.get("group-title", "")}):
+                        skipping = True
+                        continue
                     new = chosen_by_key.get(cid) if cid else chosen_by_key.get(("noid", name))
                     old = a.get("tvg-logo", "")
-                    if new and new != old and old not in chosen_by_key["__working__"]:
+                    ov = overrides.get(cid) or overrides.get(name)
+                    if ov and new == ov:
+                        pass  # your override wins even over a working logo
+                    elif old in chosen_by_key.get("__working__", set()):
+                        new = None
+                    if new and new != old:
                         if 'tvg-logo="' in line:
                             line = line.replace(f'tvg-logo="{old}"', f'tvg-logo="{new}"', 1)
                         else:

@@ -4,7 +4,7 @@ on:
     - cron: "17 */6 * * *"   # every 6 hours
   workflow_dispatch:          # "Run workflow" button
   push:
-    paths: ["channels/**", sources.txt, aliases.txt, "*.py"]
+    paths: ["channels/**", "*.txt", "*.py"]
 permissions:
   contents: write
 jobs:
@@ -19,7 +19,7 @@ jobs:
         run: python filter_epg.py channels sources.txt epg.xml.gz
       - name: Publish to the "epg" branch (keeps main history clean)
         run: |
-          mkdir out && mv epg.xml.gz missing_ids.txt report.txt all_ids.txt.gz logos_report.txt fixed_playlists out/
+          mkdir out && mv epg.xml.gz missing_ids.txt report.txt all_ids.txt.gz logos_report.txt adult_removed.txt fixed_playlists out/
           cd out
           git init -q -b epg
           git config user.name "github-actions"

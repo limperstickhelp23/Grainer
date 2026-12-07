@@ -117,7 +117,19 @@ def tv_logos_match(index, name):
     return TV_LOGOS_RAW + path
 
 
-def assign(channel_ids, guide_icons, entries):
+def load_overrides(path):
+    out = {}
+    if os.path.exists(path):
+        for line in open(path, encoding="utf-8"):
+            if line.lstrip().startswith("#") or "=" not in line:
+                continue
+            key, url = (x.strip() for x in line.split("=", 1))
+            if key and url.startswith(("http://", "https://")):
+                out[key] = url
+    return out
+
+
+def assign(channel_ids, guide_icons, entries, overrides=None):
     """
     channel_ids: ids in the guide; guide_icons: id -> [icon urls from the guide];
     entries: playlist entries. Returns (id -> logo url or None, key -> logo url, report text, url -> works).
@@ -127,30 +139,41 @@ def assign(channel_ids, guide_icons, entries):
         if e["id"]:
             by_id.setdefault(e["id"], []).append(e)
 
+    overrides = overrides or {}
     index = load_tv_logos()
     candidates = {}
     for cid in channel_ids:
         plist = by_id.get(cid, [])
         name = plist[0]["name"] if plist else cid
         m = tv_logos_match(index, name)
-        c = [e["logo"] for e in plist] + ([m] if m else []) + list(guide_icons.get(cid, []))
+        ov = overrides.get(cid) or next((overrides[e["name"]] for e in plist if e["name"] in overrides), None)
+        c = ([ov] if ov else []) + [e["logo"] for e in plist] + ([m] if m else []) + list(guide_icons.get(cid, []))
         candidates[cid] = list(dict.fromkeys(u for u in c if u))
     # also find replacements for broken logos on entries with no tvg-id
     for e in entries:
         if not e["id"]:
             m = tv_logos_match(index, e["name"])
-            candidates[("noid", e["name"])] = list(dict.fromkeys(u for u in [e["logo"], m] if u))
+            candidates[("noid", e["name"])] = list(dict.fromkeys(
+                u for u in [overrides.get(e["name"]), e["logo"], m] if u))
 
     status = check_urls(u for c in candidates.values() for u in c)
     playlist_logos = {e["logo"] for e in entries if e["logo"]}
 
-    def usable(u):  # your own logo is kept unless it is definitely broken
-        return status.get(u) == "ok" or (u in playlist_logos and status.get(u) == "unknown")
+    mine = playlist_logos | set(overrides.values())
+
+    def usable(u):  # your own logos (playlist or override) are kept unless definitely broken
+        return status.get(u) == "ok" or (u in mine and status.get(u) == "unknown")
     chosen = {k: next((u for u in c if usable(u)), None) for k, c in candidates.items()}
 
     lines, fixed, none, unverified = [], 0, [], []
+    for key, url in sorted(overrides.items()):
+        if status.get(url) == "broken":
+            lines.append(f"OVERRIDE BROKEN  {key}: {url}  (fell back to the next working logo)")
     for e in entries:
         key = e["id"] or ("noid", e["name"])
+        ov = overrides.get(e["id"]) or overrides.get(e["name"])
+        if ov and usable(ov):
+            continue
         st = status.get(e["logo"])
         if st == "ok":
             continue

@@ -15,6 +15,27 @@ def find_files(path):
     return files
 
 
+def load_adult_filter(path):
+    """Return a function entry -> matched phrase (or None) using adult_filter.txt."""
+    block, allow = [], []
+    if os.path.exists(path):
+        for line in open(path, encoding="utf-8"):
+            kind, _, phrase = line.strip().partition(":")
+            if line.lstrip().startswith("#") or not phrase.strip():
+                continue
+            pat = re.compile(r"(?<![a-z0-9])" + re.escape(phrase.strip().lower()) + r"(?![a-z0-9])")
+            (block if kind.strip().lower() == "block" else allow if kind.strip().lower() == "allow" else []).append(
+                (phrase.strip(), pat))
+
+    def match(entry):
+        text = " | ".join(entry.get(k, "") for k in ("group", "name", "title", "id")).lower()
+        text = text.replace(".", " ").replace("_", " ")
+        if any(p.search(text) for _, p in allow):
+            return None
+        return next((w for w, p in block if p.search(text)), None)
+    return match
+
+
 def read_entries(path):
     """Return a list of dicts: id, name, logo, file (one per #EXTINF line, across all files)."""
     entries = []
@@ -28,6 +49,8 @@ def read_entries(path):
                 "id": attrs.get("tvg-id", "").strip(),
                 "name": attrs.get("tvg-name", "").strip() or title.strip() or line.rsplit(",", 1)[-1].strip(),
                 "logo": attrs.get("tvg-logo", "").strip(),
+                "group": attrs.get("group-title", "").strip(),
+                "title": line.rstrip("\n").rsplit('",', 1)[-1].strip() if '",' in line else "",
                 "file": os.path.relpath(f, path) if os.path.isdir(path) else os.path.basename(f),
             })
     return entries

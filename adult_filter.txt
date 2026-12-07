@@ -1,0 +1,27 @@
+# Adult channel filter. Matching channels are dropped from the guide and from fixed_playlists/.
+# Checked against each entry's group-title, tvg-name, display title and tvg-id (case doesn't matter,
+# whole words only, so "adult" does not match "adultswim" but does match "Adult Movies").
+#
+#   block: <word or phrase>   remove channels that contain it
+#   allow: <word or phrase>   never remove channels that contain it (wins over block)
+
+block: adult
+block: adults
+block: xxx
+block: 18+
+block: porn
+block: porno
+block: erotic
+block: erotica
+block: playboy
+block: hustler
+block: penthouse
+block: brazzers
+block: vivid
+block: dorcel
+block: redlight
+block: babestation
+block: spice tv
+block: pink'o
+
+allow: adult swim
