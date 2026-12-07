@@ -133,7 +133,8 @@ def tv_logos_match(index, name):
         hits = index.get(_key(base))
     if not hits:
         return None
-    path = hits.get(COUNTRY_DIRS[cc]) or hits.get("international") or hits.get("misc") or next(iter(hits.values()))
+    path = (hits.get(COUNTRY_DIRS[cc]) or hits.get("international") or hits.get("misc")
+            or hits.get("united-states") or hits.get("united-kingdom") or next(iter(hits.values())))
     return TV_LOGOS_RAW + path
 
 
