@@ -64,7 +64,7 @@ def main(channels, sources, out):
                      for e, w in removed)
     print(f"Adult filter removed {len(removed)} entries")
     files = playlists.find_files(channels)
-    wanted = {e["id"] for e in entries if e["id"]}
+    wanted = {e["gid"] for e in entries if e["gid"]}
     print(f"Scanned {len(files)} playlist file(s): {len(entries)} entries, {len(wanted)} unique tvg-ids")
     for f in files:
         print("   ", os.path.relpath(f, channels) if os.path.isdir(channels) else f)
@@ -93,7 +93,7 @@ def main(channels, sources, out):
                         dns = [d.text or "" for d in el.findall("display-name")]
                         names[raw] = dns[0] if dns else ""
                         cid = aliases.get(raw, raw)
-                        h = {} if cid in wanted else index.lookup(raw, dns)
+                        h = index.lookup(raw, dns)    # also when the id is used exactly by another playlist
                         if cid in wanted or h:
                             chan[raw] = ET.tostring(el, encoding="unicode")
                             if h:
@@ -120,27 +120,28 @@ def main(channels, sources, out):
             cid = aliases.get(raw, raw)
             if cid in wanted:
                 exact.setdefault(cid, raw)
-        # name candidates: per tvg-id keep the strongest kind; skip if two guide channels tie
-        best = {}
+        # name candidates: per tvg-id keep the strongest kind; copies of one channel (HD/SD,
+        # station/relay) are resolved by preference, genuinely different channels are skipped
+        cands = {}
         for raw, h in hits.items():
             if not with_progs.get(raw):
                 continue
             for wid, kind in h.items():
-                cur = best.get(wid)
-                if cur is None or matching.RANK[kind] < matching.RANK[cur[1]]:
-                    best[wid] = (raw, kind, False)
-                elif matching.RANK[kind] == matching.RANK[cur[1]] and cur[0] != raw:
-                    # call signs: prefer the plain one (WTSP-DT over WTSP-DT2); names: ambiguous
-                    if kind == "cs" and len(raw) != len(cur[0]):
-                        best[wid] = (min(raw, cur[0], key=len), kind, False)
-                    else:
-                        best[wid] = (cur[0], kind, True)
+                cands.setdefault(wid, []).append((matching.RANK[kind], kind, raw))
         named = {}
-        for wid, (raw, kind, amb) in best.items():
-            if amb:
-                ambiguous.append(f"{wid}  ({index.names.get(wid, '')})  [{label}] several '{kind}' matches")
-            else:
-                named[wid] = (raw, kind)
+        for wid, lst in cands.items():
+            top = min(r for r, _, _ in lst)
+            lst = [(k, raw) for r, k, raw in lst if r == top]
+            kind = lst[0][0]
+            raws = sorted({raw for _, raw in lst})
+            if len(raws) > 1 and kind != "cs":
+                keys = {matching.same_channel_key(r, names.get(r, "")) for r in raws}
+                if len(keys) > 1:
+                    ambiguous.append(f"{wid}  ({index.names.get(wid, '')})  [{label}] "
+                                     f"could be: {', '.join(raws[:4])}")
+                    continue
+            raw = min(raws, key=lambda r: (matching.variant_rank(r, names.get(r, "")), -with_progs[r], len(r), r))
+            named[wid] = (raw, kind)
         per_source.append({"label": label, "provider": provider, "exact": exact, "named": named,
                            "chan": chan, "names": names})
         line = (f"{label}: channels={len(names)} with_programmes={len(with_progs)} exact={len(exact)} "
@@ -163,6 +164,7 @@ def main(channels, sources, out):
     for wid, (_, i, raw, _) in winner.items():
         serve[(i, raw)].append(wid)
 
+    names_only = {e["gid"] for e in entries if not e["id"]}
     channel_xml = {}
     for wid, (_, i, raw, kind) in winner.items():
         x = per_source[i]["chan"].get(raw)
@@ -171,8 +173,10 @@ def main(channels, sources, out):
         except ET.ParseError:
             el = ET.Element("channel")
         el.set("id", wid)
-        if not el.findall("display-name"):
-            ET.SubElement(el, "display-name").text = index.names.get(wid, wid)
+        if wid in names_only or not el.findall("display-name"):
+            dn = ET.Element("display-name")
+            dn.text = index.names.get(wid, wid)
+            el.insert(0, dn)
         channel_xml[wid] = ET.tostring(el, encoding="unicode")
     # channels a source lists without any schedule: keep their name/logo entry
     for src in per_source:

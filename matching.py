@@ -68,8 +68,34 @@ def _strip_name(name):
     return re.sub(r"\s+", " ", s).strip(" -|:"), country
 
 
+def clean(name):
+    """Public helper: ('US Bloomberg' -> ('Bloomberg', 'us'))."""
+    return _strip_name(name)
+
+
+def variant_rank(raw_id, display_name):
+    """Lower is better among copies of one channel: main station over relays, HD over SD."""
+    rid = (raw_id or "").upper()
+    rank = 0
+    if re.search(r"-(LD|CD|LP)\d*\b", rid):        # low-power relay, not the main station
+        rank += 4
+    if re.search(r"-(DT|TV)\d+\b", rid):           # sub-channel (WOIO-DT2)
+        rank += 2
+    if not re.search(r"\b(HD|FHD|UHD|4K)\b", (raw_id or "").replace(".", " ") + " " + (display_name or ""), re.I):
+        rank += 1
+    return rank
+
+
+def same_channel_key(raw_id, display_name):
+    """Equal for copies of one channel (Canal.D.ca2 / Canal.D.HD.ca2), different for Global Toronto / Calgary."""
+    base = re.sub(r"\.[a-z_]+\d*$", "", raw_id or "", flags=re.I).replace(".", " ")
+    base = re.sub(r"-(DT|TV|LD|CD|LP)\d*$", "", base, flags=re.I)
+    return (_key(_strip_name(base)[0], weak=True), _key(_strip_name(display_name or "")[0], weak=True))
+
+
 def _key(s, weak=False):
-    s = _ascii(s).lower().replace("&", " and ").replace("+", " plus ").replace("'", "")
+    s = re.sub(r"([a-z])([A-Z])", r"\1 \2", _ascii(s))    # SkySpCricket -> Sky Sp Cricket
+    s = s.lower().replace("&", " and ").replace("+", " plus ").replace("'", "")
     words = [ABBREV.get(w, w) for w in re.split(r"[^a-z0-9]+", s) if w and w != "the"]
     if weak:
         words = [w for w in words if w not in GENERIC]
@@ -137,8 +163,10 @@ class Index:
         self.shared = {}      # tvg-id -> other channel names using the same id
         first_key = {}
         for e in entries:
-            if not e["id"]:
+            gid = e.get("gid") or e["id"]
+            if not gid:
                 continue
+            e = dict(e, id=gid)
             if e["id"] in self.names:
                 # providers sometimes reuse one id for different channels: only the first one is matched
                 k = _key(_strip_name(e["name"])[0], weak=True)

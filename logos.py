@@ -8,6 +8,8 @@ Every URL is checked; the first one that actually returns an image is used.
 Nothing is downloaded into the repo - the guide just links to the working URL.
 """
 import json, os, re, time, urllib.error, urllib.request
+
+import matching
 from concurrent.futures import ThreadPoolExecutor
 
 UA = "Grainer-EPG/1.0 (+https://github.com/limperstickhelp23/Grainer; logo availability check)"
@@ -108,6 +110,11 @@ def tv_logos_match(index, name):
     clean = re.sub(r"\s*\([^)]*\)", "", name).strip()
     base, cc = _country(clean)
     hits = index.get(_key(base))
+    if not hits:  # provider-style names: "US Bloomberg", "CA (FR) Canal D SD (P)", "UK: Sky Sports Cricket"
+        b2, c2 = matching.clean(name)
+        if b2:
+            base, cc = b2, (c2 if c2 in COUNTRY_DIRS else cc)
+            hits = index.get(_key(base))
     if not hits:  # numbered event channels: "Stan Sport AU 03" -> "Stan Sport AU"
         base, cc = _country(re.sub(r"\s+\d+$", "", clean))
         hits = index.get(_key(base))
@@ -136,8 +143,8 @@ def assign(channel_ids, guide_icons, entries, overrides=None):
     """
     by_id = {}
     for e in entries:
-        if e["id"]:
-            by_id.setdefault(e["id"], []).append(e)
+        if e.get("gid") or e["id"]:
+            by_id.setdefault(e.get("gid") or e["id"], []).append(e)
 
     overrides = overrides or {}
     index = load_tv_logos()

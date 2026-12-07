@@ -53,4 +53,7 @@ def read_entries(path):
                 "title": line.rstrip("\n").rsplit('",', 1)[-1].strip() if '",' in line else "",
                 "file": os.path.relpath(f, path) if os.path.isdir(path) else os.path.basename(f),
             })
+            e = entries[-1]
+            # players match EPG by tvg-id, or by channel name when there is none
+            e["gid"] = e["id"] or e["name"]
     return entries
