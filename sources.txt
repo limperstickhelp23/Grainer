@@ -1,6 +1,7 @@
 # One XMLTV URL per line (.xml or .xml.gz). Order = priority: the first source
 # that has programmes for a channel wins. Unreachable sources are skipped.
 # Exact id matches beat name matches; "secret:" sources (your provider) only fill gaps.
+# Channels whose names differ from the guide are matched by name (see name_matches.txt).
 https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz
