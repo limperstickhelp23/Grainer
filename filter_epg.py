@@ -13,7 +13,7 @@ source that lists a channel with an empty schedule can't block a later one.
 import collections, gzip, io, os, re, sys, tempfile, urllib.request
 import xml.etree.ElementTree as ET
 
-import logos, matching, playlists
+import iptv_org, logos, matching, playlists
 
 
 def load_aliases(path):
@@ -28,6 +28,9 @@ def load_aliases(path):
 
 
 def open_source(url):
+    if not url.startswith(("http://", "https://", "file:")):
+        raw = open(url, "rb")
+        return gzip.GzipFile(fileobj=raw) if raw.peek(2)[:2] == b"\x1f\x8b" else raw
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 epg-filter"})
     resp = urllib.request.urlopen(req, timeout=300)
     raw = io.BufferedReader(resp, buffer_size=1 << 20)
@@ -40,6 +43,10 @@ def read_sources(path):
     for line in open(path, encoding="utf-8"):
         line = line.strip()
         if not line or line.startswith("#"):
+            continue
+        if line.startswith("local:"):
+            path = line.split(":", 1)[1].strip()
+            out.append((line, os.path.abspath(path) if os.path.exists(path) else "", False))
             continue
         if line.startswith("secret:"):
             name = line.split(":", 1)[1].strip()
@@ -82,6 +89,22 @@ def main(channels, sources, out):
     aliases = load_aliases(os.path.join(here, "aliases.txt"))
     overrides = logos.load_overrides(os.path.join(here, "logo_overrides.txt"))
     index = matching.Index(entries)
+    org = iptv_org.IptvOrg()
+    org_logos, n_org = {}, 0
+    if org.available:
+        first = {}
+        for e in entries:
+            if e["gid"]:
+                first.setdefault(e["gid"], e)
+        for gid, e in first.items():
+            cid = org.find(e)
+            if cid:
+                n_org += 1
+                index.add_names(gid, org.names(cid), org.country(cid))
+                lg = org.logo(cid)
+                if lg:
+                    org_logos[gid] = lg
+        print(f"iptv-org: recognised {n_org} channels, {len(org_logos)} with a logo")
     catalog = gzip.open("all_ids.txt.gz", "wt", encoding="utf-8")
     tmpdir = tempfile.mkdtemp(prefix="grainer-")
     per_source = []   # dicts: exact {wid: raw}, named {wid: (raw, kind)}, chan {raw: xml}, names {raw: name}
@@ -93,7 +116,8 @@ def main(channels, sources, out):
         with_progs, n_prog, err = collections.Counter(), 0, ""
         tmp = open(os.path.join(tmpdir, f"{i}.tsv"), "w", encoding="utf-8", newline="\n")
         if not url:
-            err = "not configured (add it under Settings > Secrets and variables > Actions)"
+            err = ("not present this run (the grab step was skipped or failed)" if label.startswith("local:")
+                   else "not configured (add it under Settings > Secrets and variables > Actions)")
         else:
             try:
                 for _, el in ET.iterparse(open_source(url), events=("end",)):
@@ -214,7 +238,7 @@ def main(channels, sources, out):
             for wid, others in sorted(index.shared.items()):
                 f.write(f"  {wid}: {index.names[wid]}  |  also: {', '.join(others[:4])}\n")
 
-    chosen_by_key = apply_logos(channel_xml, entries, overrides)
+    chosen_by_key = apply_logos(channel_xml, entries, overrides, org_logos)
     write_fixed_playlists(channels, files, entries, chosen_by_key, is_dropped, overrides)
 
     # ---- pass 2: write the guide ----
@@ -254,18 +278,26 @@ def main(channels, sources, out):
     by_kind = collections.Counter(w[3] if w[3] == "exact" else "name" for w in winner.values())
     print(f"\nMatched {len(found)}/{len(wanted)} ids ({by_kind['exact']} exact, {by_kind['name']} by name/call sign),"
           f" {n_written} programmes. Missing {len(missing)}.")
+    group_of = {}
+    for e in entries:
+        group_of.setdefault(e["gid"], e.get("group", ""))
+    grabbed = {wid for wid, w in winner.items() if per_source[w[1]]["label"].startswith("local:")}
+    with open("grab_needed.txt", "w", encoding="utf-8") as f:
+        for gid in sorted(set(missing) | grabbed):
+            f.write(f"{gid}\t{index.names.get(gid, gid)}\t{group_of.get(gid, '')}\n")
+    print(f"{len(grabbed)} channels came from the grabber")
     with open("missing_ids.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(f"{m}\t{index.names.get(m, '')}" for m in missing) + "\n")
     write_report(report, missing, all_ids)
 
 
-def apply_logos(channel_xml, entries, overrides):
+def apply_logos(channel_xml, entries, overrides, org_logos=None):
     """Give every guide channel a working <icon>; write logos_report.txt."""
     if os.environ.get("SKIP_LOGOS"):
         return {"__working__": set()}
     parsed = {cid: ET.fromstring(x) for cid, x in channel_xml.items()}
     guide_icons = {cid: [i.get("src") for i in el.findall("icon") if i.get("src")] for cid, el in parsed.items()}
-    per_channel, chosen_by_key, report, working = logos.assign(list(parsed), guide_icons, entries, overrides)
+    per_channel, chosen_by_key, report, working = logos.assign(list(parsed), guide_icons, entries, overrides, org_logos)
     chosen_by_key["__working__"] = working
     for cid, el in parsed.items():
         url = per_channel.get(cid)

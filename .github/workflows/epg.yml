@@ -15,15 +15,43 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Download iptv-org data and the channels still missing last time
+        run: |
+          mkdir -p .cache/iptv-org
+          for f in channels logos guides; do
+            curl -sSfL --retry 2 -o .cache/iptv-org/$f.json "https://raw.githubusercontent.com/iptv-org/api/gh-pages/$f.json" || echo "could not get $f.json"
+          done
+          for s in tvtv.us tvpassport.com tvguide.com mytelly.co.uk; do
+            curl -sSfL --retry 2 -o .cache/iptv-org/$s.channels.xml "https://raw.githubusercontent.com/iptv-org/epg/master/sites/$s/$s.channels.xml" || echo "could not get $s list"
+          done
+          base="https://raw.githubusercontent.com/${{ github.repository }}/epg"
+          curl -sSfL -o grab_needed.txt "$base/grab_needed.txt" || curl -sSfL -o grab_needed.txt "$base/missing_ids.txt" || true
+          python grab_prep.py grab_needed.txt grab.channels.xml grab_map.tsv
+      - name: Grab those channels with iptv-org/epg (best effort)
+        if: hashFiles('grab.channels.xml') != ''
+        continue-on-error: true
+        timeout-minutes: 35
+        run: |
+          git clone -q --depth 1 https://github.com/iptv-org/epg.git iptv-epg
+          cd iptv-epg
+          npm install --no-audit --no-fund --loglevel=error
+          npm run grab --- --channels=../grab.channels.xml --output=../grabbed_raw.xml --maxConnections=5 --days=3 --timeout=20000
+      - name: Rename grabbed channels to your tvg-ids
+        if: hashFiles('grabbed_raw.xml') != ''
+        continue-on-error: true
+        run: python grab_post.py grabbed_raw.xml grab_map.tsv grabbed.xml
       - env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROVIDER_EPG_URL: ${{ secrets.PROVIDER_EPG_URL }}
         run: python filter_epg.py channels sources.txt epg.xml.gz
       - name: Publish to the "epg" branch (keeps main history clean)
         run: |
-          mkdir out && mv epg.xml.gz missing_ids.txt report.txt all_ids.txt.gz logos_report.txt adult_removed.txt name_matches.txt fixed_playlists out/
+          mkdir out && mv epg.xml.gz missing_ids.txt report.txt all_ids.txt.gz logos_report.txt adult_removed.txt name_matches.txt grab_needed.txt fixed_playlists out/
+          cp grab_map.tsv out/grab_map.txt 2>/dev/null || true
           cd out
           git init -q -b epg
           git config user.name "github-actions"

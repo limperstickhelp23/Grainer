@@ -149,7 +149,7 @@ def load_overrides(path):
     return out
 
 
-def assign(channel_ids, guide_icons, entries, overrides=None):
+def assign(channel_ids, guide_icons, entries, overrides=None, org_logos=None):
     """
     channel_ids: ids in the guide; guide_icons: id -> [icon urls from the guide];
     entries: playlist entries. Returns (id -> logo url or None, key -> logo url, report text, url -> works).
@@ -160,6 +160,7 @@ def assign(channel_ids, guide_icons, entries, overrides=None):
             by_id.setdefault(e.get("gid") or e["id"], []).append(e)
 
     overrides = overrides or {}
+    org_logos = org_logos or {}
     index = load_tv_logos()
     candidates = {}
     for cid in channel_ids:
@@ -169,14 +170,15 @@ def assign(channel_ids, guide_icons, entries, overrides=None):
         ov = overrides.get(cid) or next((overrides[e["name"]] for e in plist if e["name"] in overrides), None)
         # guide icons last, secure (https) ones first
         gi = sorted(guide_icons.get(cid, []), key=lambda u: (not u.startswith("https://"), "tmsimg" in u))
-        c = ([ov] if ov else []) + [e["logo"] for e in plist] + ([m] if m else []) + gi
+        og = org_logos.get(cid)
+        c = ([ov] if ov else []) + [e["logo"] for e in plist] + ([m] if m else []) + ([og] if og else []) + gi
         candidates[cid] = list(dict.fromkeys(u for u in c if u))
     # also find replacements for broken logos on entries with no tvg-id
     for e in entries:
         if not e["id"]:
             m = tv_logos_match(index, e["name"])
             candidates[("noid", e["name"])] = list(dict.fromkeys(
-                u for u in [overrides.get(e["name"]), e["logo"], m] if u))
+                u for u in [overrides.get(e["name"]), e["logo"], m, org_logos.get(e.get("gid") or e["name"])] if u))
 
     status = check_urls(u for c in candidates.values() for u in c)
     playlist_logos = {e["logo"] for e in entries if e["logo"]}

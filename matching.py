@@ -39,7 +39,7 @@ def _ascii(s):
 
 
 def id_country(cid):
-    low = (cid or "").lower()
+    low = (cid or "").lower().split("@")[0]          # "WOIO431.us@HD" -> "woio431.us"
     for pat, c in ID_COUNTRY:
         if pat.search(low):
             return c
@@ -61,6 +61,9 @@ def _strip_name(name):
                  re.I)
     if m:
         country, s = PREFIX_COUNTRY[m.group(1).lower()], m.group(2)
+    m = re.match(r"^(.+?)\s+(USA|US|CA|UK|GB|AU|NZ|FR|DE|IT|ES|IN)$", s.strip())   # "BNN Bloomberg CA"
+    if m and not country:
+        country, s = PREFIX_COUNTRY[m.group(2).lower()], m.group(1)
     s = re.sub(r"\((?:[A-Z]|[A-Z]{1,2}\d?)\)", " ", s)              # (P) (D) (E) (B) (R) (H)
     s = re.sub(r"\((?:[KWC][A-Z]{2,3})\)", " ", s)                  # (WTSP) (CKY): kept as call-sign keys
     s = re.sub(r"\[[^\]]*\]", " ", s)                               # [Opt-1]
@@ -75,13 +78,16 @@ def clean(name):
 
 def variant_rank(raw_id, display_name):
     """Lower is better among copies of one channel: main station over relays, HD over SD."""
-    rid = (raw_id or "").upper()
+    rid = ((raw_id or "") + " " + (display_name or "")).upper()
     rank = 0
     if re.search(r"-(LD|CD|LP)\d*\b", rid):        # low-power relay, not the main station
         rank += 4
-    if re.search(r"-(DT|TV)\d+\b", rid):           # sub-channel (WOIO-DT2)
+    if re.search(r"-(DT|TV)([2-9]|\d\d)\b", rid):  # sub-channel (WOIO-DT2); DT1 is the main one
         rank += 2
-    if not re.search(r"\b(HD|FHD|UHD|4K)\b", (raw_id or "").replace(".", " ") + " " + (display_name or ""), re.I):
+    text = (raw_id or "").replace(".", " ") + " " + (display_name or "")
+    if re.search(r"\b(4K|UHD|8K)\b", text, re.I):        # separate 4K feeds often carry a different schedule
+        rank += 2
+    elif not re.search(r"\b(HD|FHD)\b", text, re.I):
         rank += 1
     return rank
 
@@ -112,7 +118,8 @@ def playlist_keys(entry):
         country = next((c for word, c in GROUP_COUNTRY if word in g), None)
     keys = set()
     raw = _ascii(entry["name"])
-    for cs in re.findall(r"\(([KWC][A-Z]{2,3})\)", raw) + CALLSIGN.findall(raw):
+    networks = re.search(r"\b(ABC|CBS|NBC|FOX|CW|PBS|MNT|MYTV|ION|UNIVISION|TELEMUNDO|UNIMAS|METV|LOC)\b", raw, re.I)
+    for cs in re.findall(r"\(([KWC][A-Z]{2,3})\)", raw) + (CALLSIGN.findall(raw) if networks else []):
         if country in (None, "us", "ca") and cs.upper() not in NOT_CALLSIGNS:
             keys.add(("cs", cs.upper()))
     if name:
@@ -138,7 +145,7 @@ def guide_keys(raw_id, display_names):
         m = re.match(r"^([KW][A-Z]{2,3})(?:-(?:DT|TV|HD|LD|CD)\d*)?\b", dn)
         if m and country in (None, "us") and m.group(1) not in NOT_CALLSIGNS:
             keys.add(("cs", m.group(1)))
-        for cs in re.findall(r"\(([KWC][A-Z]{2,3})\)", dn):
+        for cs in re.findall(r"\(([KWC][A-Z]{2,3})(?:-(?:DT|TV|LD|CD)\d*)?\)", dn):
             if country in (None, "us", "ca") and cs not in NOT_CALLSIGNS:
                 keys.add(("cs", cs))
         name, _ = _strip_name(dn)
@@ -178,6 +185,14 @@ class Index:
             country, keys = playlist_keys(e)
             for k in keys:
                 self.by_key.setdefault(k, {}).setdefault(e["id"], country)
+
+    def add_names(self, gid, names, country):
+        """Extra names for a channel (e.g. iptv-org alternative names)."""
+        for n in names:
+            name, _ = _strip_name(n)
+            k = _key(name)
+            if len(k) >= 3:
+                self.by_key.setdefault(("s", k), {}).setdefault(gid, country)
 
     def lookup(self, raw_id, display_names):
         """Return {tvg-id: kind} this guide channel could stand in for."""
