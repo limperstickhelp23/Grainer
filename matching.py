@@ -153,6 +153,8 @@ class Index:
 
     def lookup(self, raw_id, display_names):
         """Return {tvg-id: kind} this guide channel could stand in for."""
+        if "dummy" in (raw_id or "").lower():      # placeholder channels with no real schedule
+            return {}
         country, keys = guide_keys(raw_id, display_names)
         hits = {}
         for kind, key in keys:
