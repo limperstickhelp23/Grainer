@@ -243,6 +243,20 @@ def main(channels, sources, out):
 
     # ---- pass 2: write the guide ----
     seen, n_written, bad_lines = set(), 0, 0
+    # drop listings that ended more than 12 hours ago (XMLTV times compare as text once made UTC)
+    import datetime
+    cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=12)).strftime("%Y%m%d%H%M%S")
+
+    def ended_before_cutoff(el):
+        stop = el.get("stop") or ""
+        m = re.match(r"(\d{14})\s*([+-]\d{4})?", stop)
+        if not m:
+            return False
+        t = datetime.datetime.strptime(m.group(1), "%Y%m%d%H%M%S")
+        if m.group(2):
+            sign = 1 if m.group(2)[0] == "+" else -1
+            t -= sign * datetime.timedelta(hours=int(m.group(2)[1:3]), minutes=int(m.group(2)[3:5]))
+        return t.strftime("%Y%m%d%H%M%S") < cutoff
     with gzip.open(out, "wt", encoding="utf-8", compresslevel=9) as w:
         w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Grainer">\n')
         for cid in sorted(channel_xml):
@@ -258,6 +272,8 @@ def main(channels, sources, out):
                         el = ET.fromstring(x)
                     except ET.ParseError:
                         bad_lines += 1
+                        continue
+                    if ended_before_cutoff(el):
                         continue
                     for wid in targets:
                         key = (wid, el.get("start"))
