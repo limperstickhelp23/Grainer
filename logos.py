@@ -106,6 +106,19 @@ def load_tv_logos():
     return index
 
 
+def _lookup_shortening(index, base, country_dir):
+    """'Willow Cricket' -> try 'Willow Cricket', then 'Willow' (same country only for shortened names)."""
+    words = base.split()
+    for n in range(len(words), 0, -1):
+        k = _key(" ".join(words[:n]))
+        if len(k) < (3 if n == len(words) else 4):
+            break
+        hits = index.get(k)
+        if hits and (n == len(words) or country_dir in hits):
+            return hits
+    return None
+
+
 def tv_logos_match(index, name):
     clean = re.sub(r"\s*\([^)]*\)", "", name).strip()
     base, cc = _country(clean)
@@ -114,7 +127,7 @@ def tv_logos_match(index, name):
         b2, c2 = matching.clean(name)
         if b2:
             base, cc = b2, (c2 if c2 in COUNTRY_DIRS else cc)
-            hits = index.get(_key(base))
+            hits = _lookup_shortening(index, base, COUNTRY_DIRS[cc])
     if not hits:  # numbered event channels: "Stan Sport AU 03" -> "Stan Sport AU"
         base, cc = _country(re.sub(r"\s+\d+$", "", clean))
         hits = index.get(_key(base))
@@ -154,7 +167,9 @@ def assign(channel_ids, guide_icons, entries, overrides=None):
         name = plist[0]["name"] if plist else cid
         m = tv_logos_match(index, name)
         ov = overrides.get(cid) or next((overrides[e["name"]] for e in plist if e["name"] in overrides), None)
-        c = ([ov] if ov else []) + [e["logo"] for e in plist] + ([m] if m else []) + list(guide_icons.get(cid, []))
+        # guide icons last, secure (https) ones first
+        gi = sorted(guide_icons.get(cid, []), key=lambda u: (not u.startswith("https://"), "tmsimg" in u))
+        c = ([ov] if ov else []) + [e["logo"] for e in plist] + ([m] if m else []) + gi
         candidates[cid] = list(dict.fromkeys(u for u in c if u))
     # also find replacements for broken logos on entries with no tvg-id
     for e in entries:
