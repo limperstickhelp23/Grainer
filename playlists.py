@@ -57,3 +57,14 @@ def read_entries(path):
             # players match EPG by tvg-id, or by channel name when there is none
             e["gid"] = e["id"] or e["name"]
     return entries
+
+
+def load_skip_groups(path):
+    """Return a function entry -> True if its group-title is listed in skip_groups.txt."""
+    groups = set()
+    if os.path.exists(path):
+        for line in open(path, encoding="utf-8"):
+            line = line.strip()
+            if line and not line.startswith("#"):
+                groups.add(line.lower())
+    return lambda entry: (entry.get("group") or "").strip().lower() in groups

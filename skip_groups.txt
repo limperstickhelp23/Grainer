@@ -1,0 +1,12 @@
+# Playlist groups to leave out completely (no guide, no logos, not in fixed_playlists/).
+# One group-title per line, exactly as it appears in the playlist (capital letters don't matter).
+Portugal
+BRAZIL
+LATINO
+Latino | ESPN | DEPORTES
+Argentina
+Colombia
+PERU
+Chile
+Uruguay
+VENEZUELA

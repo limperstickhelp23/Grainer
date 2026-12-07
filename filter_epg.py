@@ -54,10 +54,19 @@ def read_sources(path):
 def main(channels, sources, out):
     here = os.path.dirname(os.path.abspath(sources))
     all_entries = playlists.read_entries(channels)
-    is_adult = playlists.load_adult_filter(os.path.join(here, "adult_filter.txt"))
+    adult_match = playlists.load_adult_filter(os.path.join(here, "adult_filter.txt"))
+    skip_group = playlists.load_skip_groups(os.path.join(here, "skip_groups.txt"))
+    skipped = [e for e in all_entries if skip_group(e)]
+    print(f"Skipped {len(skipped)} entries in groups listed in skip_groups.txt")
+
+    def is_adult(e):  # also used to leave skipped groups out of fixed_playlists/
+        return None if skip_group(e) else adult_match(e)
+
+    def is_dropped(e):
+        return skip_group(e) or bool(adult_match(e))
     removed = [(e, is_adult(e)) for e in all_entries]
     removed = [(e, w) for e, w in removed if w]
-    entries = [e for e in all_entries if not is_adult(e)]
+    entries = [e for e in all_entries if not is_dropped(e)]
     with open("adult_removed.txt", "w", encoding="utf-8") as f:
         f.write(f"{len(removed)} adult entries removed (matched word in brackets):\n")
         f.writelines(f"  {e['name']}  [{e['id'] or 'no id'}]  group={e['group']!r}  ({e['file']})  [{w}]\n"
@@ -206,7 +215,7 @@ def main(channels, sources, out):
                 f.write(f"  {wid}: {index.names[wid]}  |  also: {', '.join(others[:4])}\n")
 
     chosen_by_key = apply_logos(channel_xml, entries, overrides)
-    write_fixed_playlists(channels, files, entries, chosen_by_key, is_adult, overrides)
+    write_fixed_playlists(channels, files, entries, chosen_by_key, is_dropped, overrides)
 
     # ---- pass 2: write the guide ----
     seen, n_written, bad_lines = set(), 0, 0

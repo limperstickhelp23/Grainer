@@ -25,6 +25,9 @@ Your provider's own guide fills whatever is still missing. Its link contains you
 > Never upload a provider playlist with its stream links. Keep only the `#EXTINF` lines (stream lines can be
 > `http://localhost`): the links contain your username and password and this repo is public.
 
+## Skipping whole groups
+List playlist group-titles in `skip_groups.txt` (one per line) to leave those channels out entirely.
+
 ## Adult filter
 `adult_filter.txt` removes adult channels from the guide and from `fixed_playlists/`. Your files in `channels/`
 are never edited. Add `block:` words to remove more, or `allow:` words to keep a channel that was caught by
