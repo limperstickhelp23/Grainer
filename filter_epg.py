@@ -355,9 +355,9 @@ def write_fixed_playlists(channels, files, entries, chosen_by_key, is_adult, ove
                         continue
                     new = chosen_by_key.get(cid) if cid else chosen_by_key.get(("noid", name))
                     old = a.get("tvg-logo", "")
-                    ov = overrides.get(cid) or overrides.get(name)
-                    if ov and new == ov:
-                        pass  # your override wins even over a working logo
+                    ov = overrides.get(name) or overrides.get(title) or overrides.get(cid)
+                    if ov:
+                        new = ov  # your override wins, per channel name first (ids can be shared)
                     elif old in chosen_by_key.get("__working__", set()):
                         new = None
                     if new and new != old:
