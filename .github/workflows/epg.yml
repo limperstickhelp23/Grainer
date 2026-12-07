@@ -30,3 +30,13 @@ jobs:
           git config user.email "actions@github.com"
           git add . && git commit -qm "EPG $(date -u +%F_%H%M)"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" epg
+      - name: Save the error where it can be read (only if the build failed)
+        if: failure()
+        run: |
+          mkdir errlog && cp build_error.txt errlog/ 2>/dev/null || echo "no traceback captured" > errlog/build_error.txt
+          cd errlog
+          git init -q -b build-log
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add . && git commit -qm "Build error $(date -u +%F_%H%M)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" build-log

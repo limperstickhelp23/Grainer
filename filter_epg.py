@@ -82,7 +82,7 @@ def main(channels, sources, out):
     for i, (label, url, provider) in enumerate(srcs):
         chan, names, dnames, hits = {}, {}, {}, {}
         with_progs, n_prog, err = collections.Counter(), 0, ""
-        tmp = open(os.path.join(tmpdir, f"{i}.tsv"), "w", encoding="utf-8")
+        tmp = open(os.path.join(tmpdir, f"{i}.tsv"), "w", encoding="utf-8", newline="\n")
         if not url:
             err = "not configured (add it under Settings > Secrets and variables > Actions)"
         else:
@@ -103,8 +103,9 @@ def main(channels, sources, out):
                         raw = el.get("channel") or ""
                         with_progs[raw] += 1
                         if aliases.get(raw, raw) in wanted or raw in hits:
-                            tmp.write(raw.replace("\t", " ") + "\t" +
-                                      ET.tostring(el, encoding="unicode").replace("\n", " ") + "\n")
+                            x = ET.tostring(el, encoding="unicode")
+                            x = x.replace("\r\n", " ").replace("\r", " ").replace("\n", " ")
+                            tmp.write(raw.replace("\t", " ") + "\t" + x + "\n")
                             n_prog += 1
                         el.clear()
             except Exception as e:
@@ -165,7 +166,10 @@ def main(channels, sources, out):
     channel_xml = {}
     for wid, (_, i, raw, kind) in winner.items():
         x = per_source[i]["chan"].get(raw)
-        el = ET.fromstring(x) if x else ET.Element("channel")
+        try:
+            el = ET.fromstring(x) if x else ET.Element("channel")
+        except ET.ParseError:
+            el = ET.Element("channel")
         el.set("id", wid)
         if not el.findall("display-name"):
             ET.SubElement(el, "display-name").text = index.names.get(wid, wid)
@@ -175,7 +179,11 @@ def main(channels, sources, out):
         for raw, x in src["chan"].items():
             cid = aliases.get(raw, raw)
             if cid in wanted and cid not in channel_xml:
-                el = ET.fromstring(x); el.set("id", cid)
+                try:
+                    el = ET.fromstring(x)
+                except ET.ParseError:
+                    continue
+                el.set("id", cid)
                 channel_xml[cid] = ET.tostring(el, encoding="unicode")
 
     with open("name_matches.txt", "w", encoding="utf-8") as f:
@@ -192,19 +200,23 @@ def main(channels, sources, out):
     write_fixed_playlists(channels, files, entries, chosen_by_key, is_adult, overrides)
 
     # ---- pass 2: write the guide ----
-    seen, n_written = set(), 0
+    seen, n_written, bad_lines = set(), 0, 0
     with gzip.open(out, "wt", encoding="utf-8", compresslevel=9) as w:
         w.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Grainer">\n')
         for cid in sorted(channel_xml):
             w.write(channel_xml[cid])
         for i in range(len(per_source)):
-            with open(os.path.join(tmpdir, f"{i}.tsv"), encoding="utf-8") as tmp:
+            with open(os.path.join(tmpdir, f"{i}.tsv"), encoding="utf-8", newline="\n") as tmp:
                 for line in tmp:
                     raw, _, x = line.rstrip("\n").partition("\t")
                     targets = serve.get((i, raw))
                     if not targets:
                         continue
-                    el = ET.fromstring(x)
+                    try:
+                        el = ET.fromstring(x)
+                    except ET.ParseError:
+                        bad_lines += 1
+                        continue
                     for wid in targets:
                         key = (wid, el.get("start"))
                         if key in seen:
@@ -216,6 +228,8 @@ def main(channels, sources, out):
             os.unlink(os.path.join(tmpdir, f"{i}.tsv"))
         w.write("</tv>\n")
     os.rmdir(tmpdir)
+    if bad_lines:
+        print(f"WARN skipped {bad_lines} unreadable programme entries")
 
     found = set(winner)
     missing = sorted(wanted - found)
@@ -312,4 +326,11 @@ def write_report(report, missing, all_ids):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    try:
+        main(*sys.argv[1:4])
+    except Exception:
+        import traceback
+        traceback.print_exc()          # shows in the Actions log
+        with open("build_error.txt", "w") as f:
+            traceback.print_exc(file=f)
+        sys.exit(1)
