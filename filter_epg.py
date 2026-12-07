@@ -195,6 +195,11 @@ def main(channels, sources, out):
                     f"  [{src['label']}, {'call sign' if kind == 'cs' else 'name'}]\n")
         if ambiguous:
             f.write(f"\nSkipped as ambiguous ({len(ambiguous)}):\n" + "".join(f"  {a}\n" for a in ambiguous))
+        if index.shared:
+            f.write(f"\nIds your playlist reuses for different channels ({len(index.shared)}); the guide follows the "
+                    f"first name, and a player will show that schedule on all of them:\n")
+            for wid, others in sorted(index.shared.items()):
+                f.write(f"  {wid}: {index.names[wid]}  |  also: {', '.join(others[:4])}\n")
 
     chosen_by_key = apply_logos(channel_xml, entries, overrides)
     write_fixed_playlists(channels, files, entries, chosen_by_key, is_adult, overrides)

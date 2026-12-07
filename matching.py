@@ -39,9 +39,13 @@ def _ascii(s):
 
 
 def id_country(cid):
+    low = (cid or "").lower()
     for pat, c in ID_COUNTRY:
-        if pat.search((cid or "").lower()):
+        if pat.search(low):
             return c
+    m = re.search(r"\.([a-z]{2})\d*$", low)          # any other country suffix: .hk .gr .ch ...
+    if m:
+        return "uk" if m.group(1) == "ie" else m.group(1)
     return None
 
 
@@ -130,10 +134,19 @@ class Index:
     def __init__(self, entries):
         self.by_key = {}
         self.names = {}
+        self.shared = {}      # tvg-id -> other channel names using the same id
+        first_key = {}
         for e in entries:
             if not e["id"]:
                 continue
-            self.names.setdefault(e["id"], e["name"])
+            if e["id"] in self.names:
+                # providers sometimes reuse one id for different channels: only the first one is matched
+                k = _key(_strip_name(e["name"])[0], weak=True)
+                if k and k != first_key[e["id"]]:
+                    self.shared.setdefault(e["id"], []).append(e["name"])
+                continue
+            self.names[e["id"]] = e["name"]
+            first_key[e["id"]] = _key(_strip_name(e["name"])[0], weak=True)
             country, keys = playlist_keys(e)
             for k in keys:
                 self.by_key.setdefault(k, {}).setdefault(e["id"], country)
@@ -145,6 +158,8 @@ class Index:
         for kind, key in keys:
             for wid, pc in self.by_key.get((kind, key), {}).items():
                 if pc and country and pc != country:
+                    continue
+                if kind == "w" and not (pc and country):   # loose names only within a known country
                     continue
                 if wid not in hits or RANK[kind] < RANK[hits[wid]]:
                     hits[wid] = kind
