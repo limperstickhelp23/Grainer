@@ -1,4 +1,4 @@
 # Your own logo for a channel. Always used first (it's still checked, and the report warns if it's dead).
 # Format:  tvg-id = logo URL          (for entries with no tvg-id, use the tvg-name instead)
 # Example:
-# CityNews24/7Toronto.ca = https://example.com/citynews.png
+CityNews24/7Toronto.ca = https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ92ghvKqaRA0ngLqjGdjWFN1O687ds5qIYtFq5Alegpg&s=10
