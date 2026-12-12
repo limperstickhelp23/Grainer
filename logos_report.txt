@@ -1,0 +1,1222 @@
+Playlist logos: 1542 working, 206 broken/missing with a replacement found, 568 with no working logo anywhere, 33 kept unverified (site blocked the check).
+Guide channels with a logo: 1588/1603
+
+FIXED   CA CBC Calgary HD  [cbccalgary.ca]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s71729_ll_h15_aa.png?w=360&h=270
+FIXED   CA: CBC Edmonton  [cbcedmonton.ca]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s71733_ll_h15_aa.png?w=360&h=270
+FIXED   CA CBC Halifax HD  [cbchalifax.ca]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s10084_ll_h15_ab.png?w=360&h=270
+FIXED   CA CTV Two Atlantic  [ctvatlantic.ca]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s10135_ll_h15_ab.png?w=360&h=270
+FIXED   CA CTV CALGARY (E)  [ctvcalgary.ca]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s62890_ll_h15_aa.png?w=360&h=270
+FIXED   CA CTV Toronto HD (R)  [ctvtoronto.ca]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s44784_ll_h15_aa.png?w=360&h=270
+FIXED   US NBC (KXAN) Austin  [nbc36kxan.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US BET (East)  [bether.us]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bet-her-us.png
+FIXED   US Latin Galavision  [galavision.us]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/red-bull-tv-int.png
+FIXED   US HBO East HD  [hbo.us]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-us.png
+FIXED   US VH1 (East)  [vh1.us]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/vh1-us.png
+FIXED   US WAPA America  [wapaamerica.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s63389_ll_h15_ac.png?w=360&h=270
+FIXED   CA: CBC Winnipeg  [cbcwinnipeg.ca]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s72940_ll_h15_aa.png?w=360&h=270
+FIXED   CA CTV WINNIPEG (E)  [ctvwinnipeg.ca]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s72769_ll_h15_aa.png?w=360&h=270
+FIXED   US AT&T SportsNet Pittsburgh  [360north.us]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nbc-sports-us.png
+FIXED   CA Global Calgary  [globalcalgary.ca]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/global-news-ca.png
+FIXED   AK | Anchorage | NBC KTUU  [abckatn.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   AL | Huntsville | NBC WAFF  [nbc48waff.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   FOX: LITTLE ROCK AR KLRT  [fox16klrt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   NBC: AR LITTLE ROCK KARK  [nbc4kark.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   AZ | Phoenix | CBS KPHO  [cbs5kpho.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US FOX 10 (KSAZ) Phoenix  [fox10ksaz.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX 11 (KMSB) Tucson  [fox11kmsb.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC 4 (KVOA) Tucson  [nbc4kvoa.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CBS (KCAL) Los Angeles (F)  [cbs9kcal.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s10362_ll_h9_ab.png?w=360&h=270
+FIXED   CBS: CA SAN FRANCISCO KPIX  [cbs5kpix.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   NBC: CA SAN JOSE KNTV  [nbc11kntv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s10991_ll_h15_ad.png?w=360&h=270
+FIXED   FOX: COLORADO SPRINGS CO KXRM  [fox21kxrm.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS (KCNC) Denver  [cbs4kcnc.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US FOX (KDVR) Denver  [fox31kdvr.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC (KUSA) Denver  [nbc9kusa.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US NBC 5 (KOAA) Pueblo (D)  [nbc5koaa.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   CT | Hartford | CBS WFSB  [cbs3wfsb.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US FOX 61 (WTIC) Hartford  [fox61wtic.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   CT | New Britain | NBC WVIT  [nbc30wvit.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   FOX: ORLANDO FL WOFL  [foxwofl.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   NBC: FL PANAMA CITY WJHG  [nbc7wjhg.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CBS 10 (WTSP) Tampa/Saint Petersburg (H)  [cbs10wtsp.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US NBC (WPTV) West Palm Beach  [nbc5wptv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   CBS: HI HONOLULU KGMB  [cbs5kgmb.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   CBS: ID BOISE KBOI  [cbs2kboi.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   NBC: ID BOISE KTVB  [nbc7ktvb.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   NBC: ID TWIN FALLS KTFT  [nbc7ktft.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   NBC: IN SOUTH BEND WNDU  [nbc16wndu.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   NBC: LA ALEXANDRIA KALB  [nbc4knbc.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US FOX (WGMB) Baton Rouge  [fox44wgmb.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC (WVLA) Baton Rouge  [nbc33wvla.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   FOX: LAFAYETTE LA KADN  [fox15kadn.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC (KLAF) Lafayette  [nbc46klaf.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CBS (WWL) New Orleans  [cbs4wwl.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US FOX 2 (WJBK) Detroit  [foxwjbk.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC (WDIV) Detroit  [nbcwdiv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   FOX: GRAND RAPIDS MI WXMI  [fox17wxmi.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   MI | Grand Rapids | NBC WOOD  [nbc8wood.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CBS 6 (WLNS) Lansing  [cbs6wlns.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   NBC: MS JACKSON WLBT  [nbc3wlbt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   NBC: MT BILLINGS KULR  [nbc8kulr.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   CBS: NE OMAHA KMTV  [cbs3kmtv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   NE | Omaha | NBC WOWT  [nbc6wowt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   CBS: LAS VEGAS NV KLAS  [cbs8klas.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US NBC (KSNV) Las Vegas  [nbcksnv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US NBC 7 (KRNV) Reno  [nbc7krnv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s102116_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX (WNYW) New York  [foxwnyw.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX (WPGH) Pittsburgh  [foxwpgh.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   CBS: SC COLUMBIA WLTX  [cbs19wltx.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   SC | Columbia | FOX WACH  [fox57wach.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC 10 (WIS) Columbia (H)  [nb10wis.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   FOX: KNOXVILLE TN WTNZ  [fox43wtnz.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   NBC: TN KNOXVILLE WBIR  [nbc10wbir.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US FOX (WHBQ) Memphis  [fox13whbq.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC (WMC) Memphis  [nbc5wmc.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CBS (WTVF) Nashville  [cbs5wtvf.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   FOX: AUSTIN TX KTBC  [fox67kfxv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   NBC: TX AUSTIN KXAN  [nbc36kxan.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US NBC (KPRC) Houston  [nbckprc.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CBS (KENS) San Antonio  [cbs5kens.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US FOX (KABB) San Antonio  [cw35woai.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   FOX: WACO TX KWKT  [fox44kwkt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   CBS:UT SALT LAKE CITY KUTV  [cbs2kutv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   FOX: SALT LAKE CITY UT KSTU  [fox13kstu.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   FOX: VIRGINIA BEACH VA WVBT  [fox43wvbt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS (WUSA) Washington (F)  [cbs9wusa.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US FOX (WTTG) Washington  [foxwttg.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC 4 (WRC) Washington  [nbc7witn.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   LOC | WA | YAKIMA-PASCO-RICHLAND-KENNEWICK | CBS KIMA  [cbs29kima.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   ABC: NM TESUQUE KOAT 7  [abc7koat.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US abc 2 (WSB) Atlanta (A)  [abcwsb.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   ABC: AUSTIN KVUE  [abckvue.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   ABC Detroit WXYZ  [abc7wxyz.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   USA: ABC KANSAS CITY KMBC  [abc9kmbc.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   ABC: LOUISVILLE WHAS  [abc11whas.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   ABC: MILWAUKEE WISN  [abcwisn.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   ABC: NASHVILLE WKRN  [abcwkrn.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   ABC Phoenix KNXV  [abcknvx.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   LOC | OR | PORTLAND | ABC KATU  [abc2katu.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   ABC Sacramento KXTV  [abckxtv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   USA: ABC LAS VEGAS (KTNV)  [abcktnv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   ABC: BATON ROUGE WBRZ  [abcwbrz.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   ABC33 (KSPR) Missouri  [abc9kmbc.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US CW (KDAF)  [cw33kdaf.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&h=270
+FIXED   US CW (KPLR)  [cw.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&h=270
+FIXED   US CW (KTLA)  [cw5ktla.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&h=270
+FIXED   US CW (WCCB)  [cw18wccb.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png
+FIXED   US CW (WCWN)  [cw15wcwn.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&h=270
+FIXED   US CW 18 (WKCF) ORLANDO  [cw39wsfl.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&h=270
+FIXED   US CW 44 (WTOG) Tampa/Saint Petersburg (H)  [cw44wtog.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s11894_ll_h15_aa.png?w=360&h=270
+FIXED   US CW (WUCW) (SP)  [cw23wucw.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX (WTVT) Tampa  [foxwtvt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US abc 28 (WFTS) Tampa  [abc28wfts.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS 10 (WTSP) TAMPA, FL  [cbs10wtsp.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US CBS (WTOC) Savannah (F)  [cbs11wtoc.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US NBC 12 (WXII) Greensboro/High Point/Winston-Salem (H)  [nbc12wxii.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CBS (WFMY) Greensboro (F)  [cbs2wfmy.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US FOX (WGHP) High Point (F)  [fox8wghp.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX 5 (WAGA) Atlanta  [foxwaga.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC (WXIA) Atlanta (F)  [nbcwxia.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US abc 8 (WFAA) Dallas  [abc8wfaa.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US abc9 (WFTV) Orlando  [abcwftv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC 2 (WESH) ORLANDO  [nbcwesh.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US abc 12 (KSAT) San Antonio  [abcksat.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC 4 (WOAI) San Antonio (H)  [nbcwoai.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CW 35 (KMYS) San Antonio (Y)  [cw35woai.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US ABC 26 (WGNO) New Orleans  [abc26wgno.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US abc 24 (WATN) Memphis (A)  [abc24watn.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS (WREG) Memphis  [cbs3wreg.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US CW 8 (KPAX) Missoula (H)  [cw8kpax.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   FOX: NASHVILLE TN WZTV  [foxwztv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   ABC: INDIANAPOLIS WRTV  [abcwrtv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS 4 (WTTV) Indianapolis  [cbs4wttv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US abc4 (WTAE) Pittsburgh  [abcwtae.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US abc 2 (KATU) Portland/Oregon  [abc2katu.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC 12 (KPNX) PHOENIX, AZ (D)  [nbc12kpnx.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US abc10 (KGTV) San Diego  [abckgtv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   FOX: LAS VEGAS NV KVVU  [foxkvvu.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/GNLZZGG003KZC8P.png?w=360&h=270
+FIXED   US abc3 (KESQ) Palm Springs  [abckesq.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US TXA21 (KTXA) Dallas  [telemundokxtx.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s123123_ll_h9_ab.png?w=360&h=270
+FIXED   US MyTV (KDFI)  Dallas  [fox27kdfi.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/GNLZZGG003RD32D.png?w=360&h=270
+FIXED   US NBC (WTVJ) Miami  [nbc6wtvj.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   FOX: DOTHAN AL WDFX  [fox34wdfx.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX (WFLX) West Palm Beach (F)  [fox29wflx.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS 12 (WPEC) West Palm Beach  [cbs12wpec.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US ABC 25 (WPBF) West Palm Beach  [abc25wjxx.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US abc7 (WLS) Chicago  [abc7wlstv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS 57 (WYMT-DT) Hazard  [cbs57wymtdt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US CBS (WKYT) Lexington  [cbs27wkyt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US CBS 4 (WTVY) Dothan (H)  [cbs4wtvy.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US abc8 (WMTW) Portland  [abc2katu.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   CBS: ME PORTLAND WGME  [cbs13wgme.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US abc25 (WOLO) Columbia  [abckmiz.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US abc36 (WTVQ) Lexington  [abc36wtvq.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   CBS: AZ TUCSON KOLD  [cbs13kold.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   CBS: WV HUNTINGTON WOWK  [cbs13wowk.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US ABC 16 (WGXA-DT) Macon (H)  [fox24wgxa.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX 40 (WDBD) Jackson  [fox40wdbd.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/GNLZZGG003KKRTF.png?w=360&h=270
+FIXED   WI | Green Bay | FOX WLUK  [fox11wluk.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   CBS: WI GREEN BAY WFRV  [cbs5wfrv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US FOX (WUHF) Rochester  [fox31wuhf.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   FOX: CHATTANOOGA TN WTVC  [fox9wtvcdt.us]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-us.png
+FIXED   US FOX (KBSI) Paducah  [fox23kbsi.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US AT&T SportsNet Southwest (F)  [360northanchorage.us]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fanduel-tv-us.png
+FIXED   US Greenville S.C CBS (WSPA) HD  [cbs9wnct.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s51306_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX (KSAZ) Phoenix  [fox10ksaz.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   UK: SKY SPORTS ARENA FHD  [4seven.uk]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-comedy-uk.png
+FIXED   US CW (WUPA) Atlanta  [cw69wupa.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s10098_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC (WDAM) Laurel  [nbc7wdam.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   LOC | MI | DETROIT | CW WKBD  [cw50wkbd.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s51306_ll_h15_ac.png?w=360&h=270
+FIXED   US PBS (WGBH) MA | Boston  [nbc10wbts.us]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nbc-us.png
+FIXED   US PBS (WNET) NY | New York (D)  [pbs13wnet.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s32356_ll_h15_ac.png?w=360&h=270
+FIXED   US abc7 (WZVN) Fort Myers  [abcwzvn.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   CBS: LA LAFAYETTE KLFY  [cbs10klfy.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US CBS 6 (KFDM) Beaumont/Port Arthur (H)  [cbs6kfdm.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US ABC (KSTP) Minneapolis/St. paul  [abckstp.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US ABC 6 (WDAY) Fargo (H)  [abcwday.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS 30 (KXJB) Fargo  [cbs30kxjb.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US NBC (KVLY) Fargo  [nbc11kvly.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US abc 7 (WJLA) Washington  [abcwjla.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX 17 (KDSM) Des Moines  [fox17kdsm.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS 8 (KCCI) Des Moines-Ames (A)  [cbs8kcci.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US Family Entertainment Television  [fetv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s73413_ll_h15_ab.png?w=360&h=270
+FIXED   US ABC 7 (KATV) Little Rock (H)  [abckatv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS 4 (WCBI) Tupelo (F)  [cbs4wcbi.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US NBC (WALB) Albany (F)  [nbc13wnyt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US ABC 13 (WTVG) Toledo  [abcwtvg.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US MY 9 (WWOR) New York  [my9wwor.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/GNLZZGG003R7H4R.png?w=360&h=270
+FIXED   NBC: WI GREEN BAY WGBA  [nbc26wgba.us]  (lennox.m3u)
+        was: (none)
+        now: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nbc-us.png
+FIXED   US ABC 9 (WTVM) Columbus GA  [abc9wtvm.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC (WSLS) Roanoke (F)  [nbc10wsls.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US NBC 9 (WTVA) Tupelo (D)  [nbc9wtva.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US mytv28 (WRDC) Raleigh/Durham (A)  [my28wrdc.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/GNLZZGG0028Y3ZQ.png?w=360&h=270
+FIXED   US FOX 31 (WFXL) Albany  [fox23wxxa.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US NBC11 (KCBD) Lubbock/Texas  [nbc11kcbd.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CBS (KLBK) Lubbock  [cbs13klbk.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US FOX 34 (KJTV) Lubbock/Texas  [fox34kjtv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   NBC: TX LUBBOCK KCBD  [nbc11kcbd.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US FOX 38 (KSCC) Corpus Christi (H)  [fox38kscc.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US CBS 10 (KZTV) Corpus Christi (F)  [cbs10kztv.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   US NBC 17 (KGET) Bakersfield  [nbc17kget.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270
+FIXED   US CBS 6 (WKMG) Orlando  [cbs6wkmg.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   MI | Kalamazoo | CBS WWMT  [cbs3wwmt.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&h=270
+FIXED   MI | Grand Rapids | FOX WXMI  [fox17wxmi.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US ABC20 (WCJB) Gainesville  [abcwcjb.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   NC | RALEIGH-DURHAM-FAYETTEVILLE | CW (WLFL)  [cw22wlfl.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s53098_ll_h15_ac.png?w=360&h=270
+FIXED   NY | Buffalo | ABC 7 (WKBW)  [abcwkbw.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX 19 (WXIX) Cincinnati (H)  [foxwxix.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US FOX 29 (WTXF) Philadelphia  [foxwtxf.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270
+FIXED   US Victory Television Network  [victorychannel.us]  (lennox.m3u)
+        was: (none)
+        now: http://dtil.tmsimg.com/assets/s93024_ll_h15_ad.png?w=360&h=270
+NONE    CA (FR) ICI Tele Montreal HD (D)  [icitelevisionmontreal.ca]  (lennox.m3u)  was: https://upload.wikimedia.org/wikipedia/fr/1/15/ICIRadio-Canada_T%C3%A9l%C3%A9%28logo%29.png
+NONE    CA (FR) ICI Tele Quebec HD (D)  [icitelevisionmontreal.ca]  (lennox.m3u)  was: https://matawinie.cooptel.ca/wp-content/uploads/2016/06/Ici-T%C3%A9l%C3%A9.png
+NONE    CA-FR | ICI VANCOUVER FR  [icitelevisionmontreal.ca]  (lennox.m3u)  was: https://upload.wikimedia.org/wikipedia/fr/1/15/ICIRadio-Canada_T%C3%A9l%C3%A9%28logo%29.png
+NONE    CA (FR) Disney La Chaine (R)  [lachainedisney.ca]  (lennox.m3u)  was: https://www.cooptel.ca/wp-content/uploads/2016/06/Disney-La-chaine.png
+NONE    CA-FR | METEO  [meteomedia.ca]  (lennox.m3u)  was: https://www.pelmorex.com/wp-content/uploads/2015/02/Brand_MMLogo-1-300x149.png
+NONE    CA-FR | MOI ET CIE  [24taas.ca]  (lennox.m3u)  was: https://www.cooptel.ca/wp-content/uploads/2016/06/Moi-et-Cie.png
+NONE    CA (FR) Prise  (P)  [prise2.ca]  (lennox.m3u)  was: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Prise_2_logo_%282018%29.svg/220px-Prise_2_logo_%282018%29.svg.png
+NONE    CA (FR) TVA Montreal FHD (B)  [tva.ca]  (lennox.m3u)  was: https://upload.wikimedia.org/wikipedia/commons/2/2c/Tva_quebec_logo_detail.png
+NONE    CA-FR | TVA SPORTS 1  [tvasports.ca]  (lennox.m3u)  was: https://upload.wikimedia.org/wikipedia/commons/2/2c/Tva_quebec_logo_detail.png
+NONE    CA YTV East  [ytv.ca]  (lennox.m3u)  was: (none)
+NONE    CA: Animal Planet  [24taas.ca]  (lennox.m3u)  was: (none)
+NONE    CA CBC Charlottetown HD (D)  [cbccharlottetown.ca]  (lennox.m3u)  was: (none)
+NONE    CA CBC Montreal HD (D)  [cbcmontreal.ca]  (lennox.m3u)  was: (none)
+NONE    CA: CHRGD  [24taas.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Edmonton Alberta HD (D)  [ctvedmonton.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Halifax Nova Scotia HD  [ctvhalifax.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Kitchener  [ctvkitchener.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Montreal HD  [ctvmontreal.ca]  (lennox.m3u)  was: (none)
+NONE    CA: CTV OTTAWA  [ctvottawa.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Regina Saskatchewan HD (D)  [ctvregina.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Saskatoon Saskatchewan HD (D)  [ctv.saskatoon.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Barrie Ontario HD  [ctv2barrie.ca]  (lennox.m3u)  was: (none)
+NONE    CA Disney Junior  [disneyjunior.us]  (lennox.m3u)  was: (none)
+NONE    CA Disney XD (R)  [disneyxd.ca]  (lennox.m3u)  was: (none)
+NONE    CA: DIY NETWORK FHD  [24taas.ca]  (lennox.m3u)  was: (none)
+NONE    CA E! (R)  [eentertainment.ca]  (lennox.m3u)  was: (none)
+NONE    CA: E! CANADA HD  [eentertainment.ca]  (lennox.m3u)  was: (none)
+NONE    CA Food Network  [24taas.ca]  (lennox.m3u)  was: (none)
+NONE    CA: FX HD  [fx.ca]  (lennox.m3u)  was: (none)
+NONE    CA: Ginx esports TV  [ginxesportstvcanada.ca]  (lennox.m3u)  was: (none)
+NONE    CA Global Edmonton News (E)  [globaledmonton.ca]  (lennox.m3u)  was: (none)
+NONE    CA: Global Halifax News  [hlobalhalifaxCIHF.ca]  (lennox.m3u)  was: (none)
+NONE    CA HBO 2 (R)  [hbo2.ca]  (lennox.m3u)  was: (none)
+NONE    CA MSNBC (R)  [msnbc.us]  (lennox.m3u)  was: (none)
+NONE    CA: MTV  [mtv.ca]  (lennox.m3u)  was: (none)
+NONE    CA: MTV HD  [mtv.ca]  (lennox.m3u)  was: (none)
+NONE    CA: National Geographics  [natgeo.ca]  (lennox.m3u)  was: (none)
+NONE    CA Nickelodeon (R)  [nickelodeon.ca]  (lennox.m3u)  was: (none)
+NONE    CA NTV St. John`s  [ntvcjon.ca]  (lennox.m3u)  was: (none)
+NONE    CA OLN (E)  [24taas.ca]  (lennox.m3u)  was: (none)
+NONE    CA OWN  [oprahwinfreynetwork.ca]  (lennox.m3u)  was: (none)
+NONE    CA Peachtree TV HD (R)  [peachtree.ca]  (lennox.m3u)  was: (none)
+NONE    CA TLC  [tlc.ca]  (lennox.m3u)  was: (none)
+NONE    CA: TV Ontario HD  [tvo.ca]  (lennox.m3u)  was: (none)
+NONE    CA W Network East (E)  [wnetwork.ca]  (lennox.m3u)  was: (none)
+NONE    CA (FR) TVA Sports 2  [tvasports.ca]  (lennox.m3u)  was: https://upload.wikimedia.org/wikipedia/commons/2/2c/Tva_quebec_logo_detail.png
+NONE    Carib CVM TV (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib Flow Sports (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib SPORT MAX2 (P)  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib TVJ  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib TVJ_Sports  [no id]  (lennox.m3u)  was: (none)
+NONE    CBN-TV BVI  [no id]  (lennox.m3u)  was: (none)
+NONE    US CBSN New York (D)  [cbnnews.us]  (lennox.m3u)  was: (none)
+NONE    Carib ESPN  [no id]  (lennox.m3u)  was: https://caribbean.espnpressroom.com/wp-content/uploads/2019/03/RS1746_ESPN_Caribbean_CLR_Pos-scr.jpg
+NONE    FAME RADIO  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib (AMP) AFRCA  [no id]  (lennox.m3u)  was: (none)
+NONE    UK MOVIES: SKY CINEMA DRAMA  [skydrama.uk]  (lennox.m3u)  was: (none)
+NONE    UK MOVIES: SKY COMEDY  [skycomedy.uk]  (lennox.m3u)  was: (none)
+NONE    UK MOVIES: SKY CRIME THRILLER  [skythriller.uk]  (lennox.m3u)  was: (none)
+NONE    UK MOVIES: SKY GREATS  [skygreats.uk]  (lennox.m3u)  was: (none)
+NONE    UK: RTE NEWS  [rte.1.gb]  (lennox.m3u)  was: (none)
+NONE    UK CBS Reality  [cbsreality.uk]  (lennox.m3u)  was: (none)
+NONE    UK-Drama  [drama.uk]  (lennox.m3u)  was: (none)
+NONE    UK-E4  [e4.uk]  (lennox.m3u)  was: (none)
+NONE    UK EuroSport 1 UK (P)  [eurosport1.uk]  (lennox.m3u)  was: (none)
+NONE    UK-H2  [history2.uk]  (lennox.m3u)  was: (none)
+NONE    UK-MTV UK  [mtv.uk]  (lennox.m3u)  was: (none)
+NONE    UK-Sky Cinema Premier  [skypremiere.uk]  (lennox.m3u)  was: (none)
+NONE    UK-Sky Sports Arena  [sky.sports.arena.gb]  (lennox.m3u)  was: (none)
+NONE    24/7 WRESTLEMANIA  [wwe.us]  (lennox.m3u)  was: https://seeklogo.com/images/W/wwe-logo-71A46059D8-seeklogo.com.png
+NONE    USA-Disney Jr  [disneyjunior.us]  (lennox.m3u)  was: (none)
+NONE    PT Eleven Sports 1 FHD  [3abn.latino.houston.tx.us]  (lennox.m3u)  was: (none)
+NONE    US ESPN SEC Network  [secnetwork.us]  (lennox.m3u)  was: (none)
+NONE    US ActionMAX (East)  [actionmaxpacific.us]  (lennox.m3u)  was: (none)
+NONE    US BUZZR (STV)  [buzzertv.us]  (lennox.m3u)  was: (none)
+NONE    US Decades  [decadeswvah.us]  (lennox.m3u)  was: https://decades.com/images/logo_tagline.png
+NONE    CA Discovery Velocity HD  [discoveryvelocity.us]  (lennox.m3u)  was: (none)
+NONE    US E! Entertainment Television East  [eentertainment.us]  (lennox.m3u)  was: https://cdn.tvpassport.com/image/station/240x135/eentertain.png
+NONE    US FX East  [fx.us]  (lennox.m3u)  was: (none)
+NONE    US FXM  [fxm.us]  (lennox.m3u)  was: https://lamac.org/wp-content/uploads/2020/04/Group-63@2x.png
+NONE    US FXX (East)  [fxx.us]  (lennox.m3u)  was: (none)
+NONE    US ID Investigation Discovery  [investigationdiscovery.us]  (lennox.m3u)  was: (none)
+NONE    US MeTV Network East  [metv.us]  (lennox.m3u)  was: https://stephenarnoldmusic.com/cms/wp-content/uploads/2017/02/client-logo-metv.png
+NONE    US MSNBC  [msnbc.us]  (lennox.m3u)  was: https://imediatv.com/wp-content/uploads/2018/06/MSNBC.png
+NONE    US MSNBC  [msnbc.us]  (lennox.m3u)  was: https://imediatv.com/wp-content/uploads/2018/06/MSNBC.png
+NONE    USA: NTD NEWS.  [no id]  (lennox.m3u)  was: (none)
+NONE    US Cinemax Outermax (X)  [outermax.us]  (lennox.m3u)  was: (none)
+NONE    US RetroPlex (East)  [retroplex.us]  (lennox.m3u)  was: (none)
+NONE    US GAC Living (S)  [gacliving.us]  (lennox.m3u)  was: (none)
+NONE    US Sportsnet New York (SNY) (A)  [sny.sportsnet.new.york.us]  (lennox.m3u)  was: https://png.pngitem.com/pimgs/s/244-2442993_sny-logo-png-transparent-png.png
+NONE    US TLC (East)  [tlc.us]  (lennox.m3u)  was: (none)
+NONE    US TLC East  [tlc.us]  (lennox.m3u)  was: https://logos.xmltv.se/en.tlc.discovery.dk.png
+NONE    US TLC (east)  [tlc.us]  (lennox.m3u)  was: (none)
+NONE    US TNT (West)  [tntpacific.us]  (lennox.m3u)  was: (none)
+NONE    US Travel Channel East  [travel.us]  (lennox.m3u)  was: https://assets.simpleviewinc.com/simpleview/image/upload/c_lpad,h_364,q_50,w_520/v1/clients/chattanooga/Travel_Channel_2019_Logo_41ccc6dd-cc39-4ff9-93a7-a75ca7b509f4.png
+NONE    US Latin TUDN  [univisiondeportes.us]  (lennox.m3u)  was: https://www.sportsvideo.org/new/wp-content/uploads/2019/05/TUDN.png
+NONE    CA Turner Classic Movies  [turnerclassicmovies.us]  (lennox.m3u)  was: (none)
+NONE    US USA Network (East)  [usanetwork.us]  (lennox.m3u)  was: https://image.roku.com/developer_channels/prod/c616cdbf10205c0c2413689e05e7200dfe98c6c269569d958255a6e5acef1505.png
+NONE    US Root Sports Network  [rootsportsnorthwest.us]  (lennox.m3u)  was: (none)
+NONE    Carib JNN  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib Africa_Channel  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib (AMP) Rush Sports 2  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib SPORT MAX1 (P)  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib PBS  [no id]  (lennox.m3u)  was: (none)
+NONE    CA (Carib) WIN TV (E)  [no id]  (lennox.m3u)  was: (none)
+NONE    CAR: ESPN 2 CARIBBEAN  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib (TO) Trinidad and Tobago Television (TTT)  [no id]  (lennox.m3u)  was: (none)
+NONE    CAR: TV Caribbean  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib ESPN2  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib ESPN  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib CBC  [no id]  (lennox.m3u)  was: (none)
+NONE    Carib (AMP) Rush Sports 3  [no id]  (lennox.m3u)  was: (none)
+NONE    CA Global Durham (CHEX-DT-2)  [globaldurham.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Sudbury Ontario HD (D)  [ctvsudbury.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Timmins Ontario HD (D)  [ctvtimmins.ca]  (lennox.m3u)  was: (none)
+NONE    CA (Carib) FEVA (E)  [no id]  (lennox.m3u)  was: (none)
+NONE    PH TFC (X)  [no id]  (lennox.m3u)  was: (none)
+NONE    PH TV5 (C)  [no id]  (lennox.m3u)  was: (none)
+NONE    PH GMA Life TV (X)  [no id]  (lennox.m3u)  was: (none)
+NONE    PH GMA Pinoy TV (X)  [no id]  (lennox.m3u)  was: (none)
+NONE    US GAC Family  [gacliving.us]  (lennox.m3u)  was: (none)
+NONE    CA Silver Screen (E)  [silverscreenclassics.ca]  (lennox.m3u)  was: (none)
+NONE    CA: Travel Escape  [travelescape.ca]  (lennox.m3u)  was: (none)
+NONE    US Latin Univision  [univisiontlnovelas.us]  (lennox.m3u)  was: (none)
+NONE    Carib Justice_Central  [no id]  (lennox.m3u)  was: (none)
+NONE    CAR: SPORTSMAX 2  [no id]  (lennox.m3u)  was: (none)
+NONE    Star TV Sports  [btsport1.uk]  (lennox.m3u)  was: (none)
+NONE    CAR: RUSH SPORT  [btsport2.uk]  (lennox.m3u)  was: (none)
+NONE    ABC: COLORADO SPRINGS KRDO  [no id]  (lennox.m3u)  was: (none)
+NONE    FOX: SEATTLE WA KCPQ  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC 13 (WLOX) Gulfport  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC 53 (WLAJ) Lansing  [no id]  (lennox.m3u)  was: (none)
+NONE    ABC: CA SAN FRANCISCO ABC 7  [abckgo.us]  (lennox.m3u)  was: (none)
+NONE    US CW (KEPR) (SP)  [no id]  (lennox.m3u)  was: (none)
+NONE    US CW 16 (KMTR) Eugene  [no id]  (lennox.m3u)  was: (none)
+NONE    US CW (KNVA)  [no id]  (lennox.m3u)  was: (none)
+NONE    US CW (KOLO) (  [no id]  (lennox.m3u)  was: (none)
+NONE    GR Attica (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    GR Mad (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    GR Kontra (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    GR Ekai (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    GR Nea TV (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    GR TV Creta (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    GR Crete TV (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    GR MAD (P)  [no id]  (lennox.m3u)  was: (none)
+NONE    GR RIK (CY) (P)  [no id]  (lennox.m3u)  was: (none)
+NONE    GR RIK Sat (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    VN SBTN (A)  [no id]  (lennox.m3u)  was: (none)
+NONE    VN VIE TV (A)  [no id]  (lennox.m3u)  was: (none)
+NONE    VN Vietface TV (A)  [no id]  (lennox.m3u)  was: (none)
+NONE    VN VTV9 HD  [no id]  (lennox.m3u)  was: (none)
+NONE    VN HTV1 HD  [no id]  (lennox.m3u)  was: (none)
+NONE    VN HTV2 HD  [no id]  (lennox.m3u)  was: (none)
+NONE    VN HTV3 HD  [no id]  (lennox.m3u)  was: (none)
+NONE    VN HTV4 HD  [no id]  (lennox.m3u)  was: (none)
+NONE    VN HTVC PHU NU  [no id]  (lennox.m3u)  was: (none)
+NONE    VN DA NANG 1 HD  [no id]  (lennox.m3u)  was: (none)
+NONE    US abc22 (WJCL) Savannah  [no id]  (lennox.m3u)  was: (none)
+NONE    US NBC South Florida News (PC)  [no id]  (lennox.m3u)  was: (none)
+NONE    Florida - Alabama  [nbc15wpmi.us]  (lennox.m3u)  was: (none)
+NONE    US NBC 15 (WPMI) Alabama (H)  [nbc15wpmi.us]  (lennox.m3u)  was: (none)
+NONE    US CW 19 (WPCW) Pittsburgh  [cw19wpcw.us]  (lennox.m3u)  was: (none)
+NONE    US CW 5 (KESQ-DT8) Palm Springs (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    FOX: MIAMI FL WSVN  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC9 (WSYR) Syracuse  [no id]  (lennox.m3u)  was: (none)
+NONE    ABC: MANCHESTER WMUR  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC6 (WJBF) Augusta (A)  [no id]  (lennox.m3u)  was: (none)
+NONE    US WGN 9 (WGNDT) Chicago  [wgn9chicago.us]  (lennox.m3u)  was: (none)
+NONE    US abc9 (KGUN) Tucson  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Hindi) Asian Sony Max 2 (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Punjabi) Akaal Channel (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Punjabi) Desi Channel (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Punjabi) Fastway News (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Punjabi) Global Punjab (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Punjabi) JUS One (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Punjabi) JUST IN (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Punjabi) Pitaara TV (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Punjabi) PTC Dhol TV (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US (Punjabi) PTC Simran (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian (Hindi) Colors Rishtey (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian (Hindi) Food Food (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian (Hindi) SAB TV (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian (Hindi) Sahara One (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian (Hindi) Sanskar (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian (Hindi) SET Max (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian (Hindi) Shubh TV (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian (Hindi) Times Now (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian (Hindi) TV Asia (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian Colors Marathi (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian Gemini Movies (Telugu) (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian Jaya TV (Tamil) (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian Kairali News (Malayalam) (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian Kairali TV (Malayalam) (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    US Asian News Only (Punjabi) (S)  [no id]  (lennox.m3u)  was: (none)
+NONE    CA (FR) RDI (E)  [rdinews.ca]  (lennox.m3u)  was: (none)
+NONE    CA Global Edmonton (D)  [globaledmonton.ca]  (lennox.m3u)  was: (none)
+NONE    US ABC 16 (WAPT) Jackson (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    US CW (WYCW) HD (SP)  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC (WQAD) Moline  [no id]  (lennox.m3u)  was: (none)
+NONE    LOC | CA | SACRAMENTO-STOCKTON-MODESTO | CBS  [no id]  (lennox.m3u)  was: (none)
+NONE    LOC | IA | CBS | KGAN -WATERLOO-IOWA  [no id]  (lennox.m3u)  was: (none)
+NONE    CBS: MI DETROIT WWJ  [cbs62wwj.us]  (lennox.m3u)  was: (none)
+NONE    US ABC 7 (WBBJ) Jackson (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC (KBMT) Beaumont (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    USA: NFL NETWORK (1)  [no id]  (lennox.m3u)  was: (none)
+NONE    USA: NFL NETWORK (2)  [no id]  (lennox.m3u)  was: (none)
+NONE    US CBS (WGCL) Atlanta  [cbs46wgcl.us]  (lennox.m3u)  was: (none)
+NONE    US NBC 13 (WHO) Des Moines (A)  [nbc13who.us]  (lennox.m3u)  was: (none)
+NONE    US ABC 5 (WOI) West Des Moine (A)  [no id]  (lennox.m3u)  was: (none)
+NONE    US abc9 (WTVA) Tupelo  [no id]  (lennox.m3u)  was: (none)
+NONE    CA HPItv East HD  [hpitv.ca]  (lennox.m3u)  was: (none)
+NONE    CA CTV Halifax Nova Scotia HD (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    CA CTV HALIFAX (E)  [ctvhalifax.ca]  (lennox.m3u)  was: (none)
+NONE    NFL 00: Dallas Cowboys  vs  Seattle Seahawks  [no id]  (lennox.m3u)  was: (none)
+NONE    US (LN) HBCU Go  [no id]  (lennox.m3u)  was: (none)
+NONE    CA H2 HD  [history2.ca]  (lennox.m3u)  was: (none)
+NONE    CBS: LA BATON ROUGE WAFB  [no id]  (lennox.m3u)  was: (none)
+NONE    US US CW 39 (KIAH) Houston  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC28 (KAMC) Lubbock/Texas (A)  [no id]  (lennox.m3u)  was: (none)
+NONE    US CBS 6 (KAUZ) Wichita Falls (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC 10 (KAKE) Wichita (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    US FOX 24 (KSAS) Wichita (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    US CBS 12 (KWCH) Hutchinson (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    US CW 43 (WUAB) Cleveland  [no id]  (lennox.m3u)  was: (none)
+NONE    US PBS 7 (KSPS) Spokane (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    CA CBC  New Brunswick / Fredericton NB  [cbcfredericton.ca]  (lennox.m3u)  was: (none)
+NONE    US ABC (WEAR) Pensacola  [no id]  (lennox.m3u)  was: (none)
+NONE    US PBS 21 (WLIW) Garden City (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    US PBS (WNJT) NJ | New Jersey (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    US PHL17 (WPHL-TV) Philadelphia  [my17wphl.us]  (lennox.m3u)  was: (none)
+NONE    NFL 01:  Dallas Cowboys  vs  Seattle Seahawks  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 02:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 03:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 05:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 06:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 07:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 08:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 09:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 10:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 11:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 12:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 13:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 14:  [no id]  (lennox.m3u)  was: (none)
+NONE    NFL 15:  [no id]  (lennox.m3u)  was: (none)
+NONE    IT Euronews Italian  [no id]  (lennox.m3u)  was: (none)
+NONE    IT K2  [no id]  (lennox.m3u)  was: (none)
+NONE    IT K2  [no id]  (lennox.m3u)  was: (none)
+NONE    IT Mediaset Italia Due (D)  [no id]  (lennox.m3u)  was: (none)
+NONE    Tampa Bay IND-WXPX  [no id]  (lennox.m3u)  was: (none)
+NONE    Red Bull TV au  [no id]  (lennox.m3u)  was: (none)
+NONE    PH UAAP Varsity CH (C)  [no id]  (lennox.m3u)  was: (none)
+NONE    AL | Dothan | ABC 18 (WDHN)  [no id]  (lennox.m3u)  was: (none)
+NONE    CA | Salinas | ABC 8 (KSBW)  [no id]  (lennox.m3u)  was: (none)
+NONE    US CW 33 (WBFS) Miami (A)  [no id]  (lennox.m3u)  was: (none)
+NONE    FL | Miami | MY TV (WBFS)  [no id]  (lennox.m3u)  was: (none)
+NONE    FL | Panama City | CBS 18 (WECP)  [no id]  (lennox.m3u)  was: (none)
+NONE    GA | Augusta | CBS 12 (WRDW)  [no id]  (lennox.m3u)  was: (none)
+NONE    GA | Columbus | CBS 3 (WRBL)  [no id]  (lennox.m3u)  was: (none)
+NONE    HI | Honolulu | ABC 4 (KITV)  [no id]  (lennox.m3u)  was: (none)
+NONE    IA | Cedar Rapids | ABC 9 (KCRG)  [no id]  (lennox.m3u)  was: (none)
+NONE    MA | Boston | MY TV (WSBK)  [no id]  (lennox.m3u)  was: (none)
+NONE    ME | Bangor | CBS 5 (WABI)  [no id]  (lennox.m3u)  was: (none)
+NONE    ME | Presque Isle | CBS 8 (WAGM)  [no id]  (lennox.m3u)  was: (none)
+NONE    MO | St. Louis | CBS 4 (KMOV)  [no id]  (lennox.m3u)  was: (none)
+NONE    NY | NEW YORK | CW (WPIX)  [no id]  (lennox.m3u)  was: (none)
+NONE    OH | Cincinnati | CW (WKRC)  [no id]  (lennox.m3u)  was: (none)
+NONE    OK |  Oklahoma City | ABC 5 (KOCO)  [no id]  (lennox.m3u)  was: (none)
+NONE    OK | Oklahoma | CBS 9 (KWTV)  [no id]  (lennox.m3u)  was: (none)
+NONE    PA | Harrisburg | CBS 21 (WHP)  [no id]  (lennox.m3u)  was: (none)
+NONE    PA | Jeannette | CW (WPCW)  [no id]  (lennox.m3u)  was: (none)
+NONE    PA | Philadelphia | CW (WPSG)  [no id]  (lennox.m3u)  was: (none)
+NONE    SC | Florence | ABC 15 (WPDE)  [no id]  (lennox.m3u)  was: (none)
+NONE    SC | Mount Pleasant | ABC 4 (WCIV-DT2)  [no id]  (lennox.m3u)  was: (none)
+NONE    TN-VA | Tri-Cities | NBC (WCYB)  [no id]  (lennox.m3u)  was: (none)
+NONE    TX | Corpus Christi | ABC 3 (KIII)  [no id]  (lennox.m3u)  was: (none)
+NONE    TX | El Paso | ABC 7 (KVIA)  [no id]  (lennox.m3u)  was: (none)
+NONE    TX | Houston | My Network TV (KTXH)  [no id]  (lennox.m3u)  was: (none)
+NONE    VA | Roanoke | ABC 13 (WSET)  [no id]  (lennox.m3u)  was: (none)
+NONE    VT | Burlington/Plattsburgh | CBS 3 (WCAX)  [no id]  (lennox.m3u)  was: (none)
+NONE    WA | Seattle | CBS 7 (KIRO)  [no id]  (lennox.m3u)  was: (none)
+NONE    WA | Tacoma | CW (KSTW)  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DRUG WARS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ROBOT CHICKEN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SABRINA THE TEENAGE WITCH  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THE ALFRED HITCHCOCK HOUR  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DOG THE BOUNTY HUNTER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DINOSAURS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DINERS, DRIVE-INS AND DIVES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DIFF'RENT STROKES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DICK VAN DYKE SHOW  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 JACKIE CHAN MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 JET LI MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SIMPSONS TREEHOUSE OF HORROR  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DEGRASSI JUNIOR HIGH  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DEADLIEST CATCH  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DALLAS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DA ALI G SHOW  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 CURB YOUR ENTHUSIASM  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 CRIMINAL MINDS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 COLUMBO  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 CHEERS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 CHARMED  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 CHAPPELLE'S SHOW  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BURN NOTICE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BUFFY THE VAMPIRE SLAYER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BROOKLYN NINE-NINE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BREAKING BAD  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BRADY BUNCH  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BOY MEETS WORLD  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BOBS BURGERS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BLUE BLOODS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BILLY THE EXTERMINATOR  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BEWITCHED  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ACTION MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BEAVIS AND BUTTHEAD  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BAYWATCH  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 A NIGHTMARE ON ELM STREET  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BATMAN 1966  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BARNEY MILLER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BAR RESCUE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ARRESTED DEVELOPMENT  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ARE YOU AFRAID OF THE DARK  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ARCHER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ANCIENT ALIENS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 AMERICAN DAD  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 AMERICAN CHOPPER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ALICE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ALF  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ACCORDING TO JIM  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 A DIFFERENT WORLD  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 60 DAYS IN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 3RD ROCK FROM THE SUN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 24 HOURS IN POLICE CUSTODY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 24 HOURS IN POLICE CUSTODY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 21 JUMP STREET  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 X-MEN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 WILL FERRELL MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 WAR MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 VAMPIRE MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 TWILIGHT  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 TRANSPORTER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 TRANSFORMERS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THRILLER MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THE HANGOVER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MAGNUM PI  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THE AVENGERS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SUPERHERO MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 STEVEN SEAGAL  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SPORTS MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 QUENTIN TARANTINO MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SCIFI MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 RUSH HOUR  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ROMANCE MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ROCKY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 RAMBO  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 POLICE ACADEMY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 PREDATOR/ALIEN MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 PLANET OF THE APES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 PIRATES OF THE CARIBBEAN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 TEXAS CHAINSAW MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MEN IN BLACK  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MATRIX  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 LORD OF THE RINGS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 LETHAL WEAPON  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 FRIDAY THE 13TH  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 JURASSIC PARK  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 JIM CARREY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 JCVD MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 JASON BOURNE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 JAMES BOND  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 INDIANA JONES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 HORROR MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 HARRY POTTER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 GREASE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 FIFTY SHADES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 FAST AND FURIOUS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 FAMILY MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DIE HARD  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 CRIME MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BRUCE LEE MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 CLINT EASTWOOD  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BOXING MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BLADE MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BATMAN MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BACK TO THE FUTURE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ARNOLD SCHWARZENEGGER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 AL PACINO  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ADAM SANDLER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 X-MEN CARTOONS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ROB ZOMBIE MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 TRANSFORMERS CARTOONS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 TOY STORY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 TOM AND JERRY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 TMNT  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THOMAS AND FRIENDS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 EVERYBODY HATES CHRIS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THE PINK PANTHER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THE GARFIELD SHOW  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THE FLINTSTONES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THE BATMAN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 TEEN TITANS GO!  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SUPER WINGS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 KUNG FU PANDA  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 EXPEDITION UNKNOWN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 STAR WARS THE CLONE WARS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SPONGEBOB SQUARE PANTS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SCI-FI MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SPIDERMAN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SCOOBY-DOO CLASSIC  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SCOOBY-DOO  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 SPONGEBOB SQUAREPANTS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 RUGRATS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 PUPPY DOG PALS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 POWER RANGERS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 POPEYE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 POKEMON  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 PJ MASKS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 PINKY AND THE BRAIN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THE SMURFS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 PEPPA PIG  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 PAW PATROL  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MY LITTLE PONY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MUPPET BABIES SHOW  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MR BEAN ANIMATED  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MICKEY MOUSE CLUBHOUSE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 HENRY DANGER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MARVEL AVENGERS ASSEMBLE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MCMILLAN AND WIFE  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 LOONEY TUNES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 LITTLE EINSTEINS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 LEGO STAR WARS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 JOHNY TEST  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 MORTAL KOMBAT  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 THE PJS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 FRAGGLE ROCK  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ELENA OF AVALOR  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DUCK TALES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DREAMWORKS ANIMATION  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DRAGON BALL Z  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 CHICAGO MED  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DORA THE EXPLORER  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DISNEY SONGS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DISNEY Songs  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 DISNEY Movies  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 PARTS UNKNOWN  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 AMERICAN PICKERS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 CAPTAIN PLANET AND THE PLANETEERS  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BLUEY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BLUE'S CLUES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BLAZE AND THE MONSTER MACHINES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BEN 10  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BATMAN THE ANIMATED SERIES  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BATMAN BRAVE AND THE BOLD  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 BARNEY  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 A HAUNTING  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 AVATAR  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 ADVENTURE TIME  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC 9 (WTVC) Chattanooga (H)  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 GAME OF THRONES  [no id]  (lennox.m3u)  was: (none)
+NONE    US A Wealth of Entertainment (AWE)  [awe.us]  (lennox.m3u)  was: (none)
+NONE    PH One news HD (C)  [no id]  (lennox.m3u)  was: (none)
+NONE    PH NBA TV Philipnes (C)  [no id]  (lennox.m3u)  was: (none)
+NONE    PH PBA RUSH (C)  [no id]  (lennox.m3u)  was: (none)
+NONE    PH PTV 4 (C)  [no id]  (lennox.m3u)  was: (none)
+NONE    247 All 80s Hits Channel**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Benny Hill**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Beverley Hills Cop Movies**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Big Bang Theory**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Chips**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Christmas Fireplace 1**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Christmas Music and Choir**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Clocking Off**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Dad's Army**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Dallas**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Dark Angel**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Dexter New Blood**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Doc Martin**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Elvis The Collection**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Fishing**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Floyd**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Harry Potter Movies**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Married With Children**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Roy Chubby Brown**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Scary Movie**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Some Mothers Do Av Em**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Taxi**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Terry and June**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The A Team**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The Brittas Empire**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The Darling Buds of May**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The First 48**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The Good Life**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The Good Wife**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The Honeymooners**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The Man From U.N.C.L.E**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The New Avengers**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 The Pacific**  [no id]  (lennox.m3u)  was: (none)
+NONE    247 Two and a Half Men**  [no id]  (lennox.m3u)  was: (none)
+NONE    FloRacing 24/7 (FloRacing 247)  [no id]  (lennox.m3u)  was: (none)
+NONE    24/7 UFC  [no id]  (lennox.m3u)  was: (none)
+NONE    US ABC13 (WZZM) Grand Rapids (A)  [no id]  (lennox.m3u)  was: (none)
+NONE    MLB 01: Tampa Bay Rays VS Milwaukee Brewers  [no id]  (lennox.m3u)  was: (none)
+NONE    MLB 02: Tampa Bay Rays VS Milwaukee Brewers  [no id]  (lennox.m3u)  was: (none)
+NONE    US FOX 46 (WJZY) Charlotte  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS VEVO MUSIC  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS VEVO HIP HOP  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS VEVO BEST HITS  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS THE CAROLER CHALLENGE  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS SUGAR RUSH  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS NAILED IT! HOLIDAY  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS HOLIDAY YULE LOG  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS HOLIDAY WARS  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS GREAT LIGHT FIGHT  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS MOVIES  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS COOKIE CHALLENGE  [no id]  (lennox.m3u)  was: (none)
+NONE    XMAS CARTOONS  [no id]  (lennox.m3u)  was: (none)
+NONE    US XMAS Christmas Plus  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 01: PRELIMS UFC FN (12.5 10:00 AM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 02: PRELIMS UFC FN (12.5 10:00 AM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 03: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 04: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 05: Fight Club Rush 32 (12.5 12:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 06: PRELIMS Cage Warriors 216 (12.5 1:30 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 07: Cage Warriors 216 (12.5 3:30 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 08: BKB 62 Ortiz vs. Duran Jr (12.5 9:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 09: Benavidez vs Cieslak (12.5 6:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 10: Benavidez vs Cieslak (12.5 6:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 11: PRELIMS Walker vs. Rocha (12.5 12:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 12: Walker vs. Rocha (12.5 2:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 13: OKTAGON 99 Aras vs. Flores (12.5 11:45 AM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 14: Senshi 34 (12.5 12:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 15: Bushido 106 (12.5 1:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 16: Oktagon Roma 30 Years (12.5 2:50 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    PPV EVENT 17: Millbridge Speedway (12.5 1:00 PM ET)  [no id]  (lennox.m3u)  was: (none)
+NONE    NCAAF 01 Wake Forest vs Miami 12PM  [no id]  (lennox.m3u)  was: (none)
+NONE    NCAAF 02 Toledo vs Buffalo 12PM  [no id]  (lennox.m3u)  was: (none)
+NONE    NCAAF 03 Alabama A&M @ Prairie View A&M 12PM  [no id]  (lennox.m3u)  was: (none)
+NONE    NCAAF 04 Texas vs Georgia 4pm  [no id]  (lennox.m3u)  was: (none)
+NONE    NCAAF 05 Indiana vs UCLA 8PM  [no id]  (lennox.m3u)  was: (none)
+NONE    NCAAF 06 North Texas @ UTSA 8PM  [no id]  (lennox.m3u)  was: (none)
+NONE    NCAAF 07 Northern Arizona @ South Dakota 10PM  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NBA 01: Phoenix Suns vs Houston Rockets @ 03:30 PM EST  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NBA 02: Milwaukee Bucks vs Utah Jazz @ 05:00 PM EST  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NBA 03: Orlando Magic vs Cleveland Cavaliers @ 06:00 PM EST  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NBA 04: Washington Wizards vs New York Knicks @ 06:00 PM EST  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NBA 05: Los Angeles Clippers vs Minnesota Timberwolves @ 07:00 PM EST  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NBA 06: Los Angeles Lakers vs Oklahoma City Thunder @ 07:00 PM EST  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NBA 07: Sacramento Kings vs Denver Nuggets @ 09:00 PM EST  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NHL 01: SJS VS PIT (NHLN Feed ) @ 3:00 pm  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NHL 02: Nashville Predators  vs  St. Louis Blues  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NHL 03: Ottawa Senators  vs  Montreal Canadiens  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NHL 04: Edmonton Oilers  vs  Chicago Blackhawks  [no id]  (lennox.m3u)  was: (none)
+NONE    USA Real NHL 05: Buffalo Sabres  vs  Seattle Kraken  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NHL 06: Winnipeg Jets  vs  Anaheim Ducks  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NHL 07: BUF VS SEA (NHLN Feed ) @ 8:00 pm  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NHL 08: Nashville Predators vs St. Louis Blues @ 05:00 PM EST  [no id]  (lennox.m3u)  was: (none)
+NONE    USA NHL 09: Winnipeg Jets vs Anaheim Ducks @ 08:00 PM EST  [no id]  (lennox.m3u)  was: (none)
+NONE    NHK BSP4K JP  [nhk-bsp4k.jp]  (playlist.m3u)  was: https://static.wikia.nocookie.net/logopedia/images/6/6e/NHK_BSP4K_2023logo.svg
+NONE    NHK BS8K JP  [nhk-bs8k.jp]  (playlist.m3u)  was: https://static.wikia.nocookie.net/logopedia/images/c/c0/NHK_BS8K_%282020%29.svg
+NONE    CCTV13 CN  [14]  (playlist.m3u)  was: https://garysclub.sharewithyou.dpdns.org/logos/CCTV13.svg
+NONE    CCTV5 CN  [6]  (playlist.m3u)  was: https://garysclub.sharewithyou.dpdns.org/logos/CCTV5.svg
+NONE    CCTV5+ CN  [7]  (playlist.m3u)  was: https://garysclub.sharewithyou.dpdns.org/logos/CCTV5%2B.svg
+NONE    CCTV16 CN  [17]  (playlist.m3u)  was: https://garysclub.sharewithyou.dpdns.org/logos/CCTV16.svg
+NONE    CINELIFE  [99991399]  (playlist.m3u)  was: https://go4.pw/USA/cinelife.png
+NONE    CCTV9 CN  [10]  (playlist.m3u)  was: https://garysclub.sharewithyou.dpdns.org/logos/CCTV9.svg
+NONE    CCTV10 CN  [11]  (playlist.m3u)  was: https://garysclub.sharewithyou.dpdns.org/logos/CCTV10.svg
+NONE    CityNews Toronto CA  [CityNews24/7Toronto.ca]  (playlist.m3u)  was: https://garysclub.sharewithyou.dpdns.org/logos/Citynews.png
+NONE    CityNews Vancouver CA  [CityNews24/7Vancouver.ca]  (playlist.m3u)  was: https://garysclub.sharewithyou.dpdns.org/logos/Citynews.png
+KEPT    US MSG Plus  [360north.us]  site refused the check: https://billboardmats-m63qtmyjwd.stackpathdns.com/wp-content/uploads/2017/01/MSG-madisonsquaregarden-saftmat-billboardmats.png
+KEPT    US TVG2 Network  [360northanchorage.us]  site refused the check: https://godish.com/wp-content/uploads/channel-logos/tvg2.png
+KEPT    US WE tv  [wetv.us]  site refused the check: https://godish.com/wp-content/uploads/channel-logos/we.png
+KEPT    MLB Network  [MLB.Network.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/en/thumb/a/ac/MLBNetworkLogo.svg/500px-MLBNetworkLogo.svg.png
+KEPT    NBA TV  [NBA.TV.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/330px-NBA_TV.svg.png
+KEPT    NHL Network  [NHL.Network.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/NHL_Network_2012.svg/500px-NHL_Network_2012.svg.png
+KEPT    World Fishing Network  [World.Fishing.Network.HD.(US).us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/WFN_2014_logo.svg/1280px-WFN_2014_logo.svg.png
+KEPT    Super Tennis IT  [IT800003V4]  site refused the check: https://upload.wikimedia.org/wikipedia/it/6/6a/SuperTennis_-_Logo_2016.svg
+KEPT    Cinemáx  [Cinemax.Spanish.HD.us2]  site refused the check: https://garysclub.sharewithyou.dpdns.org/logos/Cinemáx.svg
+KEPT    STARZ Edge  [Starz.Edge.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Starz_Edge_Logo_2022.svg/250px-Starz_Edge_Logo_2022.svg.png
+KEPT    STARZ in Black  [Starz.in.Black.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Starz_in_Black_Logo_2022.svg/250px-Starz_in_Black_Logo_2022.svg.png
+KEPT    STARZ Comedy  [Starz.Comedy.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Starz_Comedy_Logo_2022.svg/250px-Starz_Comedy_Logo_2022.svg.png
+KEPT    STARZ Cinema  [Starz.Cinema.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Starz_Cinema_Logo_2022.svg/250px-Starz_Cinema_Logo_2022.svg.png
+KEPT    STARZ ENCORE Action  [Starz.Encore.Action.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Starz_Encore_Action_Logo_2022.svg/250px-Starz_Encore_Action_Logo_2022.svg.png
+KEPT    STARZ ENCORE Classic  [Starz.Encore.Classic.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Starz_Encore_Classic_Logo_2022.svg/250px-Starz_Encore_Classic_Logo_2022.svg.png
+KEPT    STARZ ENCORE Suspense  [Starz.Encore.Suspense.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Starz_Encore_Suspense_Logo_2022.svg/250px-Starz_Encore_Suspense_Logo_2022.svg.png
+KEPT    STARZ ENCORE Westerns  [Starz.Encore.Westerns.SD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Starz_Encore_Westerns_Logo_2022.svg/250px-Starz_Encore_Westerns_Logo_2022.svg.png
+KEPT    STARZ ENCORE Español  [Starz.Encore.Español.SD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Español_Logo_2022.svg/250px-Starz_Encore_Español_Logo_2022.svg.png
+KEPT    TV Land  [TV.Land.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/TV_Land_2015_logo.svg/500px-TV_Land_2015_logo.svg.png
+KEPT    Investigation Discovery  [Investigation.Discovery.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/500px-InvestigationDiscoveryLogo2020.svg.png
+KEPT    Home Network CA  [Home.Network.HD.ca2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Home_Network_logo.svg/1920px-Home_Network_logo.svg.png
+KEPT    Disney XD  [Disney.XD.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/500px-2015_Disney_XD_logo.svg.png
+KEPT    Nickelodeon  [Nickelodeon.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/500px-Nickelodeon_2023_logo_%28outline%29.svg.png
+KEPT    Nick Jr.  [Nick.Jr.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_%28outline%29.svg/500px-Nick_Jr._logo_2023_%28outline%29.svg.png
+KEPT    Nicktoons  [Nicktoons.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/500px-Nicktoons_Logo_2023.svg.png
+KEPT    TeenNick  [Teen.Nick.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/500px-TeenNick_logo_2023_%28outline%29.svg.png
+KEPT    WFUT UniMás Nueva York  [WFUT-DT.us_locals1]  site refused the check: https://static.wikia.nocookie.net/logopedia/images/4/41/UniMás_%282021%29.svg
+KEPT    KFTR UniMás Los Ángeles  [KFTR-DT.us_locals1]  site refused the check: https://static.wikia.nocookie.net/logopedia/images/4/41/UniMás_%282021%29.svg
+KEPT    Lifetime  [Lifetime.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/500px-Logo_Lifetime_2020.svg.png
+KEPT    Paramount Network  [Paramount.Network.HD.us2]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/250px-Paramount_Network.svg.png
+KEPT    Channel 4 UK  [Channel.4.HD.uk]  site refused the check: https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/Channel_4_%28On_Demand%29_2023.svg/330px-Channel_4_%28On_Demand%29_2023.svg.png
+KEPT    Channel 5 UK  [Channel.5.HD.uk]  site refused the check: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Channel_5_2025.svg/250px-Channel_5_2025.svg.png
+KEPT    NBA 4K  [no id]  site refused the check: https://s3.amazonaws.com/freebiesupply/large/2x/nba-logo-transparent.png

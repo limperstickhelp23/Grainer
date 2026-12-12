@@ -1,0 +1,1916 @@
+== Sources ==
+epg_ripper_US2.xml.gz: channels=792 with_programmes=777 exact=234 name_matches=352 candidate_programmes=28413
+epg_ripper_US_LOCALS1.xml.gz: channels=4471 with_programmes=4471 exact=18 name_matches=556 candidate_programmes=73578
+epg_ripper_US_SPORTS1.xml.gz: channels=299 with_programmes=299 exact=0 name_matches=0 candidate_programmes=0
+epg_ripper_CA2.xml.gz: channels=696 with_programmes=695 exact=62 name_matches=152 candidate_programmes=20569
+epg_ripper_UK1.xml.gz: channels=487 with_programmes=383 exact=71 name_matches=85 candidate_programmes=9912
+epg_ripper_DE1.xml.gz: channels=266 with_programmes=251 exact=17 name_matches=15 candidate_programmes=1180
+epg_ripper_FR1.xml.gz: channels=574 with_programmes=412 exact=11 name_matches=12 candidate_programmes=1546
+epg_ripper_IT1.xml.gz: channels=196 with_programmes=150 exact=21 name_matches=54 candidate_programmes=6061
+epg_ripper_ES1.xml.gz: channels=256 with_programmes=240 exact=6 name_matches=3 candidate_programmes=496
+epg_ripper_PL1.xml.gz: channels=636 with_programmes=590 exact=2 name_matches=4 candidate_programmes=1312
+epg_ripper_AU1.xml.gz: channels=345 with_programmes=276 exact=12 name_matches=14 candidate_programmes=2205
+epg_ripper_NZ1.xml.gz: channels=100 with_programmes=74 exact=10 name_matches=11 candidate_programmes=805
+epg_ripper_IN1.xml.gz: channels=946 with_programmes=703 exact=1 name_matches=2 candidate_programmes=372
+epg_ripper_JP1.xml.gz: channels=133 with_programmes=119 exact=4 name_matches=0 candidate_programmes=231
+epg_ripper_JP2.xml.gz: channels=123 with_programmes=122 exact=0 name_matches=0 candidate_programmes=0
+epg_ripper_HK1.xml.gz: channels=143 with_programmes=132 exact=1 name_matches=3 candidate_programmes=442
+epg_ripper_SG1.xml.gz: channels=165 with_programmes=130 exact=2 name_matches=2 candidate_programmes=618
+epg_ripper_DISTROTV1.xml.gz: channels=90 with_programmes=5 exact=2 name_matches=0 candidate_programmes=90
+epg_ripper_PLEX1.xml.gz: channels=703 with_programmes=703 exact=10 name_matches=124 candidate_programmes=11555
+epg_ripper_AMCCHANNELS1.xml.gz: channels=27 with_programmes=16 exact=0 name_matches=0 candidate_programmes=0
+SamsungTVPlus/all.xml.gz: channels=2705 with_programmes=2695 exact=147 name_matches=117 candidate_programmes=2594
+Plex/all.xml.gz: channels=2884 with_programmes=2884 exact=17 name_matches=74 candidate_programmes=8156
+Roku/all.xml.gz: channels=736 with_programmes=736 exact=10 name_matches=120 candidate_programmes=9875
+PlutoTV/all.xml.gz: channels=2690 with_programmes=2690 exact=1 name_matches=64 candidate_programmes=5602
+au/all/epg.xml.gz: channels=195 with_programmes=152 exact=1 name_matches=7 candidate_programmes=2580
+epg_ripper_ALL_SOURCES1.xml.gz: channels=28028 with_programmes=24899 exact=489 name_matches=1323 candidate_programmes=177735
+local:grabbed.xml: channels=94 with_programmes=48 exact=48 name_matches=183 candidate_programmes=3562
+secret:PROVIDER_EPG_URL: channels=0 with_programmes=0 exact=0 name_matches=0 candidate_programmes=0  ERROR not configured (add it under Settings > Secrets and variables > Actions)
+
+== Missing ids: close matches ==
+10
+11
+14
+17
+24/7 21 JUMP STREET
+    5e20b730f2f8d5003d739db7-66f6b947515e742745f5ca34  [Plex/all.xml.gz] 21 Jump Street
+    608049aefa2b8ae93c2c3a63-66f6b947515e742745f5ca34  [Plex/all.xml.gz] 21 Jump Street
+    64305451fc3be5947773c339-66f6b947515e742745f5ca34  [Plex/all.xml.gz] 21 Jump Street
+    643054b1fc3be59477853717-66f6b947515e742745f5ca34  [Plex/all.xml.gz] 21 Jump Street
+    6430aa45fc3be5947780904e-66f6b947515e742745f5ca34  [Plex/all.xml.gz] 21 Jump Street
+    647f8d22a2fc3fadb4721685-66f6b947515e742745f5ca34  [Plex/all.xml.gz] 21 Jump Street
+    686cffbf3ffa5e0c91cdcfb3  [PlutoTV/all.xml.gz] 21 Jump Street
+    697140a85d851f5e69414688-66f6b947515e742745f5ca34  [Plex/all.xml.gz] 21 Jump Street
+24/7 24 HOURS IN POLICE CUSTODY
+    Sin.Po.TV.id  [epg_ripper_ALL_SOURCES1.xml.gz] Sin Po TV
+24/7 3RD ROCK FROM THE SUN
+24/7 60 DAYS IN
+24/7 A DIFFERENT WORLD
+    WORLD.Channel.us2  [epg_ripper_US2.xml.gz] WORLD Channel
+    Βουλή.TV.World.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Βουλή TV World
+24/7 A HAUNTING
+    285f3ba210e8561fa5261af0871ace90  [Roku/all.xml.gz] Haunt TV
+    6319f06067a3ee000708af95  [PlutoTV/all.xml.gz] Haunt TV
+    64ff1d92d545e9000877fba4  [PlutoTV/all.xml.gz] A Haunting
+    6afc5d60a2514041b6f59aae  [PlutoTV/all.xml.gz] A Haunting
+    6afc5dee8f9b493adc0b317d  [PlutoTV/all.xml.gz] A Haunting
+    6afc5e684b2fa7f6d2560aeb  [PlutoTV/all.xml.gz] A Haunting
+    CABA800009T5  [SamsungTVPlus/all.xml.gz] Haunt TV
+    Haunt.TV.us2  [epg_ripper_US2.xml.gz] Haunt TV
+24/7 A NIGHTMARE ON ELM STREET
+24/7 ACCORDING TO JIM
+    52bd91c09770a78d5c3c840735edd608  [Roku/all.xml.gz] According to Jim
+    US4100028ZF  [SamsungTVPlus/all.xml.gz] According to Jim
+24/7 ACTION MOVIES
+    ACTION.be  [epg_ripper_ALL_SOURCES1.xml.gz] ACTION
+    Action.Channel.us2  [epg_ripper_US2.xml.gz] Action Channel
+    Action.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] Action HD
+    Action.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Action
+    Action.fr  [epg_ripper_FR1.xml.gz] Action
+    Action.lu  [epg_ripper_ALL_SOURCES1.xml.gz] Action
+    ESBC40000248  [SamsungTVPlus/all.xml.gz] Action Movie Channel
+    ITBC400001LX  [SamsungTVPlus/all.xml.gz] Action Movie Channel
+24/7 ADAM SANDLER
+24/7 ADVENTURE TIME
+    Adventure.HD.pl  [epg_ripper_PL1.xml.gz] Adventure HD
+    Adventure.pl  [epg_ripper_PL1.xml.gz] Adventure
+24/7 AL PACINO
+24/7 ALF
+24/7 ALICE
+24/7 AMERICAN CHOPPER
+    AMERICA.TV.uy  [epg_ripper_ALL_SOURCES1.xml.gz] AMERICA TV
+24/7 AMERICAN DAD
+    AMERICA.TV.uy  [epg_ripper_ALL_SOURCES1.xml.gz] AMERICA TV
+24/7 AMERICAN PICKERS
+    6408ae8f9b39550008caf94f  [PlutoTV/all.xml.gz] American Pickers
+    647f8d22a2fc3fadb4721685-64879f0908027d8957214048  [Plex/all.xml.gz] American Pickers Channel
+    AMERICA.TV.uy  [epg_ripper_ALL_SOURCES1.xml.gz] AMERICA TV
+    CA1400014EH  [SamsungTVPlus/all.xml.gz] American Pickers
+24/7 ANCIENT ALIENS
+    6887a8fd8e92b5e0a7244e88  [PlutoTV/all.xml.gz] Ancient Aliens
+    6a1610bebdf296985fd95603-68161fa001a9a5584ff27e96  [Plex/all.xml.gz] Ancient Aliens
+    US3300010F5  [SamsungTVPlus/all.xml.gz] Ancient Aliens
+    fe08b9ce5c80c8a52c5253d026d9395c  [Roku/all.xml.gz] Ancient Aliens
+    plex.tv.Ancient.Aliens.plex  [epg_ripper_PLEX1.xml.gz] Ancient Aliens
+24/7 ARCHER
+24/7 ARE YOU AFRAID OF THE DARK
+24/7 ARNOLD SCHWARZENEGGER
+24/7 ARRESTED DEVELOPMENT
+24/7 AVATAR
+    60b4c17a81e29300071d3a39  [PlutoTV/all.xml.gz] Avatar
+    61c09b48d6d97900076e91c5  [PlutoTV/all.xml.gz] Avatar
+    624da1cd2af90c0007c13205  [PlutoTV/all.xml.gz] Avatar
+    656df599c0fc8800089c75ab  [PlutoTV/all.xml.gz] Avatar
+24/7 BACK TO THE FUTURE
+24/7 BAR RESCUE
+    60a3d889a5b3690008dc7fe8  [PlutoTV/all.xml.gz] Bar Rescue
+    655f2ee6c0fc88000877d26c  [PlutoTV/all.xml.gz] Bar Rescue
+24/7 BARNEY
+    8c4f4c99fe8d54fdad5ecc202a11efc1  [Roku/all.xml.gz] Barney
+24/7 BARNEY MILLER
+    8c4f4c99fe8d54fdad5ecc202a11efc1  [Roku/all.xml.gz] Barney
+24/7 BATMAN 1966
+24/7 BATMAN BRAVE AND THE BOLD
+    BRAVE.TV.in  [epg_ripper_IN1.xml.gz] BRAVE TV
+24/7 BATMAN MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 BATMAN THE ANIMATED SERIES
+24/7 BAYWATCH
+    62bdae69a47b6c00076af298  [PlutoTV/all.xml.gz] Baywatch
+    647f8d22a2fc3fadb4721685-63e63f20abacad42ed3d1acf  [Plex/all.xml.gz] Baywatch
+    6a1610bebdf296985fd95603-63e63f20abacad42ed3d1acf  [Plex/all.xml.gz] Baywatch
+    CABA3700002ML  [SamsungTVPlus/all.xml.gz] Baywatch
+    USBA2000001BR  [SamsungTVPlus/all.xml.gz] Baywatch
+    ab47c5037be851e6a929a4d09daafeac  [Roku/all.xml.gz] Baywatch
+    plex.tv.Baywatch.plex  [epg_ripper_PLEX1.xml.gz] Baywatch
+24/7 BEAVIS AND BUTTHEAD
+    6486e8328e3c0a0008e5686c  [PlutoTV/all.xml.gz] Beavis and Butt-Head
+    6486e8984cfc2c0008b6844e  [PlutoTV/all.xml.gz] Beavis and Butt-Head
+    6486e8b48e3c0a0008e56914  [PlutoTV/all.xml.gz] Beavis and Butt-Head
+24/7 BEN 10
+24/7 BEWITCHED
+    64305451fc3be5947773c339-6adf8f78cb8d426c748aed33  [Plex/all.xml.gz] Bewitched
+24/7 BILLY THE EXTERMINATOR
+24/7 BLADE MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    eMovies.za  [epg_ripper_ALL_SOURCES1.xml.gz] eMovies
+24/7 BLAZE AND THE MONSTER MACHINES
+    BLAZE.be  [epg_ripper_ALL_SOURCES1.xml.gz] BLAZE
+    BLAZE.uk  [epg_ripper_UK1.xml.gz] BLAZE
+    Blaze.TV.us2  [epg_ripper_US2.xml.gz] Blaze TV
+    Blaze.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Blaze
+24/7 BLUE BLOODS
+    61b3b8c645b45d0007a9bb8d  [PlutoTV/all.xml.gz] Blue Bloods
+    66f55a9a747bfa0008521859  [PlutoTV/all.xml.gz] Blue Bloods
+    69fcc8cfb83300b380051794  [PlutoTV/all.xml.gz] Blue Bloods
+    6a15f7770ed14e790bab6449  [PlutoTV/all.xml.gz] Blue Bloods
+24/7 BLUE'S CLUES
+    BLUES.tr  [epg_ripper_ALL_SOURCES1.xml.gz] BLUES
+24/7 BLUEY
+24/7 BOBS BURGERS
+24/7 BOXING MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 BOY MEETS WORLD
+    WORLD.Channel.us2  [epg_ripper_US2.xml.gz] WORLD Channel
+    Βουλή.TV.World.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Βουλή TV World
+24/7 BRADY BUNCH
+24/7 BREAKING BAD
+24/7 BROOKLYN NINE-NINE
+24/7 BRUCE LEE MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    eMovies.za  [epg_ripper_ALL_SOURCES1.xml.gz] eMovies
+24/7 BUFFY THE VAMPIRE SLAYER
+24/7 BURN NOTICE
+24/7 CAPTAIN PLANET AND THE PLANETEERS
+    PLANET.TV.at  [epg_ripper_ALL_SOURCES1.xml.gz] PLANET TV
+24/7 CHAPPELLE'S SHOW
+    65e976ad0d456100082d9b74  [PlutoTV/all.xml.gz] Chappelle's Show
+    65e977a618036500082ec972  [PlutoTV/all.xml.gz] Chappelle's Show
+    65e9783b0d456100082d9e05  [PlutoTV/all.xml.gz] Chappelle's Show
+24/7 CHARMED
+    6a2b0d669465b98649cd0ba1  [PlutoTV/all.xml.gz] Charmed
+    6ae4aac4365deb3f02984c82  [PlutoTV/all.xml.gz] Charmed
+24/7 CHEERS
+    611e7f224676bf00076a4d8d  [PlutoTV/all.xml.gz] Cheers
+    62bdb7f0db2eb30007376d4d  [PlutoTV/all.xml.gz] Cheers
+    63e389dcc111bc0008ee5b8c  [PlutoTV/all.xml.gz] Cheers
+    65cce14060eb870008dbd003  [PlutoTV/all.xml.gz] Cheers
+    6a28827ef4a627f3b07df1ea  [PlutoTV/all.xml.gz] Cheers
+24/7 CHICAGO MED
+24/7 CLINT EASTWOOD
+24/7 COLUMBO
+24/7 CRIME MOVIES
+    Crime.au  [epg_ripper_AU1.xml.gz] Crime
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    eMovies.za  [epg_ripper_ALL_SOURCES1.xml.gz] eMovies
+24/7 CRIMINAL MINDS
+    65653817c917a5000844bc30  [PlutoTV/all.xml.gz] Criminal Minds
+24/7 CURB YOUR ENTHUSIASM
+24/7 DA ALI G SHOW
+24/7 DALLAS
+24/7 DEADLIEST CATCH
+24/7 DEGRASSI JUNIOR HIGH
+    5c6eeb85c05dfc257e5a50c4  [PlutoTV/all.xml.gz] Degrassi
+    611e71322f5f180007001dde  [PlutoTV/all.xml.gz] Degrassi
+    62bdaf3470f09a000714a2f6  [PlutoTV/all.xml.gz] Degrassi
+    64305451fc3be5947773c339-636d5aa3dc2c550b145ed422  [Plex/all.xml.gz] Degrassi
+    647f8d22a2fc3fadb4721685-636d5aa3dc2c550b145ed422  [Plex/all.xml.gz] Degrassi
+    6a1610bebdf296985fd95603-636d5aa3dc2c550b145ed422  [Plex/all.xml.gz] Degrassi
+    CABC5200019FS  [SamsungTVPlus/all.xml.gz] Degrassi
+    FRBD19000115C  [SamsungTVPlus/all.xml.gz] Degrassi
+24/7 DICK VAN DYKE SHOW
+    5e20b730f2f8d5003d739db7-6449369eb3ff17382cae5801  [Plex/all.xml.gz] Dick Van Dyke
+    608049aefa2b8ae93c2c3a63-6449369eb3ff17382cae5801  [Plex/all.xml.gz] Dick Van Dyke
+    64305451fc3be5947773c339-6449369eb3ff17382cae5801  [Plex/all.xml.gz] Dick Van Dyke
+    643054b1fc3be59477853717-6449369eb3ff17382cae5801  [Plex/all.xml.gz] Dick Van Dyke
+    6430aa45fc3be5947780904e-6449369eb3ff17382cae5801  [Plex/all.xml.gz] Dick Van Dyke
+    647f8d22a2fc3fadb4721685-6449369eb3ff17382cae5801  [Plex/all.xml.gz] Dick Van Dyke
+    697140a85d851f5e69414688-6449369eb3ff17382cae5801  [Plex/all.xml.gz] Dick Van Dyke
+    6a1610bebdf296985fd95603-6449369eb3ff17382cae5801  [Plex/all.xml.gz] Dick Van Dyke
+24/7 DIE HARD
+24/7 DIFF'RENT STROKES
+24/7 DINERS, DRIVE-INS AND DIVES
+    6430aa45fc3be5947780904e-69a1faf70f8d297b3f6ac0ec  [Plex/all.xml.gz] Drive TV
+    Drive.rs  [epg_ripper_ALL_SOURCES1.xml.gz] Drive
+    FRBD3600001BQ  [SamsungTVPlus/all.xml.gz] Drive TV
+24/7 DINOSAURS
+24/7 DISNEY Movies
+    DISNEY.CHANNEL.be  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.in  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.at  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+    DISNEY.uy  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+    Disney.Channel.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] Disney Channel HD
+    Disney.Channel.HD.pl  [epg_ripper_PL1.xml.gz] Disney Channel HD
+    Disney.Channel.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] Disney Channel HD
+24/7 DISNEY SONGS
+    DISNEY.CHANNEL.be  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.in  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.at  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+    DISNEY.uy  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+    Disney.Channel.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] Disney Channel HD
+    Disney.Channel.HD.pl  [epg_ripper_PL1.xml.gz] Disney Channel HD
+    Disney.Channel.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] Disney Channel HD
+24/7 DISNEY Songs
+    DISNEY.CHANNEL.be  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.in  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.at  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+    DISNEY.uy  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+    Disney.Channel.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] Disney Channel HD
+    Disney.Channel.HD.pl  [epg_ripper_PL1.xml.gz] Disney Channel HD
+    Disney.Channel.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] Disney Channel HD
+24/7 DOG THE BOUNTY HUNTER
+    56d6a285b9095e39a711a69a3058410c  [Roku/all.xml.gz] Dog the Bounty Hunter
+    5bee1a7359ee03633e780238  [PlutoTV/all.xml.gz] Dog the Bounty Hunter
+    5e20b730f2f8d5003d739db7-66f6b6baac1a1890ef197a4b  [Plex/all.xml.gz] Hunter
+    5e20b730f2f8d5003d739db7-69ad8b244f342aa128c21abe  [Plex/all.xml.gz] Dog The Bounty Hunter
+    5f6b535a278bfe000799484a  [PlutoTV/all.xml.gz] Dog The Bounty Hunter
+    608049aefa2b8ae93c2c3a63-66f6b6baac1a1890ef197a4b  [Plex/all.xml.gz] Hunter
+    64305451fc3be5947773c339-66f6b6baac1a1890ef197a4b  [Plex/all.xml.gz] Hunter
+    64305451fc3be5947773c339-69ad89654f342aa128c21abc  [Plex/all.xml.gz] Dog The Bounty Hunter
+24/7 DORA THE EXPLORER
+    ATAJ0500428A  [SamsungTVPlus/all.xml.gz] Xplore
+    CABC2300002VB  [SamsungTVPlus/all.xml.gz] Xplore
+    DEAJ0500422A  [SamsungTVPlus/all.xml.gz] Xplore
+    EXPLORE.fr  [epg_ripper_FR1.xml.gz] EXPLORE
+    INBA4900023QJ  [SamsungTVPlus/all.xml.gz] Xplore
+    USBC2100008DP  [SamsungTVPlus/all.xml.gz] Xplore
+    XPLORE.be  [epg_ripper_ALL_SOURCES1.xml.gz] XPLORE
+    Xplore.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Xplore
+24/7 DRAGON BALL Z
+    685a996c7c4f2ad40cb4f276  [PlutoTV/all.xml.gz] Dragon Ball
+    68e8fd7c3ede4398bc69af93  [PlutoTV/all.xml.gz] Dragon Ball Z
+    CH3000009FR  [SamsungTVPlus/all.xml.gz] Dragon TV
+    Dragon.TV.fr  [epg_ripper_FR1.xml.gz] Dragon TV
+    Dragon.TV.hk  [epg_ripper_HK1.xml.gz] Dragon TV
+    FR130000539  [SamsungTVPlus/all.xml.gz] Dragon TV
+24/7 DREAMWORKS ANIMATION
+    DREAMWORKS.fr  [epg_ripper_FR1.xml.gz] DREAMWORKS
+    DreamWorks.(HD).vn  [epg_ripper_ALL_SOURCES1.xml.gz] DreamWorks (HD)
+    DreamWorks.HD.ph  [epg_ripper_ALL_SOURCES1.xml.gz] DreamWorks HD
+    DreamWorks.au  [epg_ripper_AU1.xml.gz] DreamWorks
+    DreamWorks.es  [epg_ripper_ES1.xml.gz] DreamWorks
+    DreamWorks.ng  [epg_ripper_ALL_SOURCES1.xml.gz] DreamWorks
+    DreamWorks.za  [epg_ripper_ALL_SOURCES1.xml.gz] DreamWorks
+    Dreamworks.HD.id  [epg_ripper_ALL_SOURCES1.xml.gz] Dreamworks HD
+24/7 DRUG WARS
+24/7 DUCK TALES
+24/7 ELENA OF AVALOR
+24/7 EVERYBODY HATES CHRIS
+    63a1cab19ab2df0007bf1c8b  [PlutoTV/all.xml.gz] Everybody Hates Chris
+    697b5a6c9567bf7b5f71a350  [PlutoTV/all.xml.gz] Everybody Hates Chris
+    697b5be36dc3c71eb14d728a  [PlutoTV/all.xml.gz] Everybody Hates Chris
+24/7 EXPEDITION UNKNOWN
+24/7 FAMILY MOVIES
+    Family.HD.al  [epg_ripper_ALL_SOURCES1.xml.gz] Family HD
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    סלקום.FAMILY.MOVIES.il  [epg_ripper_ALL_SOURCES1.xml.gz] סלקום FAMILY MOVIES
+24/7 FAST AND FURIOUS
+24/7 FIFTY SHADES
+24/7 FRAGGLE ROCK
+24/7 FRIDAY THE 13TH
+24/7 GAME OF THRONES
+24/7 GREASE
+24/7 HARRY POTTER
+24/7 HENRY DANGER
+    447d63b6da208bb796b69f0383c474a1  [Roku/all.xml.gz] Danger TV
+    6177fc90a3580d000896787c  [PlutoTV/all.xml.gz] Henry Danger
+    61c1d5055d85c00007cd74f7  [PlutoTV/all.xml.gz] Henry Danger
+    61e064b4fbbcc60007ffbecd  [PlutoTV/all.xml.gz] Henry Danger
+24/7 HORROR MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 INDIANA JONES
+    INDIA.TV.in  [epg_ripper_ALL_SOURCES1.xml.gz] INDIA TV
+    India.TV.in  [epg_ripper_IN1.xml.gz] India TV
+    JONES!.nz  [epg_ripper_NZ1.xml.gz] JONES!
+24/7 JACKIE CHAN MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 JAMES BOND
+24/7 JASON BOURNE
+24/7 JCVD MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 JET LI MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 JIM CARREY
+24/7 JOHNY TEST
+24/7 JURASSIC PARK
+24/7 KUNG FU PANDA
+    Panda.TV.hk  [epg_ripper_HK1.xml.gz] Panda TV
+24/7 LEGO STAR WARS
+24/7 LETHAL WEAPON
+24/7 LITTLE EINSTEINS
+24/7 LOONEY TUNES
+24/7 LORD OF THE RINGS
+24/7 MAGNUM PI
+24/7 MARVEL AVENGERS ASSEMBLE
+24/7 MATRIX
+24/7 MCMILLAN AND WIFE
+    Anand.TV.in  [epg_ripper_IN1.xml.gz] Anand TV
+24/7 MEN IN BLACK
+24/7 MICKEY MOUSE CLUBHOUSE
+    House.rs  [epg_ripper_ALL_SOURCES1.xml.gz] House
+24/7 MORTAL KOMBAT
+24/7 MR BEAN ANIMATED
+    608049aefa2b8ae93c2c3a63-66a2e90994b6a49cb5054d7d  [Plex/all.xml.gz] Mr. Bean
+    64305451fc3be5947773c339-66a2e7fe94b6a49cb5054d7b  [Plex/all.xml.gz] Mr. Bean
+    647f8d22a2fc3fadb4721685-66a2e7fe94b6a49cb5054d7b  [Plex/all.xml.gz] Mr. Bean
+    697140a85d851f5e69414688-66a2e7fe94b6a49cb5054d7b  [Plex/all.xml.gz] Mr. Bean
+    69fca7dd2387729708faa32c  [PlutoTV/all.xml.gz] Mr. Bean
+    69fca9f9b9c0f0d444f631ca  [PlutoTV/all.xml.gz] Mr. Bean Animated
+    6a1610bebdf296985fd95603-66a2e7fe94b6a49cb5054d7b  [Plex/all.xml.gz] Mr. Bean
+    6a31544f2c1c785c1138dbb1  [PlutoTV/all.xml.gz] Mr. Bean
+24/7 MUPPET BABIES SHOW
+24/7 MY LITTLE PONY
+    647f8d22a2fc3fadb4721685-67182cd9d321899c5dc8a00c  [Plex/all.xml.gz] My Little Pony
+    6a1610bebdf296985fd95603-67182cd9d321899c5dc8a00c  [Plex/all.xml.gz] My Little Pony
+    CA47000081Z  [SamsungTVPlus/all.xml.gz] My Little Pony
+    US2900011CJ  [SamsungTVPlus/all.xml.gz] My Little Pony
+    plex.tv.My.Little.Pony.plex  [epg_ripper_PLEX1.xml.gz] My Little Pony
+24/7 PARTS UNKNOWN
+    RTS.UN.be  [epg_ripper_ALL_SOURCES1.xml.gz] RTS UN
+    RTS.Un.pl  [epg_ripper_PL1.xml.gz] RTS Un
+24/7 PAW PATROL
+    61c0b6cffb9ae40007d099fe  [PlutoTV/all.xml.gz] Paw Patrol
+    61c181899e0bde0007820035  [PlutoTV/all.xml.gz] Paw Patrol
+    61c1d759e4ee8d0007bcdb2c  [PlutoTV/all.xml.gz] Paw Patrol
+24/7 PEPPA PIG
+    5d14fb6c84dd37df3b4290c5  [PlutoTV/all.xml.gz] Peppa Pig
+24/7 PINKY AND THE BRAIN
+24/7 PIRATES OF THE CARIBBEAN
+24/7 PJ MASKS
+24/7 PLANET OF THE APES
+    PLANET.TV.at  [epg_ripper_ALL_SOURCES1.xml.gz] PLANET TV
+24/7 POKEMON
+    cb52a20719394e05a8273177247b3768  [Roku/all.xml.gz] Pokemon
+24/7 POLICE ACADEMY
+24/7 POPEYE
+    677d93afe650a700081e5f18  [PlutoTV/all.xml.gz] Popeye
+    677d93f37bffa600080795e7  [PlutoTV/all.xml.gz] Popeye
+24/7 POWER RANGERS
+    647f8d22a2fc3fadb4721685-644a69895b1d51b6a8d18609  [Plex/all.xml.gz] Power Rangers
+    6a1610bebdf296985fd95603-644a69895b1d51b6a8d18609  [Plex/all.xml.gz] Power Rangers
+    CA4700009KA  [SamsungTVPlus/all.xml.gz] Power Rangers
+    POWER.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] POWER TV HD
+    POWER.TV.in  [epg_ripper_ALL_SOURCES1.xml.gz] POWER TV
+    POWER.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] POWER TV
+    Power.TV.HD.pl  [epg_ripper_PL1.xml.gz] Power TV HD
+    Power.TV.in  [epg_ripper_IN1.xml.gz] Power TV
+24/7 PREDATOR/ALIEN MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 PUPPY DOG PALS
+24/7 QUENTIN TARANTINO MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 RAMBO
+24/7 ROB ZOMBIE MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    eMovies.za  [epg_ripper_ALL_SOURCES1.xml.gz] eMovies
+24/7 ROBOT CHICKEN
+24/7 ROCKY
+24/7 ROMANCE MOVIES
+    .Romance.TV.lu  [epg_ripper_ALL_SOURCES1.xml.gz] Romance TV
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    ROMANCE.TV.at  [epg_ripper_ALL_SOURCES1.xml.gz] ROMANCE TV
+    Romance.TV.HD.pl  [epg_ripper_PL1.xml.gz] Romance TV HD
+    Romance.TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Romance TV
+    Romance.TV.cz  [epg_ripper_ALL_SOURCES1.xml.gz] Romance TV
+    Romance.TV.de  [epg_ripper_DE1.xml.gz] Romance TV
+24/7 RUGRATS
+    5ea7215005d66d0007e8128a  [PlutoTV/all.xml.gz] Rugrats
+    610c09219fc0430007a3fce6  [PlutoTV/all.xml.gz] Rugrats
+    ESBA33000324U  [SamsungTVPlus/all.xml.gz] Rugrats
+24/7 RUSH HOUR
+24/7 SABRINA THE TEENAGE WITCH
+    6512d3c96a84140008513ff5  [PlutoTV/all.xml.gz] Sabrina the Teenage Witch
+    6512d72b473a540008592be5  [PlutoTV/all.xml.gz] Sabrina the Teenage Witch
+    6512ecf63a0d700008db506a  [PlutoTV/all.xml.gz] Sabrina the Teenage Witch
+    66276091cee0d900085fe053  [PlutoTV/all.xml.gz] Sabrina The Teenage Witch
+    6ad7c302365deb3f0242d25b  [PlutoTV/all.xml.gz] Sabrina the Teenage Witch
+24/7 SCI-FI MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    SCI.FI.HD.pl  [epg_ripper_PL1.xml.gz] SCI FI HD
+    SCI.FI.pl  [epg_ripper_PL1.xml.gz] SCI FI
+    Sci.Fi.rs  [epg_ripper_ALL_SOURCES1.xml.gz] Sci Fi
+    SciFi.es  [epg_ripper_ES1.xml.gz] SciFi
+    SciFi.hr  [epg_ripper_ALL_SOURCES1.xml.gz] SciFi
+24/7 SCIFI MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    SCI.FI.HD.pl  [epg_ripper_PL1.xml.gz] SCI FI HD
+    SCI.FI.pl  [epg_ripper_PL1.xml.gz] SCI FI
+    Sci.Fi.rs  [epg_ripper_ALL_SOURCES1.xml.gz] Sci Fi
+    SciFi.es  [epg_ripper_ES1.xml.gz] SciFi
+    SciFi.hr  [epg_ripper_ALL_SOURCES1.xml.gz] SciFi
+24/7 SCOOBY-DOO
+24/7 SCOOBY-DOO CLASSIC
+24/7 SIMPSONS TREEHOUSE OF HORROR
+    House.rs  [epg_ripper_ALL_SOURCES1.xml.gz] House
+    Treehouse.HD.ca2  [epg_ripper_CA2.xml.gz] Treehouse HD
+    Treehouse.ca2  [epg_ripper_CA2.xml.gz] Treehouse
+24/7 SPIDERMAN
+    Spider-Man.HD.uk  [epg_ripper_UK1.xml.gz] Spider-Man HD
+24/7 SPONGEBOB SQUARE PANTS
+    6093f9281db477000759fce0  [PlutoTV/all.xml.gz] SpongeBob
+    63f87d057533d80008ab9549  [PlutoTV/all.xml.gz] SpongeBob SquarePants
+    ITAJ380000343  [SamsungTVPlus/all.xml.gz] Spongebob
+24/7 SPONGEBOB SQUAREPANTS
+    6093f9281db477000759fce0  [PlutoTV/all.xml.gz] SpongeBob
+    63f87d057533d80008ab9549  [PlutoTV/all.xml.gz] SpongeBob SquarePants
+    ITAJ380000343  [SamsungTVPlus/all.xml.gz] Spongebob
+24/7 SPORTS MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+24/7 STAR WARS THE CLONE WARS
+24/7 STEVEN SEAGAL
+24/7 SUPER WINGS
+    SUPER.gr  [epg_ripper_ALL_SOURCES1.xml.gz] SUPER
+    Super!.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Super!
+    Super!.it  [epg_ripper_IT1.xml.gz] Super!
+24/7 SUPERHERO MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    SUPER.gr  [epg_ripper_ALL_SOURCES1.xml.gz] SUPER
+    Super!.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Super!
+    Super!.it  [epg_ripper_IT1.xml.gz] Super!
+24/7 TEEN TITANS GO!
+24/7 TEXAS CHAINSAW MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 THE ALFRED HITCHCOCK HOUR
+24/7 THE AVENGERS
+24/7 THE BATMAN
+24/7 THE FLINTSTONES
+24/7 THE GARFIELD SHOW
+    c389cec44375fbb8881a2657daedf637  [Roku/all.xml.gz] Garfield
+24/7 THE HANGOVER
+24/7 THE PINK PANTHER
+    647f8d22a2fc3fadb4721685-6876f76054325376973fd314  [Plex/all.xml.gz] Pink Panther
+    65f83bbbf7a2eb952b798c96300bb329  [Roku/all.xml.gz] Pink Panther
+    6a1610bebdf296985fd95603-6876f76054325376973fd314  [Plex/all.xml.gz] Pink Panther
+    plex.tv.Pink.Panther.plex  [epg_ripper_PLEX1.xml.gz] Pink Panther
+24/7 THE PJS
+24/7 THE SMURFS
+    5e20b730f2f8d5003d739db7-639b8d803f4612cc150a5721  [Plex/all.xml.gz] Smurf TV
+    608049aefa2b8ae93c2c3a63-639b8d803f4612cc150a5721  [Plex/all.xml.gz] Smurf TV
+    64305451fc3be5947773c339-639b8d803f4612cc150a5721  [Plex/all.xml.gz] Smurf TV
+    6430aa45fc3be5947780904e-639b8d803f4612cc150a5721  [Plex/all.xml.gz] Smurf TV
+    68b5a97fc8ef6afa31138718  [PlutoTV/all.xml.gz] The Smurfs
+    697140a85d851f5e69414688-639b8d803f4612cc150a5721  [Plex/all.xml.gz] Smurf TV
+    GBBD1300001WA  [SamsungTVPlus/all.xml.gz] Smurf TV
+24/7 THOMAS AND FRIENDS
+24/7 THRILLER MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    Thrill.id  [epg_ripper_ALL_SOURCES1.xml.gz] Thrill
+24/7 TMNT
+24/7 TOM AND JERRY
+24/7 TOY STORY
+    Story.us2  [epg_ripper_US2.xml.gz] Story
+24/7 TRANSFORMERS
+    647f8d22a2fc3fadb4721685-644a675d5b1d51b6a8d18607  [Plex/all.xml.gz] Transformers
+    6a1610bebdf296985fd95603-644a675d5b1d51b6a8d18607  [Plex/all.xml.gz] Transformers
+    CA47000103K  [SamsungTVPlus/all.xml.gz] Transformers
+    GBBD23000021U  [SamsungTVPlus/all.xml.gz] Transformers
+    TRANS.TV.id  [epg_ripper_ALL_SOURCES1.xml.gz] TRANS TV
+    TV.Trans.rs  [epg_ripper_ALL_SOURCES1.xml.gz] TV Trans
+    Trans.TV.id  [epg_ripper_ALL_SOURCES1.xml.gz] Trans TV
+    US29000168D  [SamsungTVPlus/all.xml.gz] Transformers
+24/7 TRANSFORMERS CARTOONS
+    647f8d22a2fc3fadb4721685-644a675d5b1d51b6a8d18607  [Plex/all.xml.gz] Transformers
+    6a1610bebdf296985fd95603-644a675d5b1d51b6a8d18607  [Plex/all.xml.gz] Transformers
+    CA47000103K  [SamsungTVPlus/all.xml.gz] Transformers
+    Cartoon.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Cartoon
+    Cartoon.TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Cartoon TV
+    GBBD23000021U  [SamsungTVPlus/all.xml.gz] Transformers
+    TRANS.TV.id  [epg_ripper_ALL_SOURCES1.xml.gz] TRANS TV
+    TV.Trans.rs  [epg_ripper_ALL_SOURCES1.xml.gz] TV Trans
+24/7 TRANSPORTER
+    TRANS.TV.id  [epg_ripper_ALL_SOURCES1.xml.gz] TRANS TV
+    TV.Trans.rs  [epg_ripper_ALL_SOURCES1.xml.gz] TV Trans
+    Trans.TV.id  [epg_ripper_ALL_SOURCES1.xml.gz] Trans TV
+24/7 TWILIGHT
+24/7 UFC
+24/7 VAMPIRE MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    eMovies.za  [epg_ripper_ALL_SOURCES1.xml.gz] eMovies
+24/7 WAR MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 WILL FERRELL MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+24/7 X-MEN
+24/7 X-MEN CARTOONS
+    Cartoon.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Cartoon
+    Cartoon.TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Cartoon TV
+247 All 80s Hits Channel**
+247 Benny Hill**
+247 Beverley Hills Cop Movies**
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+247 Big Bang Theory**
+247 Chips**
+247 Christmas Fireplace 1**
+    5bd8282253ed2c6334ea10fa  [PlutoTV/all.xml.gz] Fireplace
+    Christmas.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Christmas
+    Christmas.Fireplace.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Christmas Fireplace
+    Fireplace.ca2  [epg_ripper_CA2.xml.gz] Fireplace
+    KRBD44000025L  [SamsungTVPlus/all.xml.gz] Fireplace 4K
+247 Christmas Music and Choir**
+    Christmas.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Christmas
+    Christmas.Music.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Christmas Music
+    Music.Channel.ro  [epg_ripper_ALL_SOURCES1.xml.gz] Music Channel
+    Music.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Music
+    Music.TV.HD.id  [epg_ripper_ALL_SOURCES1.xml.gz] Music TV HD
+    Music.TV.cz  [epg_ripper_ALL_SOURCES1.xml.gz] Music TV
+    Music.TV.id  [epg_ripper_ALL_SOURCES1.xml.gz] Music TV
+247 Clocking Off**
+247 Dad's Army**
+247 Dallas**
+247 Dark Angel**
+    Angel.TV.HD.in  [epg_ripper_IN1.xml.gz] Angel TV HD
+247 Dexter New Blood**
+247 Doc Martin**
+    62724ae034f5190007b63424  [PlutoTV/all.xml.gz] Doc Martin
+    62b1e5e77d15410007f798c6  [PlutoTV/all.xml.gz] Doc Martin
+    62e922f6675f71000736db3b  [PlutoTV/all.xml.gz] Doc Martin
+247 Elvis The Collection**
+247 Fishing**
+247 Floyd**
+247 Harry Potter Movies**
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+247 Married With Children**
+    66bb3212fe11e5000883ea6b  [PlutoTV/all.xml.gz] Married... with Children
+247 Roy Chubby Brown**
+247 Scary Movie**
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+247 Some Mothers Do Av Em**
+247 Taxi**
+247 Terry and June**
+247 The A Team**
+247 The Brittas Empire**
+247 The Darling Buds of May**
+247 The First 48**
+    5d486acc34ceb37d3c458a64  [PlutoTV/all.xml.gz] The First
+    647f8d22a2fc3fadb4721685-69b16d559ce2ee93be911d43  [Plex/all.xml.gz] The First 48
+    6ad9003ec7dcaeb9825ded70  [PlutoTV/all.xml.gz] The First 48
+    CA4700017S7  [SamsungTVPlus/all.xml.gz] The First 48
+    First.Channel.al  [epg_ripper_ALL_SOURCES1.xml.gz] First Channel
+    First.Channel.ch  [epg_ripper_ALL_SOURCES1.xml.gz] First Channel
+    The.First.us2  [epg_ripper_US2.xml.gz] The First
+    US1000016Q  [SamsungTVPlus/all.xml.gz] The First
+247 The Good Life**
+    Dlife（ディーライフ）.jp  [epg_ripper_JP1.xml.gz] Dlife（ディーライフ）
+247 The Good Wife**
+247 The Honeymooners**
+247 The Man From U.N.C.L.E**
+247 The New Avengers**
+247 The Pacific**
+247 Two and a Half Men**
+24taas.ca
+    INBD400001CP  [SamsungTVPlus/all.xml.gz] Zee 24 Taas
+    ZEE.24.TAAS.in  [epg_ripper_ALL_SOURCES1.xml.gz] ZEE 24 TAAS
+    Zee.24.Taas.in  [epg_ripper_IN1.xml.gz] Zee 24 Taas
+3abn.latino.houston.tx.us
+6
+7
+99991399
+AU 10 Shake Adelaide (D)
+AU 10 Shake Brisbane (D)
+AU 10 Shake Canberra (D)
+AU 10 Shake Darwin (D)
+AU 10 Shake Hobart (D)
+AU 10 Shake Melbourne (D)
+AU 10 Shake Perth (D)
+AU 10 Shake Sydney (D)
+CA (Carib) FEVA (E)
+CA (Carib) WIN TV (E)
+CA (ZH) NTD (E)
+CA CTV Halifax Nova Scotia HD (D)
+    CTV.Halifax.HD.ca2  [epg_ripper_CA2.xml.gz] CTV Halifax HD
+    CTV.Halifax.ca2  [epg_ripper_CA2.xml.gz] CTV Halifax
+CA City News Toronto ON
+CA Global Peterborough News (E)
+    Pešter.TV.rs  [epg_ripper_ALL_SOURCES1.xml.gz] Pešter TV
+CA: BBC World News
+    BBC.WORLD.NEWS.at  [epg_ripper_ALL_SOURCES1.xml.gz] BBC WORLD NEWS
+    BBC.World.News.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] BBC World News
+    BBC.World.News.ae  [epg_ripper_ALL_SOURCES1.xml.gz] BBC World News
+    BBC.World.News.br  [epg_ripper_ALL_SOURCES1.xml.gz] BBC World News
+    BBC.World.News.ch  [epg_ripper_ALL_SOURCES1.xml.gz] BBC World News
+    BBC.World.News.co  [epg_ripper_ALL_SOURCES1.xml.gz] BBC World News
+    BBC.World.News.cz  [epg_ripper_ALL_SOURCES1.xml.gz] BBC World News
+    BBC.World.News.de  [epg_ripper_DE1.xml.gz] BBC World News
+CAR: ESPN 2 CARIBBEAN
+    ESPN.2.HD.ng  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2 HD
+    ESPN.2.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2 HD
+    ESPN.2.HD.za  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2 HD
+    ESPN.2.br  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2
+    ESPN.2.co  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2
+    ESPN.2.mx  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2
+    ESPN.2.nl  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2
+    ESPN2.Caribbean.jm  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN2 Caribbean
+CAR: SPORTSMAX 2
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+CAR: TV Caribbean
+CBN-TV BVI
+Carib (AMP) AFRCA
+Carib (AMP) Rush Sports 2
+    Rush.Sports.2.bb  [epg_ripper_ALL_SOURCES1.xml.gz] Rush Sports 2
+    Rush.Sports.bb  [epg_ripper_ALL_SOURCES1.xml.gz] Rush Sports
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.2.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Sports 2
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+Carib (AMP) Rush Sports 3
+    Rush.Sports.3.bb  [epg_ripper_ALL_SOURCES1.xml.gz] Rush Sports 3
+    Rush.Sports.bb  [epg_ripper_ALL_SOURCES1.xml.gz] Rush Sports
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.3.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Sports 3
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+Carib (TO) Trinidad and Tobago Television (TTT)
+    Channel.Vision.in  [epg_ripper_IN1.xml.gz] Channel Vision
+    Vision.TV.HD.ca2  [epg_ripper_CA2.xml.gz] Vision TV HD
+    Vision.TV.ca2  [epg_ripper_CA2.xml.gz] Vision TV
+    ΟΡΤ.TELEVISION.gr  [epg_ripper_ALL_SOURCES1.xml.gz] ΟΡΤ TELEVISION
+Carib Africa_Channel
+Carib CBC
+Carib CVM TV (D)
+Carib ESPN
+Carib ESPN2
+    ESPN.2.HD.ng  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2 HD
+    ESPN.2.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2 HD
+    ESPN.2.HD.za  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2 HD
+    ESPN.2.br  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2
+    ESPN.2.co  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2
+    ESPN.2.mx  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2
+    ESPN.2.nl  [epg_ripper_ALL_SOURCES1.xml.gz] ESPN 2
+    ESPN2.HD.us2  [epg_ripper_US2.xml.gz] ESPN2 HD
+Carib Flow Sports (D)
+    Flow.Sports.jm  [epg_ripper_ALL_SOURCES1.xml.gz] Flow Sports
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+    W-Sport.my  [epg_ripper_ALL_SOURCES1.xml.gz] W-Sport
+    W-Sport.pt  [epg_ripper_ALL_SOURCES1.xml.gz] W-Sport
+    W-Sport.th  [epg_ripper_ALL_SOURCES1.xml.gz] W-Sport
+    W-Sport.tr  [epg_ripper_ALL_SOURCES1.xml.gz] W-Sport
+Carib JNN
+Carib Justice_Central
+    Central.TV.mn  [epg_ripper_ALL_SOURCES1.xml.gz] Central TV
+    Justice.Central.HD.us2  [epg_ripper_US2.xml.gz] Justice Central HD
+Carib PBS
+Carib SPORT MAX1 (P)
+Carib SPORT MAX2 (P)
+Carib TVJ
+Carib TVJ_Sports
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+    TVJ.Sports.jm  [epg_ripper_ALL_SOURCES1.xml.gz] TVJ Sports
+CityNews24/7Toronto.ca
+    IN3900001YE  [SamsungTVPlus/all.xml.gz] News24
+    NEWS.24.in  [epg_ripper_ALL_SOURCES1.xml.gz] NEWS 24
+    News.24.in  [epg_ripper_IN1.xml.gz] News 24
+    News24.au  [epg_ripper_AU1.xml.gz] News24
+    News24.cz  [epg_ripper_ALL_SOURCES1.xml.gz] News24
+    News24.pl  [epg_ripper_PL1.xml.gz] News24
+    日テレNEWS24.HD.jp  [epg_ripper_JP2.xml.gz] 日テレNEWS24 HD
+    日テレNEWS24.jp  [epg_ripper_JP1.xml.gz] 日テレNEWS24
+CityNews24/7Vancouver.ca
+    IN3900001YE  [SamsungTVPlus/all.xml.gz] News24
+    NEWS.24.in  [epg_ripper_ALL_SOURCES1.xml.gz] NEWS 24
+    News.24.in  [epg_ripper_IN1.xml.gz] News 24
+    News24.au  [epg_ripper_AU1.xml.gz] News24
+    News24.cz  [epg_ripper_ALL_SOURCES1.xml.gz] News24
+    News24.pl  [epg_ripper_PL1.xml.gz] News24
+    日テレNEWS24.HD.jp  [epg_ripper_JP2.xml.gz] 日テレNEWS24 HD
+    日テレNEWS24.jp  [epg_ripper_JP1.xml.gz] 日テレNEWS24
+DAZN 01 (Not 24/7)
+DAZN 02 (Not 24/7)
+DAZN 03 (Not 24/7)
+DAZN 04 (Not 24/7)
+DAZN 05 (Not 24/7)
+DAZN 06 (Not 24/7)
+DAZN 07 (Not 24/7)
+DAZN 08 (Not 24/7)
+DAZN 09 (Not 24/7)
+DAZN 1 CA
+    DAZN.1.be  [epg_ripper_ALL_SOURCES1.xml.gz] DAZN 1
+    DAZN.1.de  [epg_ripper_DE1.xml.gz] DAZN 1
+    DAZN.1.es  [epg_ripper_ES1.xml.gz] DAZN 1
+    DAZN.1.fr  [epg_ripper_FR1.xml.gz] DAZN 1
+    DAZN.1.it.it  [epg_ripper_IT1.xml.gz] DAZN 1
+    DAZN.1.pt  [epg_ripper_ALL_SOURCES1.xml.gz] DAZN 1
+DAZN 10 (Not 24/7)
+    DAZN.1.be  [epg_ripper_ALL_SOURCES1.xml.gz] DAZN 1
+    DAZN.1.de  [epg_ripper_DE1.xml.gz] DAZN 1
+    DAZN.1.es  [epg_ripper_ES1.xml.gz] DAZN 1
+    DAZN.1.fr  [epg_ripper_FR1.xml.gz] DAZN 1
+    DAZN.1.it.it  [epg_ripper_IT1.xml.gz] DAZN 1
+    DAZN.1.pt  [epg_ripper_ALL_SOURCES1.xml.gz] DAZN 1
+Eurosport.1.fr
+    EUROSPORT.1.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 1 HD
+    EUROSPORT.1.at  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 1
+    EUROSPORT.1.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 1
+    Eurosport.1.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 (HD)
+    Eurosport.1.HD.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 HD
+    Eurosport.1.HD.lv  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 HD
+    Eurosport.1.HD.pl  [epg_ripper_PL1.xml.gz] Eurosport 1 HD
+    Eurosport.1.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 HD
+Eurosport.2.fr
+    EUROSPORT.2.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 2 HD
+    EUROSPORT.2.at  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 2
+    EUROSPORT.2.be  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 2
+    EUROSPORT.2.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 2
+    Eurosport.2.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 2 (HD)
+    Eurosport.2.HD.cy  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 2 HD
+    Eurosport.2.HD.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 2 HD
+    Eurosport.2.HD.hu  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 2 HD
+FAME RADIO
+    Radio.TV.mt  [epg_ripper_ALL_SOURCES1.xml.gz] Radio TV
+FOX One 01 (Not 24/7)
+FOX One 02 (Not 24/7)
+FOX One 03 (Not 24/7)
+FOX One 04 (Not 24/7)
+FOX One 05 (Not 24/7)
+FOX One 06 (Not 24/7)
+FOX One 07 (Not 24/7)
+FOX One 08 (Not 24/7)
+FOX One 09 (Not 24/7)
+FOX One 10 (Not 24/7)
+FloRacing 24/7 (FloRacing 247)
+    58e6bfd1c4819af32ead547dbc82e1f8  [Roku/all.xml.gz] FloRacing 24/7
+    FloRacing.24/7.us2  [epg_ripper_US2.xml.gz] FloRacing 24/7
+    Racing.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Racing
+    Racing.TV.HD.uk  [epg_ripper_UK1.xml.gz] Racing TV HD
+GR Attica (D)
+    ATTICA.TV.gr  [epg_ripper_ALL_SOURCES1.xml.gz] ATTICA TV
+    ATTICA.gr  [epg_ripper_ALL_SOURCES1.xml.gz] ATTICA
+GR Crete TV (D)
+GR Ekai (D)
+GR Kontra (D)
+    KON.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] KON TV
+    KONTRA.gr  [epg_ripper_ALL_SOURCES1.xml.gz] KONTRA
+    Kontra.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Kontra
+GR MAD (P)
+GR Mad (D)
+GR Nea TV (D)
+GR RIK (CY) (P)
+    RIK.HD.cy  [epg_ripper_ALL_SOURCES1.xml.gz] RIK HD
+GR RIK Sat (D)
+    RIK.Sat.be  [epg_ripper_ALL_SOURCES1.xml.gz] RIK Sat
+    RIK.Sat.ch  [epg_ripper_ALL_SOURCES1.xml.gz] RIK Sat
+    RIK.Sat.gr  [epg_ripper_ALL_SOURCES1.xml.gz] RIK Sat
+GR TV Creta (D)
+    TV.CRETA.gr  [epg_ripper_ALL_SOURCES1.xml.gz] TV CRETA
+IT 20 Mediaset
+    20.Mediaset.ch  [epg_ripper_ALL_SOURCES1.xml.gz] 20 Mediaset
+IT Camera dei Deputati (D)
+    Camera.dei.Deputati.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Camera dei Deputati
+IT Euronews Italian
+    5ca1da6c593a5d78f0e7edce  [PlutoTV/all.xml.gz] Euronews
+    5e20b730f2f8d5003d739db7-60089d90f682a3002c348299  [Plex/all.xml.gz] Euronews
+    608049aefa2b8ae93c2c3a63-60089d90f682a3002c348299  [Plex/all.xml.gz] Euronews
+    60d3583ef310610007fb02b1  [PlutoTV/all.xml.gz] Euronews
+    60d35bcaf1ff4a00078af0a6  [PlutoTV/all.xml.gz] Euronews
+    61b86ea479a4390007c6d5fc  [PlutoTV/all.xml.gz] Euronews
+    61de8e502c8e9400077e5de7  [PlutoTV/all.xml.gz] Euronews
+    61de90a47365340007f77c27  [PlutoTV/all.xml.gz] Euronews
+IT Frisbee (D)
+    Frisbee.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Frisbee
+IT K2
+IT M2o TV
+IT MS Motor TV
+IT Mediaset Italia Due (D)
+    IT:.Med.TV.be  [epg_ripper_ALL_SOURCES1.xml.gz] IT: Med.TV
+    Italia.Channel.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Italia Channel
+    Mediaset.Italia.be  [epg_ripper_ALL_SOURCES1.xml.gz] Mediaset Italia
+    Mediaset.Italia.hr  [epg_ripper_ALL_SOURCES1.xml.gz] Mediaset Italia
+    Mediaset.Italia.lu  [epg_ripper_ALL_SOURCES1.xml.gz] Mediaset Italia
+    Mediaset.Italia.mt  [epg_ripper_ALL_SOURCES1.xml.gz] Mediaset Italia
+    Mediaset.Italia.nl  [epg_ripper_ALL_SOURCES1.xml.gz] Mediaset Italia
+    Mediaset.Italia.ro  [epg_ripper_ALL_SOURCES1.xml.gz] Mediaset Italia
+IT RSI La1
+    RSI.La.1.ch  [epg_ripper_ALL_SOURCES1.xml.gz] RSI La 1
+IT RSI La2
+    RSI.LA.2.ch  [epg_ripper_ALL_SOURCES1.xml.gz] RSI LA 2
+IT Rai Scuola (D)
+    Rai.Scuola.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] Rai Scuola HD
+    Rai.Scuola.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Rai Scuola
+    Rai.Scuola.mt  [epg_ripper_ALL_SOURCES1.xml.gz] Rai Scuola
+IT Super Six
+    SUPER.gr  [epg_ripper_ALL_SOURCES1.xml.gz] SUPER
+    Super!.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Super!
+    Super!.it  [epg_ripper_IT1.xml.gz] Super!
+IT TG Norba 24 (D)
+IT TV8 (D)
+Infowars
+    InfoWars.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] InfoWars
+LOC | CA | SACRAMENTO-STOCKTON-MODESTO | CBS
+MAX 01 (Not 24/7)
+MAX 02 (Not 24/7)
+MAX 03 (Not 24/7)
+MAX 04 (Not 24/7)
+MAX 05 (Not 24/7)
+MAX 06 (Not 24/7)
+MAX 07 (Not 24/7)
+MAX 08 (Not 24/7)
+MAX 09 (Not 24/7)
+MAX 10 (Not 24/7)
+MELLO TV
+MLB 01: Tampa Bay Rays VS Milwaukee Brewers
+MLB 02: Tampa Bay Rays VS Milwaukee Brewers
+NBA League Pass 01 (Not 24/7)
+    NBA.LEAGUE.PASS.HD.0.ca2  [epg_ripper_CA2.xml.gz] NBA LEAGUE PASS HD 0
+NBA League Pass 02 (Not 24/7)
+    NBA.LEAGUE.PASS.HD.0.ca2  [epg_ripper_CA2.xml.gz] NBA LEAGUE PASS HD 0
+NBA League Pass 03 (Not 24/7)
+    NBA.LEAGUE.PASS.HD.0.ca2  [epg_ripper_CA2.xml.gz] NBA LEAGUE PASS HD 0
+NBA League Pass 04 (Not 24/7)
+    NBA.LEAGUE.PASS.HD.0.ca2  [epg_ripper_CA2.xml.gz] NBA LEAGUE PASS HD 0
+NBA League Pass 05 (Not 24/7)
+    NBA.LEAGUE.PASS.HD.0.ca2  [epg_ripper_CA2.xml.gz] NBA LEAGUE PASS HD 0
+NBA League Pass 06 (Not 24/7)
+    NBA.LEAGUE.PASS.HD.0.ca2  [epg_ripper_CA2.xml.gz] NBA LEAGUE PASS HD 0
+NBA League Pass 07 (Not 24/7)
+    NBA.LEAGUE.PASS.HD.0.ca2  [epg_ripper_CA2.xml.gz] NBA LEAGUE PASS HD 0
+NBA League Pass 08 (Not 24/7)
+    NBA.LEAGUE.PASS.HD.0.ca2  [epg_ripper_CA2.xml.gz] NBA LEAGUE PASS HD 0
+NBA League Pass 09 (Not 24/7)
+    NBA.LEAGUE.PASS.HD.0.ca2  [epg_ripper_CA2.xml.gz] NBA LEAGUE PASS HD 0
+NBA League Pass 10 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.10.us2  [epg_ripper_US2.xml.gz] NBA League Pass 10
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+    NBA.League.Pass.HD.10.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 10
+NBA League Pass 11 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+NBA League Pass 12 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+NBA League Pass 13 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+NBA League Pass 14 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+NBA League Pass 15 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+NBA League Pass 16 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+NBA League Pass 17 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+NBA League Pass 18 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+NBA League Pass 19 (Not 24/7)
+    NBA.League.Pass.1.us2  [epg_ripper_US2.xml.gz] NBA League Pass 1
+    NBA.League.Pass.HD.1.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 1
+NBA League Pass 20 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 21 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 22 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 23 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 24 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 25 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 26 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 27 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 28 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 29 (Not 24/7)
+    NBA.League.Pass.2.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2 HD
+    NBA.League.Pass.2.us2  [epg_ripper_US2.xml.gz] NBA League Pass 2
+    NBA.League.Pass.HD.2.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 2
+NBA League Pass 30 (Not 24/7)
+    NBA.League.Pass.3.HD.us2  [epg_ripper_US2.xml.gz] NBA League Pass 3 HD
+    NBA.League.Pass.3.us2  [epg_ripper_US2.xml.gz] NBA League Pass 3
+    NBA.League.Pass.HD.3.ca2  [epg_ripper_CA2.xml.gz] NBA League Pass HD 3
+NCAAF 01 Wake Forest vs Miami 12PM
+NCAAF 02 Toledo vs Buffalo 12PM
+NCAAF 03 Alabama A&M @ Prairie View A&M 12PM
+NCAAF 04 Texas vs Georgia 4pm
+NCAAF 05 Indiana vs UCLA 8PM
+    INDIA.TV.in  [epg_ripper_ALL_SOURCES1.xml.gz] INDIA TV
+    India.TV.in  [epg_ripper_IN1.xml.gz] India TV
+NCAAF 06 North Texas @ UTSA 8PM
+NCAAF 07 Northern Arizona @ South Dakota 10PM
+NFL 00: Dallas Cowboys  vs  Seattle Seahawks
+NFL 01:  Dallas Cowboys  vs  Seattle Seahawks
+NFL 02:
+NFL 03:
+NFL 04
+NFL 05:
+NFL 06:
+NFL 07:
+NFL 08:
+NFL 09:
+NFL 10:
+    NFL.Sunday.Ticket.NFL10.(HDTV).ca2  [epg_ripper_CA2.xml.gz] NFL Sunday Ticket NFL10 (HDTV)
+    NFL10SC.ca2  [epg_ripper_CA2.xml.gz] NFL10SC
+NFL 11:
+    NFL.Sunday.Ticket.NFL11.(HDTV).ca2  [epg_ripper_CA2.xml.gz] NFL Sunday Ticket NFL11 (HDTV)
+    NFL11SC.ca2  [epg_ripper_CA2.xml.gz] NFL11SC
+NFL 12:
+    NFL.Sunday.Ticket.NFL12.(HDTV).ca2  [epg_ripper_CA2.xml.gz] NFL Sunday Ticket NFL12 (HDTV)
+    NFL12SC.ca2  [epg_ripper_CA2.xml.gz] NFL12SC
+NFL 13:
+    NFL.Sunday.Ticket.NFL13.(HDTV).ca2  [epg_ripper_CA2.xml.gz] NFL Sunday Ticket NFL13 (HDTV)
+    NFL13SC.ca2  [epg_ripper_CA2.xml.gz] NFL13SC
+NFL 14:
+    NFL.Sunday.Ticket.NFL14.(HDTV).ca2  [epg_ripper_CA2.xml.gz] NFL Sunday Ticket NFL14 (HDTV)
+    NFL14SC.ca2  [epg_ripper_CA2.xml.gz] NFL14SC
+NFL 15:
+    NFL.Sunday.Ticket.NFL15.(HDTV).ca2  [epg_ripper_CA2.xml.gz] NFL Sunday Ticket NFL15 (HDTV)
+PA | Jeannette | CW (WPCW)
+PH GMA Life TV (X)
+    GMA.Life.TV.hk  [epg_ripper_HK1.xml.gz] GMA Life TV
+    GMA.Life.TV.sg  [epg_ripper_SG1.xml.gz] GMA Life TV
+    GMA.Life.TV.us2  [epg_ripper_US2.xml.gz] GMA Life TV
+PH GMA Pinoy TV (X)
+    GMA.Pinoy.TV..sg  [epg_ripper_SG1.xml.gz] GMA Pinoy TV 
+    GMA.Pinoy.TV.ca2  [epg_ripper_CA2.xml.gz] GMA Pinoy TV
+    GMA.Pinoy.TV.hk  [epg_ripper_HK1.xml.gz] GMA Pinoy TV
+    GMA.Pinoy.TV.us2  [epg_ripper_US2.xml.gz] GMA Pinoy TV
+PH NBA TV Philipnes (C)
+PH One news HD (C)
+    NE.News.in  [epg_ripper_IN1.xml.gz] NE News
+    One.News.ph  [epg_ripper_ALL_SOURCES1.xml.gz] One News
+PH PBA RUSH (C)
+PH PTV 4 (C)
+PH TFC (X)
+PH TV5 (C)
+PH UAAP Varsity CH (C)
+    UAAP.Varsity.Channel.ph  [epg_ripper_ALL_SOURCES1.xml.gz] UAAP Varsity Channel
+PPV EVENT 01: PRELIMS UFC FN (12.5 10:00 AM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 02: PRELIMS UFC FN (12.5 10:00 AM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 03: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 04: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 05: Fight Club Rush 32 (12.5 12:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    Fight.Club.[RU].ua  [epg_ripper_ALL_SOURCES1.xml.gz] Fight Club [RU]
+    Fight.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Fight
+    IN300086YL  [SamsungTVPlus/all.xml.gz] Fight TV
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 06: PRELIMS Cage Warriors 216 (12.5 1:30 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 07: Cage Warriors 216 (12.5 3:30 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 08: BKB 62 Ortiz vs. Duran Jr (12.5 9:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 09: Benavidez vs Cieslak (12.5 6:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 10: Benavidez vs Cieslak (12.5 6:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 11: PRELIMS Walker vs. Rocha (12.5 12:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 12: Walker vs. Rocha (12.5 2:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 13: OKTAGON 99 Aras vs. Flores (12.5 11:45 AM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 14: Senshi 34 (12.5 12:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 15: Bushido 106 (12.5 1:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 16: Oktagon Roma 30 Years (12.5 2:50 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+PPV EVENT 17: Millbridge Speedway (12.5 1:00 PM ET)
+    Event.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Event
+    PPV.EVENTS.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] PPV EVENT
+    SPEEDチャンネル.jp  [epg_ripper_JP2.xml.gz] SPEEDチャンネル
+Peacock 01 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Peacock 02 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Peacock 03 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Peacock 04 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Peacock 05 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Peacock 06 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Peacock 07 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Peacock 08 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Peacock 09 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Peacock 10 (Not 24/7)
+    Peacock.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Peacock
+Red Bull TV 1
+    5e7cb84a172a0f0007da69e4  [PlutoTV/all.xml.gz] Red Bull TV
+    67813f3162bf016db944c9ab  [PlutoTV/all.xml.gz] Red Bull TV
+    67813f893886aa863497733d  [PlutoTV/all.xml.gz] Red Bull TV
+    ATBD1500003ES  [SamsungTVPlus/all.xml.gz] Red Bull TV
+    CH4700001E1  [SamsungTVPlus/all.xml.gz] Redbull TV
+    DEBC2300001EU  [SamsungTVPlus/all.xml.gz] Red Bull TV
+    ES3800001V1  [SamsungTVPlus/all.xml.gz] Red Bull TV
+    FR1700004PK  [SamsungTVPlus/all.xml.gz] Red Bull TV
+Red Bull TV au
+    5e7cb84a172a0f0007da69e4  [PlutoTV/all.xml.gz] Red Bull TV
+    67813f3162bf016db944c9ab  [PlutoTV/all.xml.gz] Red Bull TV
+    67813f893886aa863497733d  [PlutoTV/all.xml.gz] Red Bull TV
+    ATBD1500003ES  [SamsungTVPlus/all.xml.gz] Red Bull TV
+    CH4700001E1  [SamsungTVPlus/all.xml.gz] Redbull TV
+    DEBC2300001EU  [SamsungTVPlus/all.xml.gz] Red Bull TV
+    ES3800001V1  [SamsungTVPlus/all.xml.gz] Red Bull TV
+    FR1700004PK  [SamsungTVPlus/all.xml.gz] Red Bull TV
+Stan Sport AU 01 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Stan Sport AU 02 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Stan Sport AU 03 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Stan Sport AU 04 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Stan Sport AU 05 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Stan Sport AU 06 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Stan Sport AU 07 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Stan Sport AU 08 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Stan Sport AU 09 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Stan Sport AU 10 (Not 24/7)
+    Stan.Sport.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Stan Sport
+Tampa Bay IND-WXPX
+Television Caribbean
+    Channel.Vision.in  [epg_ripper_IN1.xml.gz] Channel Vision
+    Vision.TV.HD.ca2  [epg_ripper_CA2.xml.gz] Vision TV HD
+    Vision.TV.ca2  [epg_ripper_CA2.xml.gz] Vision TV
+    ΟΡΤ.TELEVISION.gr  [epg_ripper_ALL_SOURCES1.xml.gz] ΟΡΤ TELEVISION
+Tom and Jerry
+US (Hindi) Asian Sony Max 2 (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    INDIA.TV.in  [epg_ripper_ALL_SOURCES1.xml.gz] INDIA TV
+    India.TV.in  [epg_ripper_IN1.xml.gz] India TV
+    SONY.MAX.2.in  [epg_ripper_ALL_SOURCES1.xml.gz] SONY MAX 2
+    SONY.MAX.2.uk  [epg_ripper_UK1.xml.gz] SONY MAX 2
+    SONY.MAX.HD.uk  [epg_ripper_UK1.xml.gz] SONY MAX HD
+    SONY.MAX.in  [epg_ripper_ALL_SOURCES1.xml.gz] SONY MAX
+    SONY.MAX.sg  [epg_ripper_SG1.xml.gz] SONY MAX
+US (LN) HBCU Go
+US (Punjabi) Akaal Channel (D)
+    Akaal.Channel.uk  [epg_ripper_UK1.xml.gz] Akaal Channel
+US (Punjabi) Desi Channel (S)
+US (Punjabi) Fastway News (D)
+US (Punjabi) Global Punjab (D)
+US (Punjabi) JUS One (S)
+    JUSOne.in  [epg_ripper_IN1.xml.gz] JUSOne
+US (Punjabi) JUST IN (S)
+US (Punjabi) PTC Dhol TV (S)
+US (Punjabi) PTC Simran (S)
+    PTC.Simran.in  [epg_ripper_IN1.xml.gz] PTC Simran
+US (Punjabi) Pitaara TV (D)
+    IN1700002C8  [SamsungTVPlus/all.xml.gz] Pitaara
+    Pitaara..uk  [epg_ripper_UK1.xml.gz] Pitaara 
+    Pitaara.TV.be  [epg_ripper_ALL_SOURCES1.xml.gz] Pitaara TV
+    Pitaara.in  [epg_ripper_IN1.xml.gz] Pitaara
+US Asian (Hindi) Colors Rishtey (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    COLORS.HD.in  [epg_ripper_ALL_SOURCES1.xml.gz] COLORS HD
+    COLORS.HD.uk  [epg_ripper_UK1.xml.gz] COLORS HD
+    COLORS.RISHTEY.in  [epg_ripper_ALL_SOURCES1.xml.gz] COLORS RISHTEY
+    COLORS.hk  [epg_ripper_HK1.xml.gz] COLORS
+    COLORS.in  [epg_ripper_ALL_SOURCES1.xml.gz] COLORS
+    Colors.HD.in  [epg_ripper_IN1.xml.gz] Colors HD
+    Colors.Rishtey.in2  [epg_ripper_ALL_SOURCES1.xml.gz] Colors Rishtey
+US Asian (Hindi) Food Food (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+US Asian (Hindi) SAB TV (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+US Asian (Hindi) SET Max (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+US Asian (Hindi) Sahara One (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+US Asian (Hindi) Sanskar (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    SANSKAR.in  [epg_ripper_ALL_SOURCES1.xml.gz] SANSKAR
+    Sanskar.in  [epg_ripper_IN1.xml.gz] Sanskar
+    Sanskar.uk  [epg_ripper_UK1.xml.gz] Sanskar
+US Asian (Hindi) Shubh TV (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    Shubh.TV.in  [epg_ripper_IN1.xml.gz] Shubh TV
+US Asian (Hindi) TV Asia (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    INDIA.TV.in  [epg_ripper_ALL_SOURCES1.xml.gz] INDIA TV
+    India.TV.in  [epg_ripper_IN1.xml.gz] India TV
+US Asian (Hindi) Times Now (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    TIMES.NOW.in  [epg_ripper_ALL_SOURCES1.xml.gz] TIMES NOW
+    Times.NOW.in  [epg_ripper_IN1.xml.gz] Times NOW
+    Times.Now.sg  [epg_ripper_SG1.xml.gz] Times Now
+    TimesNow.au  [epg_ripper_AU1.xml.gz] Times Now
+US Asian Colors Marathi (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    COLORS.HD.in  [epg_ripper_ALL_SOURCES1.xml.gz] COLORS HD
+    COLORS.HD.uk  [epg_ripper_UK1.xml.gz] COLORS HD
+    COLORS.MARATHI.HD.in  [epg_ripper_ALL_SOURCES1.xml.gz] COLORS MARATHI HD
+    COLORS.MARATHI.in  [epg_ripper_ALL_SOURCES1.xml.gz] COLORS MARATHI
+    COLORS.hk  [epg_ripper_HK1.xml.gz] COLORS
+    COLORS.in  [epg_ripper_ALL_SOURCES1.xml.gz] COLORS
+    Colors.HD.in  [epg_ripper_IN1.xml.gz] Colors HD
+US Asian Gemini Movies (Telugu) (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    GEMINI.MOVIES.in  [epg_ripper_ALL_SOURCES1.xml.gz] GEMINI MOVIES
+    GEMINI.TV.HD.in  [epg_ripper_ALL_SOURCES1.xml.gz] GEMINI TV HD
+    GEMINI.TV.in  [epg_ripper_ALL_SOURCES1.xml.gz] GEMINI TV
+    Gemini.Movies.HD.in  [epg_ripper_IN1.xml.gz] Gemini Movies HD
+    Gemini.TV.HD.in  [epg_ripper_IN1.xml.gz] Gemini TV HD
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+US Asian Jaya TV (Tamil) (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+US Asian Kairali News (Malayalam) (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    I.News.HD.ae  [epg_ripper_ALL_SOURCES1.xml.gz] I News HD
+    I.News.in  [epg_ripper_IN1.xml.gz] I News
+    KAIRALI.NEWS.in  [epg_ripper_ALL_SOURCES1.xml.gz] KAIRALI NEWS
+    KAIRALI.in  [epg_ripper_ALL_SOURCES1.xml.gz] KAIRALI
+    Kairali.News.in  [epg_ripper_IN1.xml.gz] Kairali News
+    News.Malayalam.in  [epg_ripper_IN1.xml.gz] News Malayalam
+    iNews.HD.id  [epg_ripper_ALL_SOURCES1.xml.gz] iNews HD
+US Asian Kairali TV (Malayalam) (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    KAIRALI.in  [epg_ripper_ALL_SOURCES1.xml.gz] KAIRALI
+US Asian News Only (Punjabi) (S)
+    Asia.N.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Asia N
+    Asian.News.in  [epg_ripper_IN1.xml.gz] Asian News
+US Black News Channel (A)
+US CBS News
+US MASN (A)
+US MASN2
+US NBC South Florida News (PC)
+    A.NEWS.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] A NEWS HD
+    A.News.al  [epg_ripper_ALL_SOURCES1.xml.gz] A News
+    ANEWS.tr  [epg_ripper_ALL_SOURCES1.xml.gz] ANEWS
+US NBC Sports Philly (F)
+    NBC.Sports.4K.us2  [epg_ripper_US2.xml.gz] NBC Sports 4K
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+US Real America's Voice (STV)
+    AMERICA.TV.uy  [epg_ripper_ALL_SOURCES1.xml.gz] AMERICA TV
+    Real.Americas.Voice.us2  [epg_ripper_US2.xml.gz] Real Americas Voice
+    USBB1900002KF  [SamsungTVPlus/all.xml.gz] Real America's Voice
+    d748045d77105901b8e25fcc34aa9e2f  [Roku/all.xml.gz] America's Voice
+US XMAS Christmas Plus
+    6a1610bebdf296985fd95603-634700569d64afa6830d1521  [Plex/all.xml.gz] Christmas Plus
+    Christmas.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Christmas
+    S+.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] S+ HD
+    plex.tv.Christmas.Plus.plex  [epg_ripper_PLEX1.xml.gz] Christmas Plus
+USA NBA 01: Phoenix Suns vs Houston Rockets @ 03:30 PM EST
+    PHOENIX.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] PHOENIX HD
+    PHOENIX.at  [epg_ripper_ALL_SOURCES1.xml.gz] PHOENIX
+    PHOENIX.de  [epg_ripper_DE1.xml.gz] PHOENIX
+    PHOENIX.ro  [epg_ripper_ALL_SOURCES1.xml.gz] PHOENIX
+    Phoenix.TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Phoenix TV
+    Phoenix.cz  [epg_ripper_ALL_SOURCES1.xml.gz] Phoenix
+    Phoenix.lu  [epg_ripper_ALL_SOURCES1.xml.gz] Phoenix
+    Phoenix.pl  [epg_ripper_PL1.xml.gz] Phoenix
+USA NBA 02: Milwaukee Bucks vs Utah Jazz @ 05:00 PM EST
+USA NBA 03: Orlando Magic vs Cleveland Cavaliers @ 06:00 PM EST
+    Magic.TV.HD.ro  [epg_ripper_ALL_SOURCES1.xml.gz] Magic TV HD
+    Magic.TV.ro  [epg_ripper_ALL_SOURCES1.xml.gz] Magic TV
+    Magic.be  [epg_ripper_ALL_SOURCES1.xml.gz] Magic
+USA NBA 04: Washington Wizards vs New York Knicks @ 06:00 PM EST
+USA NBA 05: Los Angeles Clippers vs Minnesota Timberwolves @ 07:00 PM EST
+    Angel.TV.HD.in  [epg_ripper_IN1.xml.gz] Angel TV HD
+USA NBA 06: Los Angeles Lakers vs Oklahoma City Thunder @ 07:00 PM EST
+    Angel.TV.HD.in  [epg_ripper_IN1.xml.gz] Angel TV HD
+USA NBA 07: Sacramento Kings vs Denver Nuggets @ 09:00 PM EST
+USA NHL 01: SJS VS PIT (NHLN Feed ) @ 3:00 pm
+USA NHL 02: Nashville Predators  vs  St. Louis Blues
+    5e20b730f2f8d5003d739db7-6087ff3ae99ff1002ce1465b  [Plex/all.xml.gz] Nashville
+    647f8d22a2fc3fadb4721685-6087ff3ae99ff1002ce1465b  [Plex/all.xml.gz] Nashville
+    65cf8d7428730900087c5907  [PlutoTV/all.xml.gz] Nashville
+    697140a85d851f5e69414688-6087ff3ae99ff1002ce1465b  [Plex/all.xml.gz] Nashville
+    6a1610bebdf296985fd95603-6087ff3ae99ff1002ce1465b  [Plex/all.xml.gz] Nashville
+    BLUES.tr  [epg_ripper_ALL_SOURCES1.xml.gz] BLUES
+    GB5100003NZ  [SamsungTVPlus/all.xml.gz] Nashville
+    US19000072T  [SamsungTVPlus/all.xml.gz] Nashville
+USA NHL 03: Ottawa Senators  vs  Montreal Canadiens
+    Senato.TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Senato TV
+USA NHL 04: Edmonton Oilers  vs  Chicago Blackhawks
+USA NHL 06: Winnipeg Jets  vs  Anaheim Ducks
+USA NHL 07: BUF VS SEA (NHLN Feed ) @ 8:00 pm
+USA NHL 08: Nashville Predators vs St. Louis Blues @ 05:00 PM EST
+    5e20b730f2f8d5003d739db7-6087ff3ae99ff1002ce1465b  [Plex/all.xml.gz] Nashville
+    647f8d22a2fc3fadb4721685-6087ff3ae99ff1002ce1465b  [Plex/all.xml.gz] Nashville
+    65cf8d7428730900087c5907  [PlutoTV/all.xml.gz] Nashville
+    697140a85d851f5e69414688-6087ff3ae99ff1002ce1465b  [Plex/all.xml.gz] Nashville
+    6a1610bebdf296985fd95603-6087ff3ae99ff1002ce1465b  [Plex/all.xml.gz] Nashville
+    BLUES.tr  [epg_ripper_ALL_SOURCES1.xml.gz] BLUES
+    GB5100003NZ  [SamsungTVPlus/all.xml.gz] Nashville
+    US19000072T  [SamsungTVPlus/all.xml.gz] Nashville
+USA NHL 09: Winnipeg Jets vs Anaheim Ducks @ 08:00 PM EST
+USA Real NHL 05: Buffalo Sabres  vs  Seattle Kraken
+USA | NFL REDZONE 3
+    NFL.RedZone.HD.us2  [epg_ripper_US2.xml.gz] NFL RedZone HD
+USA: ABC
+USA: NFL NETWORK (1)
+    NFL.Network.HD.us2  [epg_ripper_US2.xml.gz] NFL Network HD
+    NFL.Network.gr  [epg_ripper_ALL_SOURCES1.xml.gz] NFL Network
+    Network-TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Network-TV
+    nflnetworkcanada.ca  [local:grabbed.xml] NFL Network HD
+USA: NFL NETWORK (2)
+    NFL.Network.HD.us2  [epg_ripper_US2.xml.gz] NFL Network HD
+    NFL.Network.gr  [epg_ripper_ALL_SOURCES1.xml.gz] NFL Network
+    Network-TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Network-TV
+    nflnetworkcanada.ca  [local:grabbed.xml] NFL Network HD
+USA: NFL REDZONE (2)
+    NFL.RedZone.HD.us2  [epg_ripper_US2.xml.gz] NFL RedZone HD
+USA: NTD NEWS.
+VN DA NANG 1 HD
+VN HTV1 HD
+VN HTV2 HD
+VN HTV3 HD
+VN HTV4 HD
+VN HTVC PHU NU
+VN SBTN (A)
+VN VIE TV (A)
+VN VTV9 HD
+VN Vietface TV (A)
+    Vietface.TV.us2  [epg_ripper_US2.xml.gz] Vietface TV
+XMAS CARTOONS
+    Cartoon.DUMMY.us  [epg_ripper_ALL_SOURCES1.xml.gz] Cartoon
+    Cartoon.TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Cartoon TV
+XMAS COOKIE CHALLENGE
+    Challenge.be  [epg_ripper_ALL_SOURCES1.xml.gz] Challenge
+    Challenge.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Challenge
+    Challenge.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Challenge
+    Challenge.uk  [epg_ripper_UK1.xml.gz] Challenge
+    GBBD3100005RX  [SamsungTVPlus/all.xml.gz] Challenge
+XMAS GREAT LIGHT FIGHT
+    Fight.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Fight
+    GREAT!.tv.uk  [epg_ripper_UK1.xml.gz] GREAT! tv
+    Great!.TV.be  [epg_ripper_ALL_SOURCES1.xml.gz] Great! TV
+    IN300086YL  [SamsungTVPlus/all.xml.gz] Fight TV
+XMAS HOLIDAY WARS
+XMAS HOLIDAY YULE LOG
+XMAS MOVIES
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+XMAS NAILED IT! HOLIDAY
+XMAS SUGAR RUSH
+XMAS THE CAROLER CHALLENGE
+    Challenge.be  [epg_ripper_ALL_SOURCES1.xml.gz] Challenge
+    Challenge.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Challenge
+    Challenge.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Challenge
+    Challenge.uk  [epg_ripper_UK1.xml.gz] Challenge
+    GBBD3100005RX  [SamsungTVPlus/all.xml.gz] Challenge
+XMAS VEVO BEST HITS
+XMAS VEVO HIP HOP
+    8dc44c8fdea45f039c68f75bda233850  [Roku/all.xml.gz] Vevo Hip-Hop
+    Hip.Hop.rs  [epg_ripper_ALL_SOURCES1.xml.gz] Hip Hop
+    ITBC11000108G  [SamsungTVPlus/all.xml.gz] Hip Hop TV
+    USBC3600002EK  [SamsungTVPlus/all.xml.gz] Vevo Hip-Hop
+    Vevo.Hip-Hop.us2  [epg_ripper_US2.xml.gz] Vevo Hip-Hop
+XMAS VEVO MUSIC
+    Music.Channel.ro  [epg_ripper_ALL_SOURCES1.xml.gz] Music Channel
+    Music.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Music
+    Music.TV.HD.id  [epg_ripper_ALL_SOURCES1.xml.gz] Music TV HD
+    Music.TV.cz  [epg_ripper_ALL_SOURCES1.xml.gz] Music TV
+    Music.TV.id  [epg_ripper_ALL_SOURCES1.xml.gz] Music TV
+a3cine.us
+aande.ca
+    A&E.br  [epg_ripper_ALL_SOURCES1.xml.gz] A&E
+    A&E.co  [epg_ripper_ALL_SOURCES1.xml.gz] A&E
+    aande.us  [local:grabbed.xml] A&E
+abckgo.us
+abcspark.ca
+    TV.Spark.HD.sk  [epg_ripper_ALL_SOURCES1.xml.gz] TV Spark HD
+    eb1dbd690001553eacdf32d7b155b933  [Roku/all.xml.gz] SPARK TV
+actionmaxpacific.us
+    ACTION.be  [epg_ripper_ALL_SOURCES1.xml.gz] ACTION
+    Action.Channel.us2  [epg_ripper_US2.xml.gz] Action Channel
+    Action.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] Action HD
+    Action.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Action
+    Action.fr  [epg_ripper_FR1.xml.gz] Action
+    Action.lu  [epg_ripper_ALL_SOURCES1.xml.gz] Action
+    ActionMAX.HD.us2  [epg_ripper_US2.xml.gz] ActionMAX HD
+amc.ca
+    AMC.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] AMC (HD)
+    AMC.HD.co  [epg_ripper_ALL_SOURCES1.xml.gz] AMC HD
+    AMC.HD.hr  [epg_ripper_ALL_SOURCES1.xml.gz] AMC HD
+    AMC.HD.pl  [epg_ripper_PL1.xml.gz] AMC HD
+    AMC.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] AMC HD
+    AMC.HD.ro  [epg_ripper_ALL_SOURCES1.xml.gz] AMC HD
+    AMC.HD.us2  [epg_ripper_US2.xml.gz] AMC HD
+    AMC.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] AMC HD
+awe.us
+bether.us
+    BET.Her.us2  [epg_ripper_US2.xml.gz] BET Her
+bravo.us
+    Bravo.HD.us2  [epg_ripper_US2.xml.gz] Bravo HD
+    Bravo.ng  [epg_ripper_ALL_SOURCES1.xml.gz] Bravo
+    bravo!.TV.HD.hr  [epg_ripper_ALL_SOURCES1.xml.gz] bravo! TV HD
+    bravo!.TV.cz  [epg_ripper_ALL_SOURCES1.xml.gz] bravo! TV
+btsport1.uk
+    SPORT1.at  [epg_ripper_ALL_SOURCES1.xml.gz] SPORT1
+    SPORT1.be  [epg_ripper_ALL_SOURCES1.xml.gz] SPORT1
+    SPORT1.de  [epg_ripper_DE1.xml.gz] SPORT1
+    Sport.1.al  [epg_ripper_ALL_SOURCES1.xml.gz] Sport 1
+    Sport.1.lt  [epg_ripper_ALL_SOURCES1.xml.gz] Sport 1
+    Sport.1.pl  [epg_ripper_PL1.xml.gz] Sport 1
+    Sport1.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Sport1
+    Sport1.cz  [epg_ripper_ALL_SOURCES1.xml.gz] Sport1
+btsport2.uk
+    Sport.2.al  [epg_ripper_ALL_SOURCES1.xml.gz] Sport 2
+    Sport2.HD.sk  [epg_ripper_ALL_SOURCES1.xml.gz] Sport2 HD
+    Sport2.cz  [epg_ripper_ALL_SOURCES1.xml.gz] Sport2
+    Sport2.hu  [epg_ripper_ALL_SOURCES1.xml.gz] Sport2
+    ČT.sport.cz  [epg_ripper_ALL_SOURCES1.xml.gz] ČT sport
+buzzertv.us
+cablepulse24.ca
+    6a1610bebdf296985fd95603-6aa775d577a95da9cd6a3006  [Plex/all.xml.gz] Pulse
+    Cable.Pulse.24.(CP24).HD.ca2  [epg_ripper_CA2.xml.gz] Cable Pulse 24 (CP24) HD
+    plex.tv.Pulse.plex  [epg_ripper_PLEX1.xml.gz] Pulse
+cartoonnetwork.ca
+    CARTOON.NETWORK.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] CARTOON NETWORK HD
+    CARTOON.NETWORK.at  [epg_ripper_ALL_SOURCES1.xml.gz] CARTOON NETWORK
+    CARTOON.NETWORK.be  [epg_ripper_ALL_SOURCES1.xml.gz] CARTOON NETWORK
+    CARTOON.NETWORK.in  [epg_ripper_ALL_SOURCES1.xml.gz] CARTOON NETWORK
+    CARTOON.NETWORK.tr  [epg_ripper_ALL_SOURCES1.xml.gz] CARTOON NETWORK
+    Cartoon.Network.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Cartoon Network (HD)
+    Cartoon.Network.(HD).sg  [epg_ripper_SG1.xml.gz] Cartoon Network (HD)
+    Cartoon.Network.HD.cy  [epg_ripper_ALL_SOURCES1.xml.gz] Cartoon Network HD
+cbccharlottetown.ca
+cbcfredericton.ca
+cbcmontreal.ca
+    CBMT.-.CBC.Montreal.ca2  [epg_ripper_CA2.xml.gz] CBMT - CBC Montreal
+cbcwindsor.ca
+cbnnews.us
+cbs62wwj.us
+cbsreality.uk
+chekvancouverisland.ca
+cinemax.us
+    CINEMAX.(HD).sg  [epg_ripper_SG1.xml.gz] CINEMAX (HD)
+    CINEMAX.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] CINEMAX HD
+    CINEMAX.hk  [epg_ripper_HK1.xml.gz] CINEMAX
+    CineMAX.ro  [epg_ripper_ALL_SOURCES1.xml.gz] CineMAX
+    Cinema.HD.mn  [epg_ripper_ALL_SOURCES1.xml.gz] Cinema HD
+    Cinema.TV.ba  [epg_ripper_ALL_SOURCES1.xml.gz] Cinema TV
+    Cinemax.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Cinemax (HD)
+    Cinemax.HD.hr  [epg_ripper_ALL_SOURCES1.xml.gz] Cinemax HD
+comedycentral.us
+    64f8a408bd341e000818fcda  [PlutoTV/all.xml.gz] Comedy Central
+    COMEDY.CENTRAL.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] COMEDY CENTRAL HD
+    COMEDY.CENTRAL.at  [epg_ripper_ALL_SOURCES1.xml.gz] COMEDY CENTRAL
+    COMEDY.CENTRAL.be  [epg_ripper_ALL_SOURCES1.xml.gz] COMEDY CENTRAL
+    Central.TV.mn  [epg_ripper_ALL_SOURCES1.xml.gz] Central TV
+    Comedy.Central.HD.es  [epg_ripper_ES1.xml.gz] Comedy Central HD
+    Comedy.Central.HD.pl  [epg_ripper_PL1.xml.gz] Comedy Central HD
+    Comedy.Central.HD.ro  [epg_ripper_ALL_SOURCES1.xml.gz] Comedy Central HD
+ctv.saskatoon.ca
+    CTV.Saskatoon.ca2  [epg_ripper_CA2.xml.gz] CTV Saskatoon
+ctv2barrie.ca
+ctv2london.ca
+ctv2windsor.ca
+ctvedmonton.ca
+    CTV.Edmonton.HD.ca2  [epg_ripper_CA2.xml.gz] CTV Edmonton HD
+    CTV.Edmonton.ca2  [epg_ripper_CA2.xml.gz] CTV Edmonton
+ctvhalifax.ca
+    CTV.Halifax.HD.ca2  [epg_ripper_CA2.xml.gz] CTV Halifax HD
+    CTV.Halifax.ca2  [epg_ripper_CA2.xml.gz] CTV Halifax
+ctvkitchener.ca
+    Kitchen.TV.hr  [epg_ripper_ALL_SOURCES1.xml.gz] Kitchen TV
+ctvmontreal.ca
+ctvottawa.ca
+ctvregina.ca
+    CTV.Regina.HD.ca2  [epg_ripper_CA2.xml.gz] CTV Regina HD
+    CTV.Regina.ca2  [epg_ripper_CA2.xml.gz] CTV Regina
+ctvsudbury.ca
+    MCTV/CTV.Sudbury.Ch.5.ca2  [epg_ripper_CA2.xml.gz] MCTV/CTV Sudbury Ch.5
+ctvtimmins.ca
+    MCTV/CTV.Timmins.ca2  [epg_ripper_CA2.xml.gz] MCTV/CTV Timmins
+ctvvancouver.ca
+    CTV.Vancouver.HD.ca2  [epg_ripper_CA2.xml.gz] CTV Vancouver HD
+cw19wpcw.us
+decadeswvah.us
+discoverychannel.us
+    DISCOVERY.CHANNEL.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL HD
+    DISCOVERY.CHANNEL.be  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL
+    DISCOVERY.CHANNEL.in  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL
+    DISCOVERY.CHANNEL.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL
+    DISCOVERY.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY HD
+    Discovery(HD).vn  [epg_ripper_ALL_SOURCES1.xml.gz] Discovery(HD)
+    Discovery.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Discovery (HD)
+    Discovery.Channel.(HD).sg  [epg_ripper_SG1.xml.gz] Discovery Channel (HD)
+discoveryhistory.uk
+    Discovery.History.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Discovery History
+discoveryvelocity.us
+    DISCOVERY.CHANNEL.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL HD
+    DISCOVERY.CHANNEL.be  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL
+    DISCOVERY.CHANNEL.in  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL
+    DISCOVERY.CHANNEL.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL
+    DISCOVERY.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY HD
+    Discovery(HD).vn  [epg_ripper_ALL_SOURCES1.xml.gz] Discovery(HD)
+    Discovery.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Discovery (HD)
+    Discovery.Channel.(HD).sg  [epg_ripper_SG1.xml.gz] Discovery Channel (HD)
+disneyjunior.us
+    DISNEY.CHANNEL.be  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.in  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.JUNIOR.co  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY JUNIOR
+    DISNEY.JUNIOR.in  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY JUNIOR
+    DISNEY.JUNIOR.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY JUNIOR
+    DISNEY.at  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+    DISNEY.uy  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+disneyxd.ca
+    Disney.XD.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] Disney XD HD
+    Disney.XD.HD.us2  [epg_ripper_US2.xml.gz] Disney XD HD
+    Disney.XD.pl  [epg_ripper_PL1.xml.gz] Disney XD
+drama.uk
+    Drama.Channel.sg  [epg_ripper_SG1.xml.gz] Drama Channel
+e4.uk
+eentertainment.ca
+    E!.Entertainment.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment (HD)
+    E!.Entertainment.HD.cy  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.gr  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.lv  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.mt  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.pl  [epg_ripper_PL1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.ro  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+eentertainment.us
+    E!.Entertainment.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment (HD)
+    E!.Entertainment.HD.cy  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.gr  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.lv  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.mt  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.pl  [epg_ripper_PL1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+    E!.Entertainment.HD.ro  [epg_ripper_ALL_SOURCES1.xml.gz] E! Entertainment HD
+espn.us
+    ESPNU.HD.us2  [epg_ripper_US2.xml.gz] ESPNU HD
+espnu.us
+    ESPNU.HD.us2  [epg_ripper_US2.xml.gz] ESPNU HD
+eurosport1.uk
+    EUROSPORT.1.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 1 HD
+    EUROSPORT.1.at  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 1
+    EUROSPORT.1.tr  [epg_ripper_ALL_SOURCES1.xml.gz] EUROSPORT 1
+    Eurosport.1.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 (HD)
+    Eurosport.1.HD.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 HD
+    Eurosport.1.HD.lv  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 HD
+    Eurosport.1.HD.pl  [epg_ripper_PL1.xml.gz] Eurosport 1 HD
+    Eurosport.1.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] Eurosport 1 HD
+freeform.us
+    Freeform.HD.us2  [epg_ripper_US2.xml.gz] Freeform HD
+fx.ca
+fx.us
+fxm.us
+fxx.us
+gacliving.us
+    Living.HD.al  [epg_ripper_ALL_SOURCES1.xml.gz] Living HD
+    Living.nz  [epg_ripper_NZ1.xml.gz] Living
+ginxesportstvcanada.ca
+    E-SPORT.HD.pl  [epg_ripper_PL1.xml.gz] E-SPORT HD
+    E-SPORT.pl  [epg_ripper_PL1.xml.gz] E-SPORT
+    GINX.Esports.TV.lu  [epg_ripper_ALL_SOURCES1.xml.gz] GINX Esports TV
+    GINX.Esports.TV.ro  [epg_ripper_ALL_SOURCES1.xml.gz] GINX Esports TV
+    GINX.eSports.gr  [epg_ripper_ALL_SOURCES1.xml.gz] GINX eSports
+    Ginx.eSports.TV.HD.pl  [epg_ripper_PL1.xml.gz] Ginx eSports TV HD
+    Ginx.eSports.TV.HD.sk  [epg_ripper_ALL_SOURCES1.xml.gz] Ginx eSports TV HD
+    Ginx.eSports.TV.pl  [epg_ripper_PL1.xml.gz] Ginx eSports TV
+global.peterborough.on.ca
+    Pešter.TV.rs  [epg_ripper_ALL_SOURCES1.xml.gz] Pešter TV
+globalbc.ca
+    Global.BC.HD.ca2  [epg_ripper_CA2.xml.gz] Global BC HD
+    Global.BC.ca2  [epg_ripper_CA2.xml.gz] Global BC
+globaldurham.ca
+    Global.Durham.ca2  [epg_ripper_CA2.xml.gz] Global Durham
+globaledmonton.ca
+    Global.Edmonton.ca2  [epg_ripper_CA2.xml.gz] Global Edmonton
+hallmarkmoviesmysteries.us
+    Hallmark.Channel.HD.us2  [epg_ripper_US2.xml.gz] Hallmark Channel HD
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+hbo2.ca
+    HBO.2.HD.hr  [epg_ripper_ALL_SOURCES1.xml.gz] HBO 2 HD
+    HBO.2.HD.ro  [epg_ripper_ALL_SOURCES1.xml.gz] HBO 2 HD
+    HBO.2.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] HBO 2 HD
+    HBO.2.br  [epg_ripper_ALL_SOURCES1.xml.gz] HBO 2
+    HBO.2.co  [epg_ripper_ALL_SOURCES1.xml.gz] HBO 2
+    HBO.2.hu  [epg_ripper_ALL_SOURCES1.xml.gz] HBO 2
+    HBO.2.ro  [epg_ripper_ALL_SOURCES1.xml.gz] HBO 2
+    HBO.2.rs  [epg_ripper_ALL_SOURCES1.xml.gz] HBO 2
+hbofamily.us
+    Family.HD.al  [epg_ripper_ALL_SOURCES1.xml.gz] Family HD
+    HBO.FAMILY.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] HBO FAMILY HD
+    HBO.Family.(HD).sg  [epg_ripper_SG1.xml.gz] HBO Family (HD)
+    HBO.Family.br  [epg_ripper_ALL_SOURCES1.xml.gz] HBO Family
+    HBO.Family.co  [epg_ripper_ALL_SOURCES1.xml.gz] HBO Family
+    HBO.Family.hk  [epg_ripper_HK1.xml.gz] HBO Family
+    HBO.Family.th  [epg_ripper_ALL_SOURCES1.xml.gz] HBO Family
+hbosignature.us
+    HBO.SIGNATURE.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] HBO SIGNATURE HD
+    HBO.Signature.(HD).sg  [epg_ripper_SG1.xml.gz] HBO Signature (HD)
+    HBO.Signature.HD.us2  [epg_ripper_US2.xml.gz] HBO Signature HD
+    HBO.Signature.br  [epg_ripper_ALL_SOURCES1.xml.gz] HBO Signature
+    HBO.Signature.hk  [epg_ripper_HK1.xml.gz] HBO Signature
+    HBO.Signature.th  [epg_ripper_ALL_SOURCES1.xml.gz] HBO Signature
+heroesandiconstv.us
+hgtv.us
+history2.ca
+    HISTORY.2.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] HISTORY 2 HD
+    HISTORY.2.ca2  [epg_ripper_CA2.xml.gz] HISTORY 2
+    HISTORY2.HD.pl  [epg_ripper_PL1.xml.gz] HISTORY2 HD
+    HISTORY2.dk  [epg_ripper_ALL_SOURCES1.xml.gz] HISTORY2
+    HISTORY2.pl  [epg_ripper_PL1.xml.gz] HISTORY2
+    History.2.HD.rs  [epg_ripper_ALL_SOURCES1.xml.gz] History 2 HD
+    History.2.co  [epg_ripper_ALL_SOURCES1.xml.gz] History 2
+    History.2.fi  [epg_ripper_ALL_SOURCES1.xml.gz] History 2
+history2.uk
+    HISTORY.2.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] HISTORY 2 HD
+    HISTORY.2.ca2  [epg_ripper_CA2.xml.gz] HISTORY 2
+    HISTORY2.HD.pl  [epg_ripper_PL1.xml.gz] HISTORY2 HD
+    HISTORY2.dk  [epg_ripper_ALL_SOURCES1.xml.gz] HISTORY2
+    HISTORY2.pl  [epg_ripper_PL1.xml.gz] HISTORY2
+    History.2.HD.rs  [epg_ripper_ALL_SOURCES1.xml.gz] History 2 HD
+    History.2.co  [epg_ripper_ALL_SOURCES1.xml.gz] History 2
+    History.2.fi  [epg_ripper_ALL_SOURCES1.xml.gz] History 2
+hlobalhalifaxCIHF.ca
+hpitv.ca
+    HPItv.ca2  [epg_ripper_CA2.xml.gz] HPItv
+icitelevisionmontreal.ca
+    Channel.Vision.in  [epg_ripper_IN1.xml.gz] Channel Vision
+    ICI.Tele.HD.ca2  [epg_ripper_CA2.xml.gz] ICI Tele HD
+    ICI.Tele.ca2  [epg_ripper_CA2.xml.gz] ICI Tele
+    Vision.TV.HD.ca2  [epg_ripper_CA2.xml.gz] Vision TV HD
+    Vision.TV.ca2  [epg_ripper_CA2.xml.gz] Vision TV
+    ΟΡΤ.TELEVISION.gr  [epg_ripper_ALL_SOURCES1.xml.gz] ΟΡΤ TELEVISION
+investigationdiscovery.us
+    5cf96b8f4f1ca3f0629f4bf1  [PlutoTV/all.xml.gz] Investiga
+    DISCOVERY.CHANNEL.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL HD
+    DISCOVERY.CHANNEL.be  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL
+    DISCOVERY.CHANNEL.in  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL
+    DISCOVERY.CHANNEL.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY CHANNEL
+    DISCOVERY.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] DISCOVERY HD
+    Discovery(HD).vn  [epg_ripper_ALL_SOURCES1.xml.gz] Discovery(HD)
+    Discovery.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] Discovery (HD)
+lachainedisney.ca
+    DISNEY.CHANNEL.be  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.in  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.CHANNEL.tr  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY CHANNEL
+    DISNEY.at  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+    DISNEY.uy  [epg_ripper_ALL_SOURCES1.xml.gz] DISNEY
+    Disney.Channel.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] Disney Channel HD
+    Disney.Channel.HD.pl  [epg_ripper_PL1.xml.gz] Disney Channel HD
+    Disney.Channel.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] Disney Channel HD
+meteomedia.ca
+metv.us
+movieplex.us
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    MoviePlex.HD.us2  [epg_ripper_US2.xml.gz] MoviePlex HD
+msg.plus.us
+    MSG.Plus.us2  [epg_ripper_US2.xml.gz] MSG Plus
+msnbc.us
+    MSNBC.HD.us2  [epg_ripper_US2.xml.gz] MSNBC HD
+mtv.ca
+    MTV.HD.in  [epg_ripper_IN1.xml.gz] MTV HD
+    MTV.HD.it  [epg_ripper_IT1.xml.gz] MTV HD
+    MTV.HD.jp  [epg_ripper_JP2.xml.gz] MTV HD
+    MTV.HD.uk  [epg_ripper_UK1.xml.gz] MTV HD
+    MTV.at  [epg_ripper_ALL_SOURCES1.xml.gz] MTV
+    MTV.be  [epg_ripper_ALL_SOURCES1.xml.gz] MTV
+    MTV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] MTV
+    MTV.co  [epg_ripper_ALL_SOURCES1.xml.gz] MTV
+mtv.uk
+    MTV.HD.in  [epg_ripper_IN1.xml.gz] MTV HD
+    MTV.HD.it  [epg_ripper_IT1.xml.gz] MTV HD
+    MTV.HD.jp  [epg_ripper_JP2.xml.gz] MTV HD
+    MTV.HD.uk  [epg_ripper_UK1.xml.gz] MTV HD
+    MTV.at  [epg_ripper_ALL_SOURCES1.xml.gz] MTV
+    MTV.be  [epg_ripper_ALL_SOURCES1.xml.gz] MTV
+    MTV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] MTV
+    MTV.co  [epg_ripper_ALL_SOURCES1.xml.gz] MTV
+mtv2.ca
+    mtv2.us  [local:grabbed.xml] MTV2
+my17wphl.us
+natgeo.ca
+    NAT.GEO.co  [epg_ripper_ALL_SOURCES1.xml.gz] NAT GEO
+    NATGEO.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] NATGEO HD
+    Nat.Geo.HD.de  [epg_ripper_DE1.xml.gz] Nat Geo HD
+    Nat.Geo.HD.uk  [epg_ripper_UK1.xml.gz] Nat Geo HD
+natgeowild.us
+    NAT.GEO.WILD.HD.in  [epg_ripper_ALL_SOURCES1.xml.gz] NAT GEO WILD HD
+    NAT.GEO.WILD.de  [epg_ripper_DE1.xml.gz] NAT GEO WILD
+    NAT.GEO.WILD.in  [epg_ripper_ALL_SOURCES1.xml.gz] NAT GEO WILD
+    NAT.GEO.co  [epg_ripper_ALL_SOURCES1.xml.gz] NAT GEO
+    NATGEO.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] NATGEO HD
+    Nat.Geo.HD.de  [epg_ripper_DE1.xml.gz] Nat Geo HD
+    Nat.Geo.HD.uk  [epg_ripper_UK1.xml.gz] Nat Geo HD
+    Nat.Geo.Wild.HD.cy  [epg_ripper_ALL_SOURCES1.xml.gz] Nat Geo Wild HD
+nbc.sports.washington.us
+    NBC.Sports.4K.us2  [epg_ripper_US2.xml.gz] NBC Sports 4K
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+nbc15wpmi.us
+newenglandsportsnetworkplus.us
+    K-Plus.HD.my  [epg_ripper_ALL_SOURCES1.xml.gz] K-Plus HD
+    Network-TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Network-TV
+    New.England.Sports.Network.HD.us2  [epg_ripper_US2.xml.gz] New England Sports Network HD
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+    Sportsnet.4K.ca2  [epg_ripper_CA2.xml.gz] Sportsnet 4K
+nhk-bs8k.jp
+nhk-bsp4k.jp
+nickelodeon.ca
+    NICKELODEON.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] NICKELODEON HD
+    NICKELODEON.be  [epg_ripper_ALL_SOURCES1.xml.gz] NICKELODEON
+    NICKELODEON.gr  [epg_ripper_ALL_SOURCES1.xml.gz] NICKELODEON
+    NICKELODEON.tr  [epg_ripper_ALL_SOURCES1.xml.gz] NICKELODEON
+    Nickelodeon.HD.be  [epg_ripper_ALL_SOURCES1.xml.gz] Nickelodeon HD
+    Nickelodeon.HD.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Nickelodeon HD
+    Nickelodeon.HD.mt  [epg_ripper_ALL_SOURCES1.xml.gz] Nickelodeon HD
+    Nickelodeon.HD.my  [epg_ripper_ALL_SOURCES1.xml.gz] Nickelodeon HD
+ntvcjon.ca
+oprahwinfreynetwork.ca
+    Oprah.Winfrey.Network.HD.us2  [epg_ripper_US2.xml.gz] Oprah Winfrey Network HD
+outermax.us
+peachtree.ca
+    Peachtree.TV.us2  [epg_ripper_US2.xml.gz] Peachtree TV
+prise2.ca
+    Prise.2.HD.ca2  [epg_ripper_CA2.xml.gz] Prise 2 HD
+    Prise.2.ca2  [epg_ripper_CA2.xml.gz] Prise 2
+rdinews.ca
+    I.News.HD.ae  [epg_ripper_ALL_SOURCES1.xml.gz] I News HD
+    I.News.in  [epg_ripper_IN1.xml.gz] I News
+    iNews.HD.id  [epg_ripper_ALL_SOURCES1.xml.gz] iNews HD
+    iNews.id  [epg_ripper_ALL_SOURCES1.xml.gz] iNews
+retroplex.us
+    RETRO.tr  [epg_ripper_ALL_SOURCES1.xml.gz] RETRO
+    RETRO.us2  [epg_ripper_US2.xml.gz] RETRO
+    Retro.au  [epg_ripper_AU1.xml.gz] Retro
+    RetroPlex.HD.us2  [epg_ripper_US2.xml.gz] RetroPlex HD
+rootsportsnorthwest.us
+    ROOT.Sports.Northwest.HD.us2  [epg_ripper_US2.xml.gz] ROOT Sports Northwest HD
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+    ČT.sport.cz  [epg_ripper_ALL_SOURCES1.xml.gz] ČT sport
+secnetwork.us
+    Network-TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Network-TV
+    SEC.Network.HD.us2  [epg_ripper_US2.xml.gz] SEC Network HD
+showtime.us
+showtime2.us
+    Showtime.2.HD.us2  [epg_ripper_US2.xml.gz] Showtime 2 HD
+showtimeextreme.us
+    Extreme.Channel.HD.pl  [epg_ripper_PL1.xml.gz] Extreme Channel HD
+    Extreme.Channel.es  [epg_ripper_ES1.xml.gz] Extreme Channel
+    Extreme.Channel.pl  [epg_ripper_PL1.xml.gz] Extreme Channel
+    Showtime.Extreme.HD.us2  [epg_ripper_US2.xml.gz] Showtime Extreme HD
+    XTREME.TV.pl  [epg_ripper_PL1.xml.gz] XTREME TV
+    Xtreme.TV.cz  [epg_ripper_ALL_SOURCES1.xml.gz] Xtreme TV
+showtimefamilyzone.us
+    Family.HD.al  [epg_ripper_ALL_SOURCES1.xml.gz] Family HD
+    Showtime.Familyzone.HD.us2  [epg_ripper_US2.xml.gz] Showtime Familyzone HD
+showtimewomen.us
+    Showtime.Women.HD.us2  [epg_ripper_US2.xml.gz] Showtime Women HD
+silverscreenclassics.ca
+    Silver.Screen.Classics.ca2  [epg_ripper_CA2.xml.gz] Silver Screen Classics
+sky.sports.arena.gb
+    Arena.au  [epg_ripper_AU1.xml.gz] Arena
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sky.Sport.4K.it  [epg_ripper_IT1.xml.gz] Sky Sport 4K
+    Sky.Sport.UHD.de  [epg_ripper_DE1.xml.gz] Sky Sport UHD
+    Sky.Sport.UHD.lu  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Sport UHD
+    Sky.Sport.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Sport
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+skycomedy.uk
+    Sky.Comedy.HD.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Comedy HD
+    Sky.Comedy.HD.uk  [epg_ripper_UK1.xml.gz] Sky Comedy HD
+    Sky.Comedy.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Comedy
+skydrama.uk
+    Sky.Drama.HD.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Drama HD
+    Sky.Drama.HD.uk  [epg_ripper_UK1.xml.gz] Sky Drama HD
+    Sky.Drama.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Drama
+skygreats.uk
+    Sky.Greats.HD.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Greats HD
+    Sky.Greats.HD.uk  [epg_ripper_UK1.xml.gz] Sky Greats HD
+    Sky.Greats.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Greats
+    Sky.Greats.uk  [epg_ripper_UK1.xml.gz] Sky Greats
+skypremiere.uk
+    Sky.Premiere.HD.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Premiere HD
+    Sky.Premiere.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Premiere
+    Sky.Premiere.uk  [epg_ripper_UK1.xml.gz] Sky Premiere
+skythriller.uk
+    Sky.Thriller.HD.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Thriller HD
+    Sky.Thriller.HD.uk  [epg_ripper_UK1.xml.gz] Sky Thriller HD
+    Sky.Thriller.ie  [epg_ripper_ALL_SOURCES1.xml.gz] Sky Thriller
+smithsonianchannel.us
+    Smithsonian.Channel.ca2  [epg_ripper_CA2.xml.gz] Smithsonian Channel
+    Smithsonian.Channel.kr  [epg_ripper_ALL_SOURCES1.xml.gz] Smithsonian Channel
+sny.sportsnet.new.york.us
+    SNY.SportsNet.New.York.HD.us2  [epg_ripper_US2.xml.gz] SNY SportsNet New York HD
+    SPORTS.TV.HD.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV HD
+    SPORTS.TV.tr  [epg_ripper_ALL_SOURCES1.xml.gz] SPORTS TV
+    Sports.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Sports
+    Sportsnet.4K.ca2  [epg_ripper_CA2.xml.gz] Sportsnet 4K
+starzcinema.us
+    Cinema.HD.mn  [epg_ripper_ALL_SOURCES1.xml.gz] Cinema HD
+    Cinema.TV.ba  [epg_ripper_ALL_SOURCES1.xml.gz] Cinema TV
+    Starz.Cinema.HD.us2  [epg_ripper_US2.xml.gz] Starz Cinema HD
+    Starz.HD.us2  [epg_ripper_US2.xml.gz] Starz HD
+starzencorewesterns.us
+    5e8df4bc16e34700077e77d3  [PlutoTV/all.xml.gz] Western TV
+    Starz.Encore.HD.us2  [epg_ripper_US2.xml.gz] Starz Encore HD
+    Starz.Encore.Westerns.SD.us2  [epg_ripper_US2.xml.gz] Starz Encore Westerns SD
+    Starz.HD.us2  [epg_ripper_US2.xml.gz] Starz HD
+starzinblack.us
+    Starz.HD.us2  [epg_ripper_US2.xml.gz] Starz HD
+    Starz.in.Black.HD.us2  [epg_ripper_US2.xml.gz] Starz in Black HD
+starzwest.us
+    Starz.HD.us2  [epg_ripper_US2.xml.gz] Starz HD
+telequebec.ca
+tlc.ca
+    TLC.(HD).ro  [epg_ripper_ALL_SOURCES1.xml.gz] TLC (HD)
+    TLC.(HD).sg  [epg_ripper_SG1.xml.gz] TLC (HD)
+    TLC.HD..gr  [epg_ripper_ALL_SOURCES1.xml.gz] TLC HD 
+    TLC.HD.ie  [epg_ripper_ALL_SOURCES1.xml.gz] TLC HD
+    TLC.HD.in  [epg_ripper_IN1.xml.gz] TLC HD
+    TLC.HD.my  [epg_ripper_ALL_SOURCES1.xml.gz] TLC HD
+    TLC.HD.pl  [epg_ripper_PL1.xml.gz] TLC HD
+    TLC.HD.sk  [epg_ripper_ALL_SOURCES1.xml.gz] TLC HD
+tlc.us
+    TLC.HD.(US).us2  [epg_ripper_US2.xml.gz] TLC HD (US)
+tnt.us
+tntpacific.us
+    TNT.HD.(Pacific).us2  [epg_ripper_US2.xml.gz] TNT HD (Pacific)
+travel.us
+    IN400053KM  [SamsungTVPlus/all.xml.gz] HD Travel
+    Travel.Channel.HD.hu  [epg_ripper_ALL_SOURCES1.xml.gz] Travel Channel HD
+    Travel.Channel.HD.pl  [epg_ripper_PL1.xml.gz] Travel Channel HD
+    Travel.Channel.HD.pt  [epg_ripper_ALL_SOURCES1.xml.gz] Travel Channel HD
+    Travel.Channel.HD.rs  [epg_ripper_ALL_SOURCES1.xml.gz] Travel Channel HD
+    Travel.Channel.HD.sk  [epg_ripper_ALL_SOURCES1.xml.gz] Travel Channel HD
+    Travel.Channel.bg  [epg_ripper_ALL_SOURCES1.xml.gz] Travel Channel
+    Travel.Channel.cz  [epg_ripper_ALL_SOURCES1.xml.gz] Travel Channel
+travelescape.ca
+    5e20b730f2f8d5003d739db7-64e437ba7ef2bf9f66b42615  [Plex/all.xml.gz] Travel Escapes
+    64305451fc3be5947773c339-64e437ba7ef2bf9f66b42615  [Plex/all.xml.gz] Travel Escapes
+    647f8d22a2fc3fadb4721685-64e437ba7ef2bf9f66b42615  [Plex/all.xml.gz] Travel Escapes
+    697140a85d851f5e69414688-64e437ba7ef2bf9f66b42615  [Plex/all.xml.gz] Travel Escapes
+    6a1610bebdf296985fd95603-64e437ba7ef2bf9f66b42615  [Plex/all.xml.gz] Travel Escapes
+    IN400053KM  [SamsungTVPlus/all.xml.gz] HD Travel
+    Travel.Channel.HD.hu  [epg_ripper_ALL_SOURCES1.xml.gz] Travel Channel HD
+    Travel.Channel.HD.pl  [epg_ripper_PL1.xml.gz] Travel Channel HD
+trutv.us
+    truTV.HD.us2  [epg_ripper_US2.xml.gz] truTV HD
+turnerclassicmovies.us
+    561c5b0dada51f8004c4d855  [PlutoTV/all.xml.gz] Classic Movies Channel
+    Movie.Dummy.us  [epg_ripper_ALL_SOURCES1.xml.gz] Movie
+    Movies!.us2  [epg_ripper_US2.xml.gz] Movies!
+    Turner.Classic.Movies.HD.us2  [epg_ripper_US2.xml.gz] Turner Classic Movies HD
+tvasports.ca
+    TVA.Sports.HD.ca2  [epg_ripper_CA2.xml.gz] TVA Sports HD
+tvo.ca
+    TVO.HD.us_locals1  [epg_ripper_US_LOCALS1.xml.gz] TVO HD
+    TVO.ca2  [epg_ripper_CA2.xml.gz] TVO
+    TVO.ch  [epg_ripper_ALL_SOURCES1.xml.gz] TVO
+univision.us
+    Channel.Vision.in  [epg_ripper_IN1.xml.gz] Channel Vision
+    UNIVISION.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] UNIVISION HD
+    Vision.TV.HD.ca2  [epg_ripper_CA2.xml.gz] Vision TV HD
+    Vision.TV.ca2  [epg_ripper_CA2.xml.gz] Vision TV
+univision23wltv.us
+    Channel.Vision.in  [epg_ripper_IN1.xml.gz] Channel Vision
+    UNIVISION.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] UNIVISION HD
+    Vision.TV.HD.ca2  [epg_ripper_CA2.xml.gz] Vision TV HD
+    Vision.TV.ca2  [epg_ripper_CA2.xml.gz] Vision TV
+univisiondeportes.us
+    Channel.Vision.in  [epg_ripper_IN1.xml.gz] Channel Vision
+    UNIVISION.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] UNIVISION HD
+    Vision.TV.HD.ca2  [epg_ripper_CA2.xml.gz] Vision TV HD
+    Vision.TV.ca2  [epg_ripper_CA2.xml.gz] Vision TV
+univisiontlnovelas.us
+    Channel.Vision.in  [epg_ripper_IN1.xml.gz] Channel Vision
+    NOVELAS.fr  [epg_ripper_FR1.xml.gz] NOVELAS
+    Novela.tv.HD.pl  [epg_ripper_PL1.xml.gz] Novela tv HD
+    Novela.tv.cz  [epg_ripper_ALL_SOURCES1.xml.gz] Novela tv
+    Novelas.al  [epg_ripper_ALL_SOURCES1.xml.gz] Novelas
+    Novelas.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Novelas
+    TLNOVELAS.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] TLNOVELAS HD
+    Tlnovelas.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Tlnovelas
+usanetwork.us
+    Network-TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Network-TV
+    USA.NETWORK.HD.uy  [epg_ripper_ALL_SOURCES1.xml.gz] USA NETWORK HD
+    USA.Network.HD.ca2  [epg_ripper_CA2.xml.gz] USA Network HD
+    USA.Network.HD.us2  [epg_ripper_US2.xml.gz] USA Network HD
+    USA.Network.ca2  [epg_ripper_CA2.xml.gz] USA Network
+vh1.us
+vice.us
+vsin.us
+wfn.world.fishing.network.ca
+    Network-TV.ch  [epg_ripper_ALL_SOURCES1.xml.gz] Network-TV
+    WORLD.Channel.us2  [epg_ripper_US2.xml.gz] WORLD Channel
+    World.Fishing.Network.ae  [epg_ripper_ALL_SOURCES1.xml.gz] World Fishing Network
+    Βουλή.TV.World.gr  [epg_ripper_ALL_SOURCES1.xml.gz] Βουλή TV World
+wgn9chicago.us
+wnetwork.ca
+    W.Network.HD.ca2  [epg_ripper_CA2.xml.gz] W Network HD
+    W.Network.ca2  [epg_ripper_CA2.xml.gz] W Network
+wwe.us
+ytv.ca
+    YTV.HD.ca2  [epg_ripper_CA2.xml.gz] YTV HD
+    YTV.ca2  [epg_ripper_CA2.xml.gz] YTV

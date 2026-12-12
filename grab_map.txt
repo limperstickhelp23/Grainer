@@ -1,0 +1,94 @@
+G0.grainer	5.ca	tvpassport.com	PBS
+G1.grainer	5starmax.us	tvguide.com	5StarMax
+G2.grainer	CA-NBA TV	tvpassport.com	NBA TV Canada TV HD
+G3.grainer	Eurosport.1.fr	mytelly.co.uk	Eurosport 1 HD
+G4.grainer	Eurosport.2.fr	mytelly.co.uk	Eurosport 2 HD
+G5.grainer	IT TgCom24 (D)	tvpassport.com	TGCOM24
+G6.grainer	PA | Jeannette | CW (WPCW)	tvtv.us	The CW (WPCW-DT1) Pittsburgh, PA
+G6.grainer	cw19wpcw.us	tvtv.us	The CW (WPCW-DT1) Pittsburgh, PA
+G7.grainer	StingrayNow4k.ca	tvpassport.com	Stingray Now 4K HD
+G8.grainer	US MASN (A)	tvtv.us	MASN
+G9.grainer	US MASN2	tvtv.us	MASN2
+G10.grainer	USA: ABC	tvtv.us	ABC East
+G11.grainer	WA | Seattle | NBC (KING)	tvpassport.com	NBC (KWES)
+G12.grainer	aande.us	tvguide.com	A&E
+G13.grainer	abcspark.ca	tvpassport.com	ABC Spark HD
+G14.grainer	actionmaxpacific.us	tvtv.us	ActionMax East
+G15.grainer	aptn.ca	tvpassport.com	APTN HD
+G16.grainer	bbc1scotland.uk	mytelly.co.uk	BBC One Scotland HD
+G17.grainer	bether.us	tvtv.us	BET East
+G18.grainer	canalvie.ca	tvpassport.com	Canal Vie HD
+G19.grainer	cartoonnetwork.ca	tvtv.us	Cartoon Network Canada
+G20.grainer	cbcmontreal.ca	tvtv.us	CBC Montreal
+G21.grainer	cbcwindsor.ca	tvtv.us	CBC Windsor
+G22.grainer	cbs46wgcl.us	tvpassport.com	CBS (WGCL) Atlanta, GA HD
+G23.grainer	chch.ca	tvpassport.com	CHCH Hamilton, ON
+G24.grainer	cinemax.us	tvtv.us	Cinemax East
+G25.grainer	cmt.ca	tvpassport.com	CMT Canada
+G26.grainer	comedycentral.us	tvtv.us	Comedy Central East
+G27.grainer	decadeswvah.us	tvtv.us	Decades
+G28.grainer	discoverychannel.us	tvtv.us	Disney Channel East
+G29.grainer	discoveryscience.ca	tvpassport.com	Discovery Science UK
+G29.grainer	discoveryscience.us	tvpassport.com	Discovery Science UK
+G30.grainer	espnnews.us	tvpassport.com	ESPN News HD
+G31.grainer	familyjr.ca	tvpassport.com	Family Jr. HD
+G32.grainer	foxsports1.us	tvpassport.com	Fox Sports 1 HD
+G33.grainer	foxsports2.us	tvpassport.com	Fox Sports 2 HD
+G34.grainer	freeform.us	tvtv.us	Freeform East
+G35.grainer	fx.us	tvtv.us	FX East
+G36.grainer	fxx.ca	tvpassport.com	FXX Canada
+G37.grainer	fxx.us	tvtv.us	FXX East
+G38.grainer	fyi.us	tvguide.com	FYI
+G39.grainer	hallmarkmoviesmysteries.us	tvtv.us	Hallmark Movies & Mysteries East
+G40.grainer	hbo.ca	tvpassport.com	HBO1 HD
+G41.grainer	hbo2.us	tvguide.com	HBO 2
+G42.grainer	hbocomedy.us	tvpassport.com	HBO Comedy HD - East
+G43.grainer	hbofamily.us	tvtv.us	HBO Family East
+G44.grainer	hbosignature.us	tvtv.us	HBO Signature East
+G45.grainer	hbozone.us	tvpassport.com	HBO Zone HD - East
+G46.grainer	hgtv.us	tvtv.us	HGTV East
+G47.grainer	investigationdiscovery.uk	mytelly.co.uk	Investigation Discovery
+G48.grainer	lecanalnouvelles.ca	tvpassport.com	LCN HD
+G49.grainer	lifetimetv.ca	tvpassport.com	Lifetime TV - Canada HD
+G50.grainer	moremax.us	tvguide.com	MoreMax
+G51.grainer	movieplex.us	tvtv.us	MoviePlex East
+G52.grainer	msg.plus.us	tvtv.us	MSG
+G53.grainer	mtv.us	tvguide.com	MTV
+G54.grainer	mtv2.us	tvguide.com	MTV2
+G55.grainer	natgeowild.ca	tvpassport.com	National Geographic Wild Canada HD
+G56.grainer	nbc.sports.washington.us	tvtv.us	NBC Sports Washington
+G57.grainer	nbcsportschicago.us	tvpassport.com	NBC Sports Chicago HD
+G58.grainer	newenglandsportsnetworkplus.us	tvtv.us	NESN
+G59.grainer	nflnetworkcanada.ca	tvpassport.com	NFL Network HD
+G60.grainer	oprahwinfreynetwork.us	tvguide.com	OWN
+G61.grainer	oxygen.us	tvguide.com	Oxygen
+G62.grainer	rds.ca	tvpassport.com	RDS (Réseau des sports)
+G63.grainer	rdsinfo.ca	tvpassport.com	RDS Info HD
+G64.grainer	retroplex.us	tvtv.us	RetroPlex East
+G65.grainer	rte.1.gb	mytelly.co.uk	RTE News
+G66.grainer	showcase.ca	tvpassport.com	Showcase Canada
+G67.grainer	showtime.us	tvtv.us	Showtime East
+G68.grainer	showtime2.us	tvtv.us	Showtime 2 East
+G69.grainer	showtimeextreme.us	tvtv.us	Showtime Extreme East
+G70.grainer	showtimefamilyzone.us	tvtv.us	Showtime Family Zone East
+G71.grainer	showtimewomen.us	tvtv.us	Showtime Women East
+G72.grainer	skyaction.uk	mytelly.co.uk	Sky Cinema Action HD
+G73.grainer	skyfamily.uk	mytelly.co.uk	Sky Cinema Family HD
+G74.grainer	skyscifihorror.uk	mytelly.co.uk	Sky Cinema Sci-fi/Horror HD
+G75.grainer	skysportsaction.uk	mytelly.co.uk	Sky Sports NFL HD
+G76.grainer	sony.us	tvpassport.com	Sony Movies HD
+G77.grainer	starzcinema.us	tvtv.us	Starz Cinema East
+G78.grainer	starzencorewesterns.us	tvtv.us	Starz Encore Westerns East
+G79.grainer	starzinblack.us	tvtv.us	Starz In Black East
+G80.grainer	starzwest.us	tvtv.us	Starz West
+G81.grainer	superecran.ca	tvpassport.com	Super Ecran HD 1
+G82.grainer	telequebec.ca	tvtv.us	Télé-Québec
+G83.grainer	theweathernetwork.ca	tvpassport.com	Weather Network (Toronto) HD
+G84.grainer	tlc.us	tvtv.us	TLC East
+G85.grainer	tnt.us	tvtv.us	TNT East
+G86.grainer	tntpacific.us	tvtv.us	TNT West
+G87.grainer	trutv.us	tvtv.us	TruTV East
+G88.grainer	tva.ca	tvpassport.com	TVA (CFTM) Montreal HD
+G89.grainer	vh1.us	tvtv.us	VH1 East
+G90.grainer	vice.us	tvtv.us	Vice
+G91.grainer	vsin.us	tvtv.us	VSiN

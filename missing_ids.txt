@@ -1,0 +1,648 @@
+10	CCTV9 CN
+11	CCTV10 CN
+14	CCTV13 CN
+17	CCTV16 CN
+24/7 21 JUMP STREET	24/7 21 JUMP STREET
+24/7 24 HOURS IN POLICE CUSTODY	24/7 24 HOURS IN POLICE CUSTODY
+24/7 3RD ROCK FROM THE SUN	24/7 3RD ROCK FROM THE SUN
+24/7 60 DAYS IN	24/7 60 DAYS IN
+24/7 A DIFFERENT WORLD	24/7 A DIFFERENT WORLD
+24/7 A HAUNTING	24/7 A HAUNTING
+24/7 A NIGHTMARE ON ELM STREET	24/7 A NIGHTMARE ON ELM STREET
+24/7 ACCORDING TO JIM	24/7 ACCORDING TO JIM
+24/7 ACTION MOVIES	24/7 ACTION MOVIES
+24/7 ADAM SANDLER	24/7 ADAM SANDLER
+24/7 ADVENTURE TIME	24/7 ADVENTURE TIME
+24/7 AL PACINO	24/7 AL PACINO
+24/7 ALF	24/7 ALF
+24/7 ALICE	24/7 ALICE
+24/7 AMERICAN CHOPPER	24/7 AMERICAN CHOPPER
+24/7 AMERICAN DAD	24/7 AMERICAN DAD
+24/7 AMERICAN PICKERS	24/7 AMERICAN PICKERS
+24/7 ANCIENT ALIENS	24/7 ANCIENT ALIENS
+24/7 ARCHER	24/7 ARCHER
+24/7 ARE YOU AFRAID OF THE DARK	24/7 ARE YOU AFRAID OF THE DARK
+24/7 ARNOLD SCHWARZENEGGER	24/7 ARNOLD SCHWARZENEGGER
+24/7 ARRESTED DEVELOPMENT	24/7 ARRESTED DEVELOPMENT
+24/7 AVATAR	24/7 AVATAR
+24/7 BACK TO THE FUTURE	24/7 BACK TO THE FUTURE
+24/7 BAR RESCUE	24/7 BAR RESCUE
+24/7 BARNEY	24/7 BARNEY
+24/7 BARNEY MILLER	24/7 BARNEY MILLER
+24/7 BATMAN 1966	24/7 BATMAN 1966
+24/7 BATMAN BRAVE AND THE BOLD	24/7 BATMAN BRAVE AND THE BOLD
+24/7 BATMAN MOVIES	24/7 BATMAN MOVIES
+24/7 BATMAN THE ANIMATED SERIES	24/7 BATMAN THE ANIMATED SERIES
+24/7 BAYWATCH	24/7 BAYWATCH
+24/7 BEAVIS AND BUTTHEAD	24/7 BEAVIS AND BUTTHEAD
+24/7 BEN 10	24/7 BEN 10
+24/7 BEWITCHED	24/7 BEWITCHED
+24/7 BILLY THE EXTERMINATOR	24/7 BILLY THE EXTERMINATOR
+24/7 BLADE MOVIES	24/7 BLADE MOVIES
+24/7 BLAZE AND THE MONSTER MACHINES	24/7 BLAZE AND THE MONSTER MACHINES
+24/7 BLUE BLOODS	24/7 BLUE BLOODS
+24/7 BLUE'S CLUES	24/7 BLUE'S CLUES
+24/7 BLUEY	24/7 BLUEY
+24/7 BOBS BURGERS	24/7 BOBS BURGERS
+24/7 BOXING MOVIES	24/7 BOXING MOVIES
+24/7 BOY MEETS WORLD	24/7 BOY MEETS WORLD
+24/7 BRADY BUNCH	24/7 BRADY BUNCH
+24/7 BREAKING BAD	24/7 BREAKING BAD
+24/7 BROOKLYN NINE-NINE	24/7 BROOKLYN NINE-NINE
+24/7 BRUCE LEE MOVIES	24/7 BRUCE LEE MOVIES
+24/7 BUFFY THE VAMPIRE SLAYER	24/7 BUFFY THE VAMPIRE SLAYER
+24/7 BURN NOTICE	24/7 BURN NOTICE
+24/7 CAPTAIN PLANET AND THE PLANETEERS	24/7 CAPTAIN PLANET AND THE PLANETEERS
+24/7 CHAPPELLE'S SHOW	24/7 CHAPPELLE'S SHOW
+24/7 CHARMED	24/7 CHARMED
+24/7 CHEERS	24/7 CHEERS
+24/7 CHICAGO MED	24/7 CHICAGO MED
+24/7 CLINT EASTWOOD	24/7 CLINT EASTWOOD
+24/7 COLUMBO	24/7 COLUMBO
+24/7 CRIME MOVIES	24/7 CRIME MOVIES
+24/7 CRIMINAL MINDS	24/7 CRIMINAL MINDS
+24/7 CURB YOUR ENTHUSIASM	24/7 CURB YOUR ENTHUSIASM
+24/7 DA ALI G SHOW	24/7 DA ALI G SHOW
+24/7 DALLAS	24/7 DALLAS
+24/7 DEADLIEST CATCH	24/7 DEADLIEST CATCH
+24/7 DEGRASSI JUNIOR HIGH	24/7 DEGRASSI JUNIOR HIGH
+24/7 DICK VAN DYKE SHOW	24/7 DICK VAN DYKE SHOW
+24/7 DIE HARD	24/7 DIE HARD
+24/7 DIFF'RENT STROKES	24/7 DIFF'RENT STROKES
+24/7 DINERS, DRIVE-INS AND DIVES	24/7 DINERS, DRIVE-INS AND DIVES
+24/7 DINOSAURS	24/7 DINOSAURS
+24/7 DISNEY Movies	24/7 DISNEY Movies
+24/7 DISNEY SONGS	24/7 DISNEY SONGS
+24/7 DISNEY Songs	24/7 DISNEY Songs
+24/7 DOG THE BOUNTY HUNTER	24/7 DOG THE BOUNTY HUNTER
+24/7 DORA THE EXPLORER	24/7 DORA THE EXPLORER
+24/7 DRAGON BALL Z	24/7 DRAGON BALL Z
+24/7 DREAMWORKS ANIMATION	24/7 DREAMWORKS ANIMATION
+24/7 DRUG WARS	24/7 DRUG WARS
+24/7 DUCK TALES	24/7 DUCK TALES
+24/7 ELENA OF AVALOR	24/7 ELENA OF AVALOR
+24/7 EVERYBODY HATES CHRIS	24/7 EVERYBODY HATES CHRIS
+24/7 EXPEDITION UNKNOWN	24/7 EXPEDITION UNKNOWN
+24/7 FAMILY MOVIES	24/7 FAMILY MOVIES
+24/7 FAST AND FURIOUS	24/7 FAST AND FURIOUS
+24/7 FIFTY SHADES	24/7 FIFTY SHADES
+24/7 FRAGGLE ROCK	24/7 FRAGGLE ROCK
+24/7 FRIDAY THE 13TH	24/7 FRIDAY THE 13TH
+24/7 GAME OF THRONES	24/7 GAME OF THRONES
+24/7 GREASE	24/7 GREASE
+24/7 HARRY POTTER	24/7 HARRY POTTER
+24/7 HENRY DANGER	24/7 HENRY DANGER
+24/7 HORROR MOVIES	24/7 HORROR MOVIES
+24/7 INDIANA JONES	24/7 INDIANA JONES
+24/7 JACKIE CHAN MOVIES	24/7 JACKIE CHAN MOVIES
+24/7 JAMES BOND	24/7 JAMES BOND
+24/7 JASON BOURNE	24/7 JASON BOURNE
+24/7 JCVD MOVIES	24/7 JCVD MOVIES
+24/7 JET LI MOVIES	24/7 JET LI MOVIES
+24/7 JIM CARREY	24/7 JIM CARREY
+24/7 JOHNY TEST	24/7 JOHNY TEST
+24/7 JURASSIC PARK	24/7 JURASSIC PARK
+24/7 KUNG FU PANDA	24/7 KUNG FU PANDA
+24/7 LEGO STAR WARS	24/7 LEGO STAR WARS
+24/7 LETHAL WEAPON	24/7 LETHAL WEAPON
+24/7 LITTLE EINSTEINS	24/7 LITTLE EINSTEINS
+24/7 LOONEY TUNES	24/7 LOONEY TUNES
+24/7 LORD OF THE RINGS	24/7 LORD OF THE RINGS
+24/7 MAGNUM PI	24/7 MAGNUM PI
+24/7 MARVEL AVENGERS ASSEMBLE	24/7 MARVEL AVENGERS ASSEMBLE
+24/7 MATRIX	24/7 MATRIX
+24/7 MCMILLAN AND WIFE	24/7 MCMILLAN AND WIFE
+24/7 MEN IN BLACK	24/7 MEN IN BLACK
+24/7 MICKEY MOUSE CLUBHOUSE	24/7 MICKEY MOUSE CLUBHOUSE
+24/7 MORTAL KOMBAT	24/7 MORTAL KOMBAT
+24/7 MR BEAN ANIMATED	24/7 MR BEAN ANIMATED
+24/7 MUPPET BABIES SHOW	24/7 MUPPET BABIES SHOW
+24/7 MY LITTLE PONY	24/7 MY LITTLE PONY
+24/7 PARTS UNKNOWN	24/7 PARTS UNKNOWN
+24/7 PAW PATROL	24/7 PAW PATROL
+24/7 PEPPA PIG	24/7 PEPPA PIG
+24/7 PINKY AND THE BRAIN	24/7 PINKY AND THE BRAIN
+24/7 PIRATES OF THE CARIBBEAN	24/7 PIRATES OF THE CARIBBEAN
+24/7 PJ MASKS	24/7 PJ MASKS
+24/7 PLANET OF THE APES	24/7 PLANET OF THE APES
+24/7 POKEMON	24/7 POKEMON
+24/7 POLICE ACADEMY	24/7 POLICE ACADEMY
+24/7 POPEYE	24/7 POPEYE
+24/7 POWER RANGERS	24/7 POWER RANGERS
+24/7 PREDATOR/ALIEN MOVIES	24/7 PREDATOR/ALIEN MOVIES
+24/7 PUPPY DOG PALS	24/7 PUPPY DOG PALS
+24/7 QUENTIN TARANTINO MOVIES	24/7 QUENTIN TARANTINO MOVIES
+24/7 RAMBO	24/7 RAMBO
+24/7 ROB ZOMBIE MOVIES	24/7 ROB ZOMBIE MOVIES
+24/7 ROBOT CHICKEN	24/7 ROBOT CHICKEN
+24/7 ROCKY	24/7 ROCKY
+24/7 ROMANCE MOVIES	24/7 ROMANCE MOVIES
+24/7 RUGRATS	24/7 RUGRATS
+24/7 RUSH HOUR	24/7 RUSH HOUR
+24/7 SABRINA THE TEENAGE WITCH	24/7 SABRINA THE TEENAGE WITCH
+24/7 SCI-FI MOVIES	24/7 SCI-FI MOVIES
+24/7 SCIFI MOVIES	24/7 SCIFI MOVIES
+24/7 SCOOBY-DOO	24/7 SCOOBY-DOO
+24/7 SCOOBY-DOO CLASSIC	24/7 SCOOBY-DOO CLASSIC
+24/7 SIMPSONS TREEHOUSE OF HORROR	24/7 SIMPSONS TREEHOUSE OF HORROR
+24/7 SPIDERMAN	24/7 SPIDERMAN
+24/7 SPONGEBOB SQUARE PANTS	24/7 SPONGEBOB SQUARE PANTS
+24/7 SPONGEBOB SQUAREPANTS	24/7 SPONGEBOB SQUAREPANTS
+24/7 SPORTS MOVIES	24/7 SPORTS MOVIES
+24/7 STAR WARS THE CLONE WARS	24/7 STAR WARS THE CLONE WARS
+24/7 STEVEN SEAGAL	24/7 STEVEN SEAGAL
+24/7 SUPER WINGS	24/7 SUPER WINGS
+24/7 SUPERHERO MOVIES	24/7 SUPERHERO MOVIES
+24/7 TEEN TITANS GO!	24/7 TEEN TITANS GO!
+24/7 TEXAS CHAINSAW MOVIES	24/7 TEXAS CHAINSAW MOVIES
+24/7 THE ALFRED HITCHCOCK HOUR	24/7 THE ALFRED HITCHCOCK HOUR
+24/7 THE AVENGERS	24/7 THE AVENGERS
+24/7 THE BATMAN	24/7 THE BATMAN
+24/7 THE FLINTSTONES	24/7 THE FLINTSTONES
+24/7 THE GARFIELD SHOW	24/7 THE GARFIELD SHOW
+24/7 THE HANGOVER	24/7 THE HANGOVER
+24/7 THE PINK PANTHER	24/7 THE PINK PANTHER
+24/7 THE PJS	24/7 THE PJS
+24/7 THE SMURFS	24/7 THE SMURFS
+24/7 THOMAS AND FRIENDS	24/7 THOMAS AND FRIENDS
+24/7 THRILLER MOVIES	24/7 THRILLER MOVIES
+24/7 TMNT	24/7 TMNT
+24/7 TOM AND JERRY	24/7 TOM AND JERRY
+24/7 TOY STORY	24/7 TOY STORY
+24/7 TRANSFORMERS	24/7 TRANSFORMERS
+24/7 TRANSFORMERS CARTOONS	24/7 TRANSFORMERS CARTOONS
+24/7 TRANSPORTER	24/7 TRANSPORTER
+24/7 TWILIGHT	24/7 TWILIGHT
+24/7 UFC	24/7 UFC
+24/7 VAMPIRE MOVIES	24/7 VAMPIRE MOVIES
+24/7 WAR MOVIES	24/7 WAR MOVIES
+24/7 WILL FERRELL MOVIES	24/7 WILL FERRELL MOVIES
+24/7 X-MEN	24/7 X-MEN
+24/7 X-MEN CARTOONS	24/7 X-MEN CARTOONS
+247 All 80s Hits Channel**	247 All 80s Hits Channel**
+247 Benny Hill**	247 Benny Hill**
+247 Beverley Hills Cop Movies**	247 Beverley Hills Cop Movies**
+247 Big Bang Theory**	247 Big Bang Theory**
+247 Chips**	247 Chips**
+247 Christmas Fireplace 1**	247 Christmas Fireplace 1**
+247 Christmas Music and Choir**	247 Christmas Music and Choir**
+247 Clocking Off**	247 Clocking Off**
+247 Dad's Army**	247 Dad's Army**
+247 Dallas**	247 Dallas**
+247 Dark Angel**	247 Dark Angel**
+247 Dexter New Blood**	247 Dexter New Blood**
+247 Doc Martin**	247 Doc Martin**
+247 Elvis The Collection**	247 Elvis The Collection**
+247 Fishing**	247 Fishing**
+247 Floyd**	247 Floyd**
+247 Harry Potter Movies**	247 Harry Potter Movies**
+247 Married With Children**	247 Married With Children**
+247 Roy Chubby Brown**	247 Roy Chubby Brown**
+247 Scary Movie**	247 Scary Movie**
+247 Some Mothers Do Av Em**	247 Some Mothers Do Av Em**
+247 Taxi**	247 Taxi**
+247 Terry and June**	247 Terry and June**
+247 The A Team**	247 The A Team**
+247 The Brittas Empire**	247 The Brittas Empire**
+247 The Darling Buds of May**	247 The Darling Buds of May**
+247 The First 48**	247 The First 48**
+247 The Good Life**	247 The Good Life**
+247 The Good Wife**	247 The Good Wife**
+247 The Honeymooners**	247 The Honeymooners**
+247 The Man From U.N.C.L.E**	247 The Man From U.N.C.L.E**
+247 The New Avengers**	247 The New Avengers**
+247 The Pacific**	247 The Pacific**
+247 Two and a Half Men**	247 Two and a Half Men**
+24taas.ca	CA-FR | MOI ET CIE
+3abn.latino.houston.tx.us	PT Eleven Sports 1 FHD
+6	CCTV5 CN
+7	CCTV5+ CN
+99991399	CINELIFE
+AU 10 Shake Adelaide (D)	AU 10 Shake Adelaide (D)
+AU 10 Shake Brisbane (D)	AU 10 Shake Brisbane (D)
+AU 10 Shake Canberra (D)	AU 10 Shake Canberra (D)
+AU 10 Shake Darwin (D)	AU 10 Shake Darwin (D)
+AU 10 Shake Hobart (D)	AU 10 Shake Hobart (D)
+AU 10 Shake Melbourne (D)	AU 10 Shake Melbourne (D)
+AU 10 Shake Perth (D)	AU 10 Shake Perth (D)
+AU 10 Shake Sydney (D)	AU 10 Shake Sydney (D)
+CA (Carib) FEVA (E)	CA (Carib) FEVA (E)
+CA (Carib) WIN TV (E)	CA (Carib) WIN TV (E)
+CA (ZH) NTD (E)	CA (ZH) NTD (E)
+CA CTV Halifax Nova Scotia HD (D)	CA CTV Halifax Nova Scotia HD (D)
+CA City News Toronto ON	CA City News Toronto ON
+CA Global Peterborough News (E)	CA Global Peterborough News (E)
+CA: BBC World News	CA: BBC World News
+CAR: ESPN 2 CARIBBEAN	CAR: ESPN 2 CARIBBEAN
+CAR: SPORTSMAX 2	CAR: SPORTSMAX 2
+CAR: TV Caribbean	CAR: TV Caribbean
+CBN-TV BVI	CBN-TV BVI
+Carib (AMP) AFRCA	Carib (AMP) AFRCA
+Carib (AMP) Rush Sports 2	Carib (AMP) Rush Sports 2
+Carib (AMP) Rush Sports 3	Carib (AMP) Rush Sports 3
+Carib (TO) Trinidad and Tobago Television (TTT)	Carib (TO) Trinidad and Tobago Television (TTT)
+Carib Africa_Channel	Carib Africa_Channel
+Carib CBC	Carib CBC
+Carib CVM TV (D)	Carib CVM TV (D)
+Carib ESPN	Carib ESPN
+Carib ESPN2	Carib ESPN2
+Carib Flow Sports (D)	Carib Flow Sports (D)
+Carib JNN	Carib JNN
+Carib Justice_Central	Carib Justice_Central
+Carib PBS	Carib PBS
+Carib SPORT MAX1 (P)	Carib SPORT MAX1 (P)
+Carib SPORT MAX2 (P)	Carib SPORT MAX2 (P)
+Carib TVJ	Carib TVJ
+Carib TVJ_Sports	Carib TVJ_Sports
+CityNews24/7Toronto.ca	CityNews Toronto CA
+CityNews24/7Vancouver.ca	CityNews Vancouver CA
+DAZN 01 (Not 24/7)	DAZN 01 (Not 24/7)
+DAZN 02 (Not 24/7)	DAZN 02 (Not 24/7)
+DAZN 03 (Not 24/7)	DAZN 03 (Not 24/7)
+DAZN 04 (Not 24/7)	DAZN 04 (Not 24/7)
+DAZN 05 (Not 24/7)	DAZN 05 (Not 24/7)
+DAZN 06 (Not 24/7)	DAZN 06 (Not 24/7)
+DAZN 07 (Not 24/7)	DAZN 07 (Not 24/7)
+DAZN 08 (Not 24/7)	DAZN 08 (Not 24/7)
+DAZN 09 (Not 24/7)	DAZN 09 (Not 24/7)
+DAZN 1 CA	DAZN 1 CA
+DAZN 10 (Not 24/7)	DAZN 10 (Not 24/7)
+Eurosport.1.fr	Eurosport 1 FR
+Eurosport.2.fr	Eurosport 2 FR
+FAME RADIO	FAME RADIO
+FOX One 01 (Not 24/7)	FOX One 01 (Not 24/7)
+FOX One 02 (Not 24/7)	FOX One 02 (Not 24/7)
+FOX One 03 (Not 24/7)	FOX One 03 (Not 24/7)
+FOX One 04 (Not 24/7)	FOX One 04 (Not 24/7)
+FOX One 05 (Not 24/7)	FOX One 05 (Not 24/7)
+FOX One 06 (Not 24/7)	FOX One 06 (Not 24/7)
+FOX One 07 (Not 24/7)	FOX One 07 (Not 24/7)
+FOX One 08 (Not 24/7)	FOX One 08 (Not 24/7)
+FOX One 09 (Not 24/7)	FOX One 09 (Not 24/7)
+FOX One 10 (Not 24/7)	FOX One 10 (Not 24/7)
+FloRacing 24/7 (FloRacing 247)	FloRacing 24/7 (FloRacing 247)
+GR Attica (D)	GR Attica (D)
+GR Crete TV (D)	GR Crete TV (D)
+GR Ekai (D)	GR Ekai (D)
+GR Kontra (D)	GR Kontra (D)
+GR MAD (P)	GR MAD (P)
+GR Mad (D)	GR Mad (D)
+GR Nea TV (D)	GR Nea TV (D)
+GR RIK (CY) (P)	GR RIK (CY) (P)
+GR RIK Sat (D)	GR RIK Sat (D)
+GR TV Creta (D)	GR TV Creta (D)
+IT 20 Mediaset	IT 20 Mediaset
+IT Camera dei Deputati (D)	IT Camera dei Deputati (D)
+IT Euronews Italian	IT Euronews Italian
+IT Frisbee (D)	IT Frisbee (D)
+IT K2	IT K2
+IT M2o TV	IT M2o TV
+IT MS Motor TV	IT MS Motor TV
+IT Mediaset Italia Due (D)	IT Mediaset Italia Due (D)
+IT RSI La1	IT RSI La1
+IT RSI La2	IT RSI La2
+IT Rai Scuola (D)	IT Rai Scuola (D)
+IT Super Six	IT Super Six
+IT TG Norba 24 (D)	IT TG Norba 24 (D)
+IT TV8 (D)	IT TV8 (D)
+Infowars	Infowars
+LOC | CA | SACRAMENTO-STOCKTON-MODESTO | CBS	LOC | CA | SACRAMENTO-STOCKTON-MODESTO | CBS
+MAX 01 (Not 24/7)	MAX 01 (Not 24/7)
+MAX 02 (Not 24/7)	MAX 02 (Not 24/7)
+MAX 03 (Not 24/7)	MAX 03 (Not 24/7)
+MAX 04 (Not 24/7)	MAX 04 (Not 24/7)
+MAX 05 (Not 24/7)	MAX 05 (Not 24/7)
+MAX 06 (Not 24/7)	MAX 06 (Not 24/7)
+MAX 07 (Not 24/7)	MAX 07 (Not 24/7)
+MAX 08 (Not 24/7)	MAX 08 (Not 24/7)
+MAX 09 (Not 24/7)	MAX 09 (Not 24/7)
+MAX 10 (Not 24/7)	MAX 10 (Not 24/7)
+MELLO TV	MELLO TV
+MLB 01: Tampa Bay Rays VS Milwaukee Brewers	MLB 01: Tampa Bay Rays VS Milwaukee Brewers
+MLB 02: Tampa Bay Rays VS Milwaukee Brewers	MLB 02: Tampa Bay Rays VS Milwaukee Brewers
+NBA League Pass 01 (Not 24/7)	NBA League Pass 01 (Not 24/7)
+NBA League Pass 02 (Not 24/7)	NBA League Pass 02 (Not 24/7)
+NBA League Pass 03 (Not 24/7)	NBA League Pass 03 (Not 24/7)
+NBA League Pass 04 (Not 24/7)	NBA League Pass 04 (Not 24/7)
+NBA League Pass 05 (Not 24/7)	NBA League Pass 05 (Not 24/7)
+NBA League Pass 06 (Not 24/7)	NBA League Pass 06 (Not 24/7)
+NBA League Pass 07 (Not 24/7)	NBA League Pass 07 (Not 24/7)
+NBA League Pass 08 (Not 24/7)	NBA League Pass 08 (Not 24/7)
+NBA League Pass 09 (Not 24/7)	NBA League Pass 09 (Not 24/7)
+NBA League Pass 10 (Not 24/7)	NBA League Pass 10 (Not 24/7)
+NBA League Pass 11 (Not 24/7)	NBA League Pass 11 (Not 24/7)
+NBA League Pass 12 (Not 24/7)	NBA League Pass 12 (Not 24/7)
+NBA League Pass 13 (Not 24/7)	NBA League Pass 13 (Not 24/7)
+NBA League Pass 14 (Not 24/7)	NBA League Pass 14 (Not 24/7)
+NBA League Pass 15 (Not 24/7)	NBA League Pass 15 (Not 24/7)
+NBA League Pass 16 (Not 24/7)	NBA League Pass 16 (Not 24/7)
+NBA League Pass 17 (Not 24/7)	NBA League Pass 17 (Not 24/7)
+NBA League Pass 18 (Not 24/7)	NBA League Pass 18 (Not 24/7)
+NBA League Pass 19 (Not 24/7)	NBA League Pass 19 (Not 24/7)
+NBA League Pass 20 (Not 24/7)	NBA League Pass 20 (Not 24/7)
+NBA League Pass 21 (Not 24/7)	NBA League Pass 21 (Not 24/7)
+NBA League Pass 22 (Not 24/7)	NBA League Pass 22 (Not 24/7)
+NBA League Pass 23 (Not 24/7)	NBA League Pass 23 (Not 24/7)
+NBA League Pass 24 (Not 24/7)	NBA League Pass 24 (Not 24/7)
+NBA League Pass 25 (Not 24/7)	NBA League Pass 25 (Not 24/7)
+NBA League Pass 26 (Not 24/7)	NBA League Pass 26 (Not 24/7)
+NBA League Pass 27 (Not 24/7)	NBA League Pass 27 (Not 24/7)
+NBA League Pass 28 (Not 24/7)	NBA League Pass 28 (Not 24/7)
+NBA League Pass 29 (Not 24/7)	NBA League Pass 29 (Not 24/7)
+NBA League Pass 30 (Not 24/7)	NBA League Pass 30 (Not 24/7)
+NCAAF 01 Wake Forest vs Miami 12PM	NCAAF 01 Wake Forest vs Miami 12PM
+NCAAF 02 Toledo vs Buffalo 12PM	NCAAF 02 Toledo vs Buffalo 12PM
+NCAAF 03 Alabama A&M @ Prairie View A&M 12PM	NCAAF 03 Alabama A&M @ Prairie View A&M 12PM
+NCAAF 04 Texas vs Georgia 4pm	NCAAF 04 Texas vs Georgia 4pm
+NCAAF 05 Indiana vs UCLA 8PM	NCAAF 05 Indiana vs UCLA 8PM
+NCAAF 06 North Texas @ UTSA 8PM	NCAAF 06 North Texas @ UTSA 8PM
+NCAAF 07 Northern Arizona @ South Dakota 10PM	NCAAF 07 Northern Arizona @ South Dakota 10PM
+NFL 00: Dallas Cowboys  vs  Seattle Seahawks	NFL 00: Dallas Cowboys  vs  Seattle Seahawks
+NFL 01:  Dallas Cowboys  vs  Seattle Seahawks	NFL 01:  Dallas Cowboys  vs  Seattle Seahawks
+NFL 02:	NFL 02:
+NFL 03:	NFL 03:
+NFL 04	NFL 04
+NFL 05:	NFL 05:
+NFL 06:	NFL 06:
+NFL 07:	NFL 07:
+NFL 08:	NFL 08:
+NFL 09:	NFL 09:
+NFL 10:	NFL 10:
+NFL 11:	NFL 11:
+NFL 12:	NFL 12:
+NFL 13:	NFL 13:
+NFL 14:	NFL 14:
+NFL 15:	NFL 15:
+PA | Jeannette | CW (WPCW)	PA | Jeannette | CW (WPCW)
+PH GMA Life TV (X)	PH GMA Life TV (X)
+PH GMA Pinoy TV (X)	PH GMA Pinoy TV (X)
+PH NBA TV Philipnes (C)	PH NBA TV Philipnes (C)
+PH One news HD (C)	PH One news HD (C)
+PH PBA RUSH (C)	PH PBA RUSH (C)
+PH PTV 4 (C)	PH PTV 4 (C)
+PH TFC (X)	PH TFC (X)
+PH TV5 (C)	PH TV5 (C)
+PH UAAP Varsity CH (C)	PH UAAP Varsity CH (C)
+PPV EVENT 01: PRELIMS UFC FN (12.5 10:00 AM ET)	PPV EVENT 01: PRELIMS UFC FN (12.5 10:00 AM ET)
+PPV EVENT 02: PRELIMS UFC FN (12.5 10:00 AM ET)	PPV EVENT 02: PRELIMS UFC FN (12.5 10:00 AM ET)
+PPV EVENT 03: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)	PPV EVENT 03: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)
+PPV EVENT 04: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)	PPV EVENT 04: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)
+PPV EVENT 05: Fight Club Rush 32 (12.5 12:00 PM ET)	PPV EVENT 05: Fight Club Rush 32 (12.5 12:00 PM ET)
+PPV EVENT 06: PRELIMS Cage Warriors 216 (12.5 1:30 PM ET)	PPV EVENT 06: PRELIMS Cage Warriors 216 (12.5 1:30 PM ET)
+PPV EVENT 07: Cage Warriors 216 (12.5 3:30 PM ET)	PPV EVENT 07: Cage Warriors 216 (12.5 3:30 PM ET)
+PPV EVENT 08: BKB 62 Ortiz vs. Duran Jr (12.5 9:00 PM ET)	PPV EVENT 08: BKB 62 Ortiz vs. Duran Jr (12.5 9:00 PM ET)
+PPV EVENT 09: Benavidez vs Cieslak (12.5 6:00 PM ET)	PPV EVENT 09: Benavidez vs Cieslak (12.5 6:00 PM ET)
+PPV EVENT 10: Benavidez vs Cieslak (12.5 6:00 PM ET)	PPV EVENT 10: Benavidez vs Cieslak (12.5 6:00 PM ET)
+PPV EVENT 11: PRELIMS Walker vs. Rocha (12.5 12:00 PM ET)	PPV EVENT 11: PRELIMS Walker vs. Rocha (12.5 12:00 PM ET)
+PPV EVENT 12: Walker vs. Rocha (12.5 2:00 PM ET)	PPV EVENT 12: Walker vs. Rocha (12.5 2:00 PM ET)
+PPV EVENT 13: OKTAGON 99 Aras vs. Flores (12.5 11:45 AM ET)	PPV EVENT 13: OKTAGON 99 Aras vs. Flores (12.5 11:45 AM ET)
+PPV EVENT 14: Senshi 34 (12.5 12:00 PM ET)	PPV EVENT 14: Senshi 34 (12.5 12:00 PM ET)
+PPV EVENT 15: Bushido 106 (12.5 1:00 PM ET)	PPV EVENT 15: Bushido 106 (12.5 1:00 PM ET)
+PPV EVENT 16: Oktagon Roma 30 Years (12.5 2:50 PM ET)	PPV EVENT 16: Oktagon Roma 30 Years (12.5 2:50 PM ET)
+PPV EVENT 17: Millbridge Speedway (12.5 1:00 PM ET)	PPV EVENT 17: Millbridge Speedway (12.5 1:00 PM ET)
+Peacock 01 (Not 24/7)	Peacock 01 (Not 24/7)
+Peacock 02 (Not 24/7)	Peacock 02 (Not 24/7)
+Peacock 03 (Not 24/7)	Peacock 03 (Not 24/7)
+Peacock 04 (Not 24/7)	Peacock 04 (Not 24/7)
+Peacock 05 (Not 24/7)	Peacock 05 (Not 24/7)
+Peacock 06 (Not 24/7)	Peacock 06 (Not 24/7)
+Peacock 07 (Not 24/7)	Peacock 07 (Not 24/7)
+Peacock 08 (Not 24/7)	Peacock 08 (Not 24/7)
+Peacock 09 (Not 24/7)	Peacock 09 (Not 24/7)
+Peacock 10 (Not 24/7)	Peacock 10 (Not 24/7)
+Red Bull TV 1	Red Bull TV 1
+Red Bull TV au	Red Bull TV au
+Stan Sport AU 01 (Not 24/7)	Stan Sport AU 01 (Not 24/7)
+Stan Sport AU 02 (Not 24/7)	Stan Sport AU 02 (Not 24/7)
+Stan Sport AU 03 (Not 24/7)	Stan Sport AU 03 (Not 24/7)
+Stan Sport AU 04 (Not 24/7)	Stan Sport AU 04 (Not 24/7)
+Stan Sport AU 05 (Not 24/7)	Stan Sport AU 05 (Not 24/7)
+Stan Sport AU 06 (Not 24/7)	Stan Sport AU 06 (Not 24/7)
+Stan Sport AU 07 (Not 24/7)	Stan Sport AU 07 (Not 24/7)
+Stan Sport AU 08 (Not 24/7)	Stan Sport AU 08 (Not 24/7)
+Stan Sport AU 09 (Not 24/7)	Stan Sport AU 09 (Not 24/7)
+Stan Sport AU 10 (Not 24/7)	Stan Sport AU 10 (Not 24/7)
+Tampa Bay IND-WXPX	Tampa Bay IND-WXPX
+Television Caribbean	Television Caribbean
+Tom and Jerry	Tom and Jerry
+US (Hindi) Asian Sony Max 2 (S)	US (Hindi) Asian Sony Max 2 (S)
+US (LN) HBCU Go	US (LN) HBCU Go
+US (Punjabi) Akaal Channel (D)	US (Punjabi) Akaal Channel (D)
+US (Punjabi) Desi Channel (S)	US (Punjabi) Desi Channel (S)
+US (Punjabi) Fastway News (D)	US (Punjabi) Fastway News (D)
+US (Punjabi) Global Punjab (D)	US (Punjabi) Global Punjab (D)
+US (Punjabi) JUS One (S)	US (Punjabi) JUS One (S)
+US (Punjabi) JUST IN (S)	US (Punjabi) JUST IN (S)
+US (Punjabi) PTC Dhol TV (S)	US (Punjabi) PTC Dhol TV (S)
+US (Punjabi) PTC Simran (S)	US (Punjabi) PTC Simran (S)
+US (Punjabi) Pitaara TV (D)	US (Punjabi) Pitaara TV (D)
+US Asian (Hindi) Colors Rishtey (S)	US Asian (Hindi) Colors Rishtey (S)
+US Asian (Hindi) Food Food (S)	US Asian (Hindi) Food Food (S)
+US Asian (Hindi) SAB TV (S)	US Asian (Hindi) SAB TV (S)
+US Asian (Hindi) SET Max (S)	US Asian (Hindi) SET Max (S)
+US Asian (Hindi) Sahara One (S)	US Asian (Hindi) Sahara One (S)
+US Asian (Hindi) Sanskar (S)	US Asian (Hindi) Sanskar (S)
+US Asian (Hindi) Shubh TV (S)	US Asian (Hindi) Shubh TV (S)
+US Asian (Hindi) TV Asia (S)	US Asian (Hindi) TV Asia (S)
+US Asian (Hindi) Times Now (S)	US Asian (Hindi) Times Now (S)
+US Asian Colors Marathi (S)	US Asian Colors Marathi (S)
+US Asian Gemini Movies (Telugu) (S)	US Asian Gemini Movies (Telugu) (S)
+US Asian Jaya TV (Tamil) (S)	US Asian Jaya TV (Tamil) (S)
+US Asian Kairali News (Malayalam) (S)	US Asian Kairali News (Malayalam) (S)
+US Asian Kairali TV (Malayalam) (S)	US Asian Kairali TV (Malayalam) (S)
+US Asian News Only (Punjabi) (S)	US Asian News Only (Punjabi) (S)
+US Black News Channel (A)	US Black News Channel (A)
+US CBS News	US CBS News
+US MASN (A)	US MASN (A)
+US MASN2	US MASN2
+US NBC South Florida News (PC)	US NBC South Florida News (PC)
+US NBC Sports Philly (F)	US NBC Sports Philly (F)
+US Real America's Voice (STV)	US Real America's Voice (STV)
+US XMAS Christmas Plus	US XMAS Christmas Plus
+USA NBA 01: Phoenix Suns vs Houston Rockets @ 03:30 PM EST	USA NBA 01: Phoenix Suns vs Houston Rockets @ 03:30 PM EST
+USA NBA 02: Milwaukee Bucks vs Utah Jazz @ 05:00 PM EST	USA NBA 02: Milwaukee Bucks vs Utah Jazz @ 05:00 PM EST
+USA NBA 03: Orlando Magic vs Cleveland Cavaliers @ 06:00 PM EST	USA NBA 03: Orlando Magic vs Cleveland Cavaliers @ 06:00 PM EST
+USA NBA 04: Washington Wizards vs New York Knicks @ 06:00 PM EST	USA NBA 04: Washington Wizards vs New York Knicks @ 06:00 PM EST
+USA NBA 05: Los Angeles Clippers vs Minnesota Timberwolves @ 07:00 PM EST	USA NBA 05: Los Angeles Clippers vs Minnesota Timberwolves @ 07:00 PM EST
+USA NBA 06: Los Angeles Lakers vs Oklahoma City Thunder @ 07:00 PM EST	USA NBA 06: Los Angeles Lakers vs Oklahoma City Thunder @ 07:00 PM EST
+USA NBA 07: Sacramento Kings vs Denver Nuggets @ 09:00 PM EST	USA NBA 07: Sacramento Kings vs Denver Nuggets @ 09:00 PM EST
+USA NHL 01: SJS VS PIT (NHLN Feed ) @ 3:00 pm	USA NHL 01: SJS VS PIT (NHLN Feed ) @ 3:00 pm
+USA NHL 02: Nashville Predators  vs  St. Louis Blues	USA NHL 02: Nashville Predators  vs  St. Louis Blues
+USA NHL 03: Ottawa Senators  vs  Montreal Canadiens	USA NHL 03: Ottawa Senators  vs  Montreal Canadiens
+USA NHL 04: Edmonton Oilers  vs  Chicago Blackhawks	USA NHL 04: Edmonton Oilers  vs  Chicago Blackhawks
+USA NHL 06: Winnipeg Jets  vs  Anaheim Ducks	USA NHL 06: Winnipeg Jets  vs  Anaheim Ducks
+USA NHL 07: BUF VS SEA (NHLN Feed ) @ 8:00 pm	USA NHL 07: BUF VS SEA (NHLN Feed ) @ 8:00 pm
+USA NHL 08: Nashville Predators vs St. Louis Blues @ 05:00 PM EST	USA NHL 08: Nashville Predators vs St. Louis Blues @ 05:00 PM EST
+USA NHL 09: Winnipeg Jets vs Anaheim Ducks @ 08:00 PM EST	USA NHL 09: Winnipeg Jets vs Anaheim Ducks @ 08:00 PM EST
+USA Real NHL 05: Buffalo Sabres  vs  Seattle Kraken	USA Real NHL 05: Buffalo Sabres  vs  Seattle Kraken
+USA | NFL REDZONE 3	USA | NFL REDZONE 3
+USA: ABC	USA: ABC
+USA: NFL NETWORK (1)	USA: NFL NETWORK (1)
+USA: NFL NETWORK (2)	USA: NFL NETWORK (2)
+USA: NFL REDZONE (2)	USA: NFL REDZONE (2)
+USA: NTD NEWS.	USA: NTD NEWS.
+VN DA NANG 1 HD	VN DA NANG 1 HD
+VN HTV1 HD	VN HTV1 HD
+VN HTV2 HD	VN HTV2 HD
+VN HTV3 HD	VN HTV3 HD
+VN HTV4 HD	VN HTV4 HD
+VN HTVC PHU NU	VN HTVC PHU NU
+VN SBTN (A)	VN SBTN (A)
+VN VIE TV (A)	VN VIE TV (A)
+VN VTV9 HD	VN VTV9 HD
+VN Vietface TV (A)	VN Vietface TV (A)
+XMAS CARTOONS	XMAS CARTOONS
+XMAS COOKIE CHALLENGE	XMAS COOKIE CHALLENGE
+XMAS GREAT LIGHT FIGHT	XMAS GREAT LIGHT FIGHT
+XMAS HOLIDAY WARS	XMAS HOLIDAY WARS
+XMAS HOLIDAY YULE LOG	XMAS HOLIDAY YULE LOG
+XMAS MOVIES	XMAS MOVIES
+XMAS NAILED IT! HOLIDAY	XMAS NAILED IT! HOLIDAY
+XMAS SUGAR RUSH	XMAS SUGAR RUSH
+XMAS THE CAROLER CHALLENGE	XMAS THE CAROLER CHALLENGE
+XMAS VEVO BEST HITS	XMAS VEVO BEST HITS
+XMAS VEVO HIP HOP	XMAS VEVO HIP HOP
+XMAS VEVO MUSIC	XMAS VEVO MUSIC
+a3cine.us	CA: Lifetime Movie Network
+aande.ca	CA: A&E
+abckgo.us	ABC: CA SAN FRANCISCO ABC 7
+abcspark.ca	CA: ABC SPARK
+actionmaxpacific.us	US ActionMAX (East)
+amc.ca	CA: AMC
+awe.us	US A Wealth of Entertainment (AWE)
+bether.us	US BET (East)
+bravo.us	CA: Bravo
+btsport1.uk	Star TV Sports
+btsport2.uk	CAR: RUSH SPORT
+buzzertv.us	US BUZZR (STV)
+cablepulse24.ca	CA CP24 News HD (D)
+cartoonnetwork.ca	CA Cartoon Network
+cbccharlottetown.ca	CA CBC Charlottetown HD (D)
+cbcfredericton.ca	CA CBC  New Brunswick / Fredericton NB
+cbcmontreal.ca	CA CBC Montreal HD (D)
+cbcwindsor.ca	CA: CBC Windsor
+cbnnews.us	US CBSN New York (D)
+cbs62wwj.us	CBS: MI DETROIT WWJ
+cbsreality.uk	UK CBS Reality
+chekvancouverisland.ca	CA CTV2 VANCOUVER ISLAND (E)
+cinemax.us	US Cinemax (East)
+comedycentral.us	US Comedy Central (East)
+ctv.saskatoon.ca	CA CTV Saskatoon Saskatchewan HD (D)
+ctv2barrie.ca	CA CTV Barrie Ontario HD
+ctv2london.ca	CA CTV 2 London HD
+ctv2windsor.ca	CA CTV2 Windsor HD (B)
+ctvedmonton.ca	CA CTV Edmonton Alberta HD (D)
+ctvhalifax.ca	CA CTV Halifax Nova Scotia HD
+ctvkitchener.ca	CA CTV Kitchener
+ctvmontreal.ca	CA CTV Montreal HD
+ctvottawa.ca	CA: CTV OTTAWA
+ctvregina.ca	CA CTV Regina Saskatchewan HD (D)
+ctvsudbury.ca	CA CTV Sudbury Ontario HD (D)
+ctvtimmins.ca	CA CTV Timmins Ontario HD (D)
+ctvvancouver.ca	CA: CTV2 Vancouver
+cw19wpcw.us	US CW 19 (WPCW) Pittsburgh
+decadeswvah.us	US Decades
+discoverychannel.us	US Disney Channel East (A)
+discoveryhistory.uk	UK History  Channel
+discoveryvelocity.us	CA Discovery Velocity HD
+disneyjunior.us	CA Disney Junior
+disneyxd.ca	CA Disney XD (R)
+drama.uk	UK-Drama
+e4.uk	UK-E4
+eentertainment.ca	CA E! (R)
+eentertainment.us	US E! Entertainment Television East
+espn.us	US ESPN 1 (HD)
+espnu.us	US ESPNU College Sports
+eurosport1.uk	UK EuroSport 1 UK (P)
+freeform.us	US Freeform East
+fx.ca	CA: FX HD
+fx.us	US FX East
+fxm.us	US FXM
+fxx.us	US FXX (East)
+gacliving.us	US GAC Living (S)
+ginxesportstvcanada.ca	CA: Ginx esports TV
+global.peterborough.on.ca	CA Global Peterborough News (E)
+globalbc.ca	CA: Global Vancouver
+globaldurham.ca	CA Global Durham (CHEX-DT-2)
+globaledmonton.ca	CA Global Edmonton News (E)
+hallmarkmoviesmysteries.us	US Hallmark Movies & Mysteries
+hbo2.ca	CA HBO 2 (R)
+hbofamily.us	US HBO Family (East)
+hbosignature.us	US HBO SIGNATURE (East)
+heroesandiconstv.us	US Heroes & Icons (Los Angeles)
+hgtv.us	US HGTV (East)
+history2.ca	CA H2 HD
+history2.uk	UK-H2
+hlobalhalifaxCIHF.ca	CA: Global Halifax News
+hpitv.ca	CA HPItv East HD
+icitelevisionmontreal.ca	CA (FR) ICI Tele Montreal HD (D)
+investigationdiscovery.us	US ID Investigation Discovery
+lachainedisney.ca	CA (FR) Disney La Chaine (R)
+meteomedia.ca	CA-FR | METEO
+metv.us	US MeTV Network East
+movieplex.us	US MoviePlex (East)
+msg.plus.us	US MSG (A)
+msnbc.us	CA MSNBC (R)
+mtv.ca	CA: MTV
+mtv.uk	UK-MTV UK
+mtv2.ca	CA MTV2 (E)
+my17wphl.us	US PHL17 (WPHL-TV) Philadelphia
+natgeo.ca	CA: National Geographics
+natgeowild.us	US Nat Geo Wild East (A)
+nbc.sports.washington.us	US NBC Sports Washington (F)
+nbc15wpmi.us	Florida - Alabama
+newenglandsportsnetworkplus.us	US NESN
+nhk-bs8k.jp	NHK BS8K JP
+nhk-bsp4k.jp	NHK BSP4K JP
+nickelodeon.ca	CA Nickelodeon (R)
+ntvcjon.ca	CA NTV St. John`s
+oprahwinfreynetwork.ca	CA OWN
+outermax.us	US Cinemax Outermax (X)
+peachtree.ca	CA Peachtree TV HD (R)
+prise2.ca	CA (FR) Prise  (P)
+rdinews.ca	CA (FR) RDI (E)
+retroplex.us	US RetroPlex (East)
+rootsportsnorthwest.us	US Root Sports Network
+secnetwork.us	US ESPN SEC Network
+showtime.us	US Showtime East
+showtime2.us	US Showtime 2 (East) (H)
+showtimeextreme.us	US Showtime Extreme (East) (SP)
+showtimefamilyzone.us	US Showtime Family Zone (East)
+showtimewomen.us	US Showtime Women (East)
+silverscreenclassics.ca	CA Silver Screen (E)
+sky.sports.arena.gb	UK-Sky Sports Arena
+skycomedy.uk	UK MOVIES: SKY COMEDY
+skydrama.uk	UK MOVIES: SKY CINEMA DRAMA
+skygreats.uk	UK MOVIES: SKY GREATS
+skypremiere.uk	UK-Sky Cinema Premier
+skythriller.uk	UK MOVIES: SKY CRIME THRILLER
+smithsonianchannel.us	US Smithsonian Channel (East)
+sny.sportsnet.new.york.us	US Sportsnet New York (SNY) (A)
+starzcinema.us	US Starz Cinema (East)
+starzencorewesterns.us	US Starz Encore Westerns (East)
+starzinblack.us	US Starz in Black (East)
+starzwest.us	US Starz West (S)
+telequebec.ca	CA:TELE QUEBEC (FR)
+tlc.ca	CA TLC
+tlc.us	US TLC (East)
+tnt.us	US TNT East
+tntpacific.us	US TNT (West)
+travel.us	US Travel Channel East
+travelescape.ca	CA: Travel Escape
+trutv.us	US TRUTV East
+turnerclassicmovies.us	CA Turner Classic Movies
+tvasports.ca	CA-FR | TVA SPORTS 1
+tvo.ca	CA: TV Ontario HD
+univision.us	US Univision (East) (SP)
+univision23wltv.us	US Univision (East) (SP)
+univisiondeportes.us	US Latin TUDN
+univisiontlnovelas.us	US Latin Univision
+usanetwork.us	US USA Network (East)
+vh1.us	US VH1 (East)
+vice.us	US VICELAND
+vsin.us	US VSiN (F)
+wfn.world.fishing.network.ca	CA: World Fishing Network
+wgn9chicago.us	US WGN 9 (WGNDT) Chicago
+wnetwork.ca	CA W Network East (E)
+wwe.us	24/7 WRESTLEMANIA
+ytv.ca	CA YTV East
