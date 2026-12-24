@@ -1,0 +1,26 @@
+{
+  "name": "Indian Cinema",
+  "description": "Transparent word logos for Indian film industries",
+  "icons": [
+    {
+      "name": "Kollywood",
+      "url": "https://raw.githubusercontent.com/limperstickhelp23/Grainer/main/icons/kollywood.png"
+    },
+    {
+      "name": "Mollywood",
+      "url": "https://raw.githubusercontent.com/limperstickhelp23/Grainer/main/icons/mollywood.png"
+    },
+    {
+      "name": "Tollywood",
+      "url": "https://raw.githubusercontent.com/limperstickhelp23/Grainer/main/icons/tollywood.png"
+    },
+    {
+      "name": "Sandalwood",
+      "url": "https://raw.githubusercontent.com/limperstickhelp23/Grainer/main/icons/sandalwood.png"
+    },
+    {
+      "name": "Bollywood",
+      "url": "https://raw.githubusercontent.com/limperstickhelp23/Grainer/main/icons/bollywood.png"
+    }
+  ]
+}
